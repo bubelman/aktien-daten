@@ -104,6 +104,13 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 28.11.2026 (Nachtschicht 21:41, Sa, 1 Hilfs-Agent zum Lesen von Webseiten): **HWX.TO entfernt und gesperrt** (Headwater von Tamarack Valley übernommen, Abschluss 19.11.,
+  Delisting von der TSX mit Start der Ausgründung Tributary/TBX; boereport.com/2026/11/19/headwater-exploration-inc-and-tributary-exploration-inc-announce-completion-of-previously-announced-plan-of-arrangement-with-tamarack-valley-energy-ltd/amp/;
+  kuerzel_verdacht: kein Kurs seit 20.11.). TVE.TO bleibt (handelt weiter, Kurs 27.11.). TBX nicht aufgenommen (kleine Explorationsfirma, Börsenwert/Gewinn nicht belegt).
+  **REC.MI** Kurs weiter 24.11.: Respighi BidCo (CVC/GBL) hält 91,45 % (borsaitaliana.it Teleborsa 17.11.), Restkauf und Delisting angekündigt, Datum nicht gefunden → beobachten, bei Bestätigung sperren.
+  Prüfung: Fehlercode 0, "pruefung" leer, kuerzel_verdacht nach Änderung leer, 3736 bewertet, 662 ausgefallen (291 ohne Gewinn, 168 ohne Kursziel), split_verdacht 31; vorher/nachher alle.json gleich (HWX.TO war nicht bewertet).
+  Daten: 4399 Aktien = tickers.txt, Grunddaten 28.11. 5:38 UTC; Screener 28.11.: 150 neu, alle mit Daten, 107 bewertet. Kein Kurssprung > 30 %. Gegenprüfung ausgelassen (Wochenende, Kurse seit Fr unverändert, zuletzt 26./27.11.).
+  Levins Aktien: ENR.DE 6, NVDA 5, AVGO 5, SAP 4, IFX.DE 4, ANT 2 Punkte. Keine Zahlen in den nächsten 7 Tagen (AVGO 09.12.). runs fehlt weiter.
 - 28.11.2026 (Nachtschicht 3:41, Sa, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
   3628 bewertet, 620 ausgefallen (273 ohne Gewinn, 152 ohne Kursziel, 94 Wachstum), split_verdacht 31. Daten: 4249 Aktien = tickers.txt, 4245 mit Kurs 27.11.
   (US-Schluss Fr da: NVDA 150,49 $, AVGO 312,34 $, SAP 213,65 $, ANT 91,88 $); REC.MI weiter 24.11. Screener 27.11. abends noch nicht gelaufen.
