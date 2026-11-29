@@ -378,6 +378,9 @@ def texte(z, x):
         s.append(f"Die faire Mitte ({kurs_text(m)}) liegt etwa beim Kurs ({kurs_text(k)}).")
     else:
         s.append(f"Die faire Mitte ({kurs_text(m)}) liegt {de(abs(ab), 0)} % {'über' if ab > 0 else 'unter'} dem Kurs ({kurs_text(k)}).")
+    if z.get("kursziel_eur") and (m > 2 * z["kursziel_eur"] or ab > 150):
+        s.append(f"Achtung: Die faire Mitte liegt weit über dem Kursziel der Analysten ({kurs_text(z['kursziel_eur'])}). "
+                 "Oft steckt ein Sondereffekt dahinter (z. B. Kundenanzahlungen im Cashflow oder ein Einmalgewinn).")
     warum = " ".join(s)
 
     f = []
@@ -580,6 +583,9 @@ def bewerte(y, fx, alt_by, heute=None):
         haken.append(f"Gewinn aus {y.get('finanz_waehrung')} umgerechnet")
     if kgv > 40:
         haken.append(f"KGV {kgv:.0f}")
+    # Auftrag A16 (Chef, 29.11.2026): nur Hinweis, keine Punkte. Steht vorn, damit er unter den ersten 3 Haken sichtbar ist.
+    if rf(mitte) > 2 * round(ziel_eur, 1) or round(abstand * 100) > 150:
+        haken.insert(0, "Faire Mitte weit über Kursziel – Sondereffekt möglich")
 
     unter_hoch = (kurs / y["hoch_52w"] - 1) if y.get("hoch_52w") else None
     a = alt_by.get(t, {})
@@ -1109,6 +1115,11 @@ def main():
     statuswechsel = sum(1 for r in liste if alt_by.get(r["ticker"], {}).get("status") not in (None, r["status"]))
     bericht = dict(
         stand_yahoo=Y.get("stand"), eurusd=fx, bewertet=len(zeilen), ausgefallen=ausfall, pruefung=pruef, kuerzel_verdacht=verdacht, split_verdacht=split_v,
+        abstand_verdacht=sorted([dict(ticker=z["ticker"], abstand_pct=z["abstand_pct"],
+                                      kursziel_abstand_pct=round((z["kursziel_eur"] / z["kurs_eur"] - 1) * 100) if z["kurs_eur"] else None,
+                                      punkte=z["punkte"])
+                                 for z in zeilen if z["kursziel_eur"] and (z["fair_mitte_eur"] > 2 * z["kursziel_eur"] or z["abstand_pct"] > 150)],
+                                key=lambda d: -d["abstand_pct"]),
         top=[dict(ticker=t, aktie=by_now[t]["aktie"], kurs_eur=by_now[t]["kurs_eur"], fair=f"{de(by_now[t]['fair_lo_eur'], 0)}–{de(by_now[t]['fair_hi_eur'], 0)} €",
                   punkte=by_now[t]["punkte"], trend=by_now[t]["trend"], zahlen_am=by_now[t]["zahlen_am"]) for t in top],
         depot=None if a.ohne_depots else dict(wert_eur=wert, rendite_pct=verlauf[-1]["rendite_pct"], vergleich_pct=verlauf[-1]["vergleich_pct"],
