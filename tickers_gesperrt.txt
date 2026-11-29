@@ -29,3 +29,4 @@ BIPC.TO 26.11.2026 wie BIPC (Toronto-Listing derselben Firma): Brookfield-Verein
 EIT-UN.TO 26.11.2026 Canoe EIT Income Fund ist ein geschlossener Investmentfonds, keine Firma (kein Kursziel, keine Gewinnschätzung) – stockanalysis.com/quote/tsx/EIT.UN/company
 UTZ 27.11.2026 Übernahme durch Intersnack am 20.11.2026 abgeschlossen, Aktie an der NYSE nicht mehr gehandelt (sec.gov/Archives/edgar/data/0001739566/000119312526470261/d165801dex991.htm); Kurs nur bis 19.11.
 HWX.TO 28.11.2026 Übernahme durch Tamarack Valley (TVE.TO) am 19.11.2026 abgeschlossen, Delisting von der TSX
+REC.MI 29.11.2026 Übernahme durch Respighi BidCo (CVC/GBL), Delisting von der Borsa Italiana ab 24.11.2026 (websim.it/azioni/small-mid-cap/notizie/recordati-delisting-dal-24-novembre/); Kurs nur bis 24.11.

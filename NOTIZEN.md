@@ -104,6 +104,12 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 29.11.2026 (Nachtschicht 3:41, So, ohne Agenten): **REC.MI entfernt und gesperrt** (Recordati, Übernahme durch Respighi BidCo/CVC+GBL, Delisting ab 24.11.;
+  websim.it/azioni/small-mid-cap/notizie/recordati-delisting-dal-24-novembre/; Kurs nur bis 24.11.). Test: nur REC.MI fehlt in alle.json, sonst keine Punkte/fairen Mitten geändert.
+  Prüfung: Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 3737 bewertet, 659 ausgefallen (291 ohne Gewinn, 168 ohne Kursziel, 98 Wachstum), split_verdacht 31.
+  Daten: 4398 Aktien = tickers.txt (jetzt 4397), Grunddaten 28.11. 5:38 UTC, 4396 mit Kurs 27.11. Screener 28.11. abends noch nicht gelaufen.
+  **A15:** trefferquote.json (Stand 27.11., 24 Zeilen) neu hochgeladen (/_blob/4103219b…), datasets/trefferquote Version 7. universum.yml gestartet (Sonntag).
+  Levins Aktien: ENR.DE 6, NVDA 5, AVGO 5, SAP 4, IFX.DE 4, ANT 2 Punkte. Keine Zahlen am Vorabend, heute Sonntag keine Termine (AVGO 09.12.). runs fehlt weiter.
 - 28.11.2026 (Nachtschicht 21:41, Sa, 1 Hilfs-Agent zum Lesen von Webseiten): **HWX.TO entfernt und gesperrt** (Headwater von Tamarack Valley übernommen, Abschluss 19.11.,
   Delisting von der TSX mit Start der Ausgründung Tributary/TBX; boereport.com/2026/11/19/headwater-exploration-inc-and-tributary-exploration-inc-announce-completion-of-previously-announced-plan-of-arrangement-with-tamarack-valley-energy-ltd/amp/;
   kuerzel_verdacht: kein Kurs seit 20.11.). TVE.TO bleibt (handelt weiter, Kurs 27.11.). TBX nicht aufgenommen (kleine Explorationsfirma, Börsenwert/Gewinn nicht belegt).
