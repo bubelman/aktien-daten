@@ -104,6 +104,15 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 29.11.2026 (Nachtschicht 21:41, So, 2 Agenten: A18-Gegenprüfung, Prüf-Agent): **A16 erledigt.** Schritt 1 auf main (Commits 9eed0ca, a5d6824): Haken vorn
+  „Faire Mitte weit über Kursziel – Sondereffekt möglich“ (Mitte > 2 × Kursziel, 104 Aktien) bzw. „Abstand über 150 % – Sondereffekt möglich“ (76), Satz in warum,
+  Feld hinweis_abstand, bericht.json "abstand_verdacht". Test: nur haken/warum/hinweis_abstand bei 180 Aktien anders, Punkte/faire Werte gleich, Levins Aktien ohne Hinweis.
+  Prüf-Agent fand: Text „weit über Kursziel“ auch bei Fällen nur mit Abstand > 150 % (z. B. 1377.HK) → behoben (a5d6824).
+  Schritt 2 auf Zweig **vorschlag/deckel** (wartet auf Levins Ja): Variante A Deckel Mitte ≤ 2 × Kursziel: 104 Mitten gedeckelt, 0 Punkte, 0 Top-Bedingungen geändert,
+  Abstand > 150 %: 160 → 122 (AF.PA 753 % → 97 %, BTO.TO 349 % → 199 %). Variante B (FLUG_ZYKLIKER=1): 18 Fluglinien −2 Punkte, 11 verlieren Top (AF.PA, 9201.T, DAL, LHA.DE …).
+  Levins Aktien in beiden gleich. **A18 Nacht 1**: 10 Aktien, 0 Währungsfehler (siehe Gegenprüfung). Prüfung: Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
+  3833 bewertet, 713 ausgefallen (316 ohne Gewinn, 191 ohne Kursziel), split_verdacht 36. Daten: 4547 = tickers.txt, alle mit Kurs 27.11. (eine 26.11.).
+  Levins Aktien: ENR.DE 6, NVDA 5, AVGO 5, SAP 4, IFX.DE 4, ANT 2 Punkte. Keine neuen Nachrichten (Sonntag), keine Zahlen in 7 Tagen (AVGO 09.12.).
 - 29.11.2026 (Nachtschicht 3:41, So, ohne Agenten): **REC.MI entfernt und gesperrt** (Recordati, Übernahme durch Respighi BidCo/CVC+GBL, Delisting ab 24.11.;
   websim.it/azioni/small-mid-cap/notizie/recordati-delisting-dal-24-novembre/; Kurs nur bis 24.11.). Test: nur REC.MI fehlt in alle.json, sonst keine Punkte/fairen Mitten geändert.
   Prüfung: Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 3737 bewertet, 659 ausgefallen (291 ohne Gewinn, 168 ohne Kursziel, 98 Wachstum), split_verdacht 31.
@@ -277,6 +286,11 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
 - AVGO: 27.11.2026 – Kurs 312,34 $ = Twelve Data 312,24 $ (Schluss 27.11.). Kursziel/Gewinn: Twelve Data und FMP nur mit teurem Tarif (zuletzt 19.11. geprüft).
 - NVDA: 27.11.2026 – Kurs 150,49 $ / Twelve Data 150,62 $ (Schluss 27.11.) → passt.
 - Als Nächstes: IFX.DE, dann ENR.DE (Kursziel und Gewinn).
+- A18 Nacht 1 (29.11.2026, 1 Hilfs-Agent; Quellen v. a. stockanalysis.com/quote/<börse>/<kürzel>/forecast/, investing.com, marketscreener):
+  Währung der Gewinnschätzung bei allen 10 richtig (CNY bei 6655/6963/2400/9618/1508.HK, HKD 0293.HK, AUD, JPY; USD bei BTO.TO nicht ausdrücklich belegt).
+  Kursziele alle innerhalb ±5 % (6655.HK nicht prüfbar). Passt: BTO.TO, OBM.AX, 9201.T, 6963.HK, 2400.HK, 1508.HK.
+  EPS nächstes GJ > 10 % höher als zweite Quelle: 9618.HK (Yahoo 16,62 / SA 13,58 CNY, −18 %), 0293.HK (2,07 / 1,82 HKD), 6655.HK (2,21 / 1,96 CNY, A-Aktie) –
+  wohl andere Analystenauswahl. **WGX.AX** Yahoo 0,448/0,547 AUD vs SA 0,67/0,80 (GJ 6/27, 6/28) → +46–50 %, evtl. Perioden-Verschiebung → nachprüfen.
 
 ## Offene Aufträge von Levin (die Nachtschicht erledigt sie zuerst, danach ins Protokoll verschieben)
 
@@ -308,15 +322,6 @@ datasets/trefferquote → data/trefferquote_zeilen.json (nie leer) mit Artifact 
 (if_version) source.url + updated = {at, by: "Claude (Nachtschicht)"} setzen. (Ersetzt A6.1 Schritt 4, bis Levin A6 freigibt.)
 Alte Datei nach Upload nicht löschen können (Löschen wurde am 25.11. nicht erlaubt) – liegen lassen, schadet nicht.
 
-### A16 (29.11.2026, vom Chef): Hinweis bei extremer fairer Mitte + Vorschlag Deckel (Zweig)
-Warum: 160 bewertete Aktien haben eine faire Mitte über 150 % über dem Kurs, darunter 15 der 80 Aktien mit 7+ Punkten (z. B. AF.PA +753 %,
-BTO.TO +349 %, JAZZ +172 %; Testlauf Chef 29.11.). Meist Sondereffekte (Kundenanzahlungen, Einmalgewinne), siehe „Bekannte Grenzen“.
-Schritte: 1. Ohne Regeländerung (main): in haken/warum ein Hinweis „Faire Mitte weit über Kursziel – Sondereffekt möglich“, wenn faire Mitte
-> 2 × Kursziel oder Abstand > 150 %; in bericht.json Liste "abstand_verdacht" (Ticker, Abstand, Kursziel-Abstand). Keine Punkte ändern.
-2. Nur auf Zweig vorschlag/deckel: faire Mitte höchstens 2 × Kursziel (und Fluglinien als Zykliker als zweite Variante). Vergleich: wie viele
-Aktien verlieren Top-Bedingungen/Punkte, Levins Aktien vorher/nachher. Nicht auf main ohne Levins Ja.
-Tests: Fehlercode 0, "pruefung" leer; Schritt 1: Punkte und faire Mitten aller Aktien gleich, nur Texte neu. Erfolg: Hinweis sichtbar, Zahlen für Levins Entscheidung.
-
 ### A17 (29.11.2026, vom Chef): Dashboard „Überblick“ oben auf der Seite
 Warum: Seite seit 25.11. unverändert (Version 32); Levin wünschte am 15.11. „schöner und übersichtlicher“, eine Startseite mit Überblick fehlt.
 Schritte: kleine Leiste über den Reitern aus den vorhandenen Datensätzen (meine, alle, trefferquote): Datenstand, Zahl bewerteter Aktien,
@@ -331,6 +336,7 @@ Schritte: je Lauf 21:41 bis 10 Aktien (zuerst die mit 6+ Punkten und Abstand > 1
 und deren Währung mit einer zweiten Quelle (marketscreener, Twelve Data) vergleichen. Abweichung > 10 %: Ursache, bei Datenfehler beheben
 (Währungserkennung, Kürzel sperren). Ergebnis-Tabelle kurz hier unter „Gegenprüfung“. Über 3 Nächte verteilen, dann löschen.
 Erfolg: mind. 25 Aktien geprüft, Fehlerquote bekannt; gefundene Währungsfehler im Code behoben (Test vorher/nachher).
+Stand 29.11. (Nacht 1): 10 geprüft (Tabelle unter „Gegenprüfung“), 0 Währungsfehler. Nächste Nacht: weitere 10 (z. B. 1070.HK, 1688.HK, 0525.HK, 1860.HK, WGX.AX nachprüfen).
 
 ## Chef – Plan
 ### 29.11.2026 (So) – Plan für die nächsten 1–2 Wochen
@@ -340,7 +346,7 @@ Gut: Übernahmen/Delistings schnell gesperrt (UTZ, HWX.TO, REC.MI, BIPC u. a.), 
 Schwach: Seite seit 25.11. gleich, A6/A5-Test weiter offen, keine Antwort von Levin zu A14 und Londoner Fonds.
 Trefferquote (echt, 1 Woche ab 20.11.): 7–10 Punkte +6,0 % (41 Aktien), alle +4,8 %; IC Punkte ≈ 0 (10 Tage) → noch ohne Aussage.
 Alle Aufgaben zuletzt SUCCEEDED. Nächste Zahlen von Levins Aktien: AVGO 09.12.
-1. A16 Hinweis extreme faire Mitte + Vorschlag Deckel (Zweig) – Mo/Di.
+1. A16 Hinweis extreme faire Mitte + Vorschlag Deckel (Zweig) – erledigt 29.11. (Zweig vorschlag/deckel wartet auf Levin).
 2. A18 Stichprobe neue Märkte – Di–Do (je 10 Aktien).
 3. A17 Überblick im Dashboard – Fr/Sa.
 4. Laufend: A15 (3:41), Screener-Aktien prüfen; nach Ende des Screeners kein Ersatz nötig.
