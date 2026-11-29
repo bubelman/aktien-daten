@@ -28,6 +28,10 @@ TOP_MAX = 5
 BEOBACHTEN_MAX = 10
 PRO_BRANCHE = 2
 ZYKLIKER = {"MU", "SNDK", "WDC", "STX", "SKHY"}
+# Vorschlag A16 (Zweig vorschlag/deckel, wartet auf Levins Ja): faire Mitte höchstens DECKEL × Kursziel
+# (0 = aus); FLUG_ZYKLIKER = Fluglinien (Branche "Airlines") wie Zykliker behandeln. Zum Vergleichen per Umgebung umschaltbar.
+DECKEL = float(os.environ.get("DECKEL", "2"))
+FLUG_ZYKLIKER = os.environ.get("FLUG_ZYKLIKER", "0") == "1"
 # Aktiensplits, bei denen Yahoo Kursziel und Gewinnschätzungen noch nicht angepasst hat (Kurs schon nach dem Split).
 # Die Aktie fällt raus, solange das Kursziel mehr als 75 % des Split-Faktors über dem Kurs liegt; passt Yahoo die
 # Daten an, wird sie automatisch wieder bewertet. Kürzel: (Faktor, Quelle)
@@ -512,6 +516,8 @@ def bewerte(y, fx, alt_by, heute=None):
         return None, f"Wachstum {wachstum*100:.0f} % unplausibel"
     gp = wachstum * 100
     peg = kgv / gp if gp > 0 else 99.0
+    if FLUG_ZYKLIKER and y.get("branche") == "Airlines":
+        ZYKLIKER.add(t)
     zyk = t in ZYKLIKER
     fair_kgv = 10 if zyk else max(12, min(25, gp))
     fair_peg = eps1_eur * fair_kgv
@@ -541,6 +547,10 @@ def bewerte(y, fx, alt_by, heute=None):
     else:
         lo, hi = werte[0], werte[-1]
         mitte = (lo + hi) / 2
+    if DECKEL and mitte > DECKEL * ziel_eur:
+        # Deckel: ein Sondereffekt (z. B. Kundenanzahlungen im Cashflow) soll die faire Mitte nicht ins Absurde treiben
+        f_d = DECKEL * ziel_eur / mitte
+        mitte, lo, hi = mitte * f_d, min(lo, mitte * f_d), min(hi, mitte * f_d)
     abstand = mitte / kurs_eur - 1
     hoch = ziel_eur / kurs_eur - 1
 
@@ -571,7 +581,7 @@ def bewerte(y, fx, alt_by, heute=None):
     if sw and sw > 0.6:
         haken.append("schwankt sehr stark")
     if zyk:
-        haken.append("Speicherchips: Gewinn vermutlich nahe der Spitze, nie Top")
+        haken.append("Fluglinie: Gewinn schwankt mit der Konjunktur, nie Top" if y.get("branche") == "Airlines" else "Speicherchips: Gewinn vermutlich nahe der Spitze, nie Top")
     if nde is not None and nde > 3:
         haken.append(f"hohe Schulden ({nde:.1f}× EBITDA)".replace(".", ","))
     if fcf is not None and fcf < 0.01:
