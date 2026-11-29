@@ -308,38 +308,46 @@ datasets/trefferquote → data/trefferquote_zeilen.json (nie leer) mit Artifact 
 (if_version) source.url + updated = {at, by: "Claude (Nachtschicht)"} setzen. (Ersetzt A6.1 Schritt 4, bis Levin A6 freigibt.)
 Alte Datei nach Upload nicht löschen können (Löschen wurde am 25.11. nicht erlaubt) – liegen lassen, schadet nicht.
 
+### A16 (29.11.2026, vom Chef): Hinweis bei extremer fairer Mitte + Vorschlag Deckel (Zweig)
+Warum: 160 bewertete Aktien haben eine faire Mitte über 150 % über dem Kurs, darunter 15 der 80 Aktien mit 7+ Punkten (z. B. AF.PA +753 %,
+BTO.TO +349 %, JAZZ +172 %; Testlauf Chef 29.11.). Meist Sondereffekte (Kundenanzahlungen, Einmalgewinne), siehe „Bekannte Grenzen“.
+Schritte: 1. Ohne Regeländerung (main): in haken/warum ein Hinweis „Faire Mitte weit über Kursziel – Sondereffekt möglich“, wenn faire Mitte
+> 2 × Kursziel oder Abstand > 150 %; in bericht.json Liste "abstand_verdacht" (Ticker, Abstand, Kursziel-Abstand). Keine Punkte ändern.
+2. Nur auf Zweig vorschlag/deckel: faire Mitte höchstens 2 × Kursziel (und Fluglinien als Zykliker als zweite Variante). Vergleich: wie viele
+Aktien verlieren Top-Bedingungen/Punkte, Levins Aktien vorher/nachher. Nicht auf main ohne Levins Ja.
+Tests: Fehlercode 0, "pruefung" leer; Schritt 1: Punkte und faire Mitten aller Aktien gleich, nur Texte neu. Erfolg: Hinweis sichtbar, Zahlen für Levins Entscheidung.
+
+### A17 (29.11.2026, vom Chef): Dashboard „Überblick“ oben auf der Seite
+Warum: Seite seit 25.11. unverändert (Version 32); Levin wünschte am 15.11. „schöner und übersichtlicher“, eine Startseite mit Überblick fehlt.
+Schritte: kleine Leiste über den Reitern aus den vorhandenen Datensätzen (meine, alle, trefferquote): Datenstand, Zahl bewerteter Aktien,
+Zahl mit Top-Bedingungen, Levins Aktien mit Punkten und Änderung (aus aenderungen, falls da), Trefferquote 1 Woche mit Hinweis „wenige Wochen sagen
+wenig“. Kein neuer Datensatz, keine Funktion entfernen, keine Plätze. Ablauf wie Schritt 2e (Kopie dashboard/index.html, Test 1440/390 px,
+runs prüfen). Erfolg: Seite Version 33, keine Konsolenfehler, runs ohne stray_write.
+
+### A18 (29.11.2026, vom Chef): Stichprobe neue Märkte (Hongkong, Japan, Kanada, Australien)
+Warum: Diese Woche +1045 Kürzel, vor allem .T (509 bewertet), .HK (325), .TO (166), .AX (131). Viele HK-Firmen berichten in Renminbi;
+unter den extremen Abständen sind auffällig viele .HK (0293.HK, 1508.HK, 1070.HK, 9618.HK, 6655.HK).
+Schritte: je Lauf 21:41 bis 10 Aktien (zuerst die mit 6+ Punkten und Abstand > 100 % aus .HK/.T/.TO/.AX): Kurs, Kursziel-Mittel, Gewinnschätzung
+und deren Währung mit einer zweiten Quelle (marketscreener, Twelve Data) vergleichen. Abweichung > 10 %: Ursache, bei Datenfehler beheben
+(Währungserkennung, Kürzel sperren). Ergebnis-Tabelle kurz hier unter „Gegenprüfung“. Über 3 Nächte verteilen, dann löschen.
+Erfolg: mind. 25 Aktien geprüft, Fehlerquote bekannt; gefundene Währungsfehler im Code behoben (Test vorher/nachher).
+
 ## Chef – Plan
-### A14 Ergebnis (26.11.2026, Nachtschicht, für den Chef)
-Ein Wachstum „+1y→+2y“ geht nicht, Yahoo hat keine Schätzung für +2y. Vorschlag auf Zweig vorschlag/wachstum: Gewinnsprünge über +200 % (meist
-Sonderkosten im laufenden Jahr, z. B. Merck) nicht mehr auslassen, sondern ohne Wachstum rechnen – dann 52 Aktien mehr bewertet, keine bisherige
-Aktie ändert ihre Punkte, Levins Aktien gleich. Levin wurde im Bericht 26.11. gefragt.
-### 25.11.2026 (Mi) – heute Nacht
-Lage: 3953 Aktien im Programm, alle mit Kurs (Stand 25.11. 19:19 UTC), 3286 bewertet, 516 ausgefallen; Fehlercode 0, pruefung leer.
-Seit So erledigt: A11 (Notizen), A12 (Splits automatisch), A13 Hauptteil (Trend-Rückblick: richtige Richtung, schwach), A7 (Kurse vor 6:30).
-Alle Aufgaben zuletzt SUCCEEDED (Meine Aktien: Datensätze 25.11. 13:35 aktuell). Trefferquote 1 Woche (seit 17.11.): alle Gruppen −1,5 bis
-−1,8 % → kein Unterschied zwischen vielen und wenigen Punkten, nach 1 Woche aber ohne Aussage. Thanksgiving Do 26.11.: US-Börse zu.
-Heute Nacht (21:41, je klein): 1. A13 Rest (Piotroski + Schätzungs-Trend in data/verlauf) – Erfolg: vorhersagekraft.py kann sie ab nächstem
-Schnappschuss messen. 2. A15 (Trefferquote im Dashboard frisch, Beschreibungen) – Erfolg: Datensatz von heute.
-Danach wie geplant: A14 Wachstum (Do–Fr, Zweig). Offen bei Levin: A6 (Aufgaben-Texte), Londoner Fonds sperren.
-
-### 22.11.2026 (So) – Plan für die nächsten 2 Wochen (Budget Nachtschicht 7 % je Nacht, 21:41 je 1 Auftrag)
-Lage: 3502 Aktien im Programm (alle mit Kurs), 3057 bewertet (Testlauf 22.11. 20:35 mit den 150 neuen von So), Fehlercode 0, pruefung leer,
-kuerzel_verdacht leer. Woche: +~1050 Kürzel (2454 am 16.11. → 3502), Screener hat noch 1685 Kandidaten (~11 Abende). Japan schon 286 .T
-(Nikkei-Lücke durch Screener weitgehend gefüllt → keine eigene Recherche mehr nötig). Fehler gefunden und behoben: JBS, Kioxia, Nordea-Art,
-DOM.L/FBNC „doppelt“, BKH/NWE/ITGR (Fusionen). Dashboard: Daten Fr 20.11. 21:36 (Wochenende ok); Datensatz trefferquote seit 18.11. nicht neu
-(A6 fehlt). data/users/me "runs" für den Chef nicht vorhanden → A5.4-Test nur möglich, wenn Levins Sitzung es schreibt.
-Aufgaben: alle letzten Läufe SUCCEEDED. Thanksgiving Do 26.11.: US-Börse zu, Fr 27.11. kurz → fehlende US-Kurse dann kein Fehler.
-1. A11 Notizen entschlacken (So) – Erfolg: < 230 Zeilen, weniger Tokens je Lauf.
-2. A12 Splits automatisch (Mo) – Erfolg: kein falscher Split-Treffer mehr von Hand.
-3. A13 Rückblick-Test Trend (Di–Mi) – Erfolg: data/rueckblick_trend.json mit 3 Jahren.
-4. A14 Vorschlag Wachstum (Do–Fr, Zweig) – Erfolg: Zahl zusätzlich bewerteter Aktien, Entscheidung für Levin.
-5. Tests: A7 (Mo 23.11. Kurse vor 6:30 UTC?) – Lauf 3:41 Di prüft.
-An Levin gefragt: (1) A6 freigeben (Aufgaben-Texte), (2) ~65 Londoner Fonds ohne Kursziel sperren.
-Ergebnis A13 (24.11., für den Chef): Trend-Punkte über 3 Jahre (792 Aktien USA/.DE) mit richtiger Richtung, aber schwach: IC 1 Monat +0,031
-(t 1,32), 3 Monate +0,028 (t 1,17); Trend +2 vs. −2: +0,29 % vs. −0,54 % Mehrrendite pro Monat. Kein Grund, die Trend-Punkte zu streichen
-oder zu verstärken. Details data/rueckblick_trend.json (Grenzen dort).
-Stand Chef-Aufträge 18.11.: A10 Teil 3 erledigt (18.11.), A5.4 behoben (Test offen), Morgenabruf 19.11. geprüft (ok). A3.2 nicht begonnen → jetzt A13.
-
+### 29.11.2026 (So) – Plan für die nächsten 1–2 Wochen
+Lage: 4547 Aktien im Programm (alle mit Kurs), 3833 bewertet, 713 ausgefallen (316 ohne Gewinn, 191 ohne Kursziel); Fehlercode 0, pruefung leer.
+Woche: +1045 Kürzel (3502 → 4547), +776 bewertet (3057 → 3833). Screener: noch 689 Kandidaten (~5 Abende), dann ist die Liste über 1 Mrd. € durch.
+Gut: Übernahmen/Delistings schnell gesperrt (UTZ, HWX.TO, REC.MI, BIPC u. a.), A13–A15 erledigt, Trefferquote im Dashboard täglich frisch.
+Schwach: Seite seit 25.11. gleich, A6/A5-Test weiter offen, keine Antwort von Levin zu A14 und Londoner Fonds.
+Trefferquote (echt, 1 Woche ab 20.11.): 7–10 Punkte +6,0 % (41 Aktien), alle +4,8 %; IC Punkte ≈ 0 (10 Tage) → noch ohne Aussage.
+Alle Aufgaben zuletzt SUCCEEDED. Nächste Zahlen von Levins Aktien: AVGO 09.12.
+1. A16 Hinweis extreme faire Mitte + Vorschlag Deckel (Zweig) – Mo/Di.
+2. A18 Stichprobe neue Märkte – Di–Do (je 10 Aktien).
+3. A17 Überblick im Dashboard – Fr/Sa.
+4. Laufend: A15 (3:41), Screener-Aktien prüfen; nach Ende des Screeners kein Ersatz nötig.
+An Levin gefragt: (1) Deckel faire Mitte (nach A16-Zahlen), (2) A6 Aufgaben-Texte aufräumen (Chef darf nach Ja update_trigger).
+Frühere Pläne kurz: 22.11. (A11 Notizen, A12 Splits, A13 Trend-Rückblick, A14 Wachstum, A7) – alle erledigt; A14 als Zweig vorschlag/wachstum, wartet
+auf Levins Ja (+52 bewertet, keine bisherige Aktie ändert Punkte). 25.11.: A13 Rest + A15 erledigt. A13-Ergebnis: Trend-Punkte richtige Richtung,
+aber schwach (IC 1 Monat +0,031, t 1,32) → so lassen.
 
 ## Bekannte Grenzen und offene Ideen
 - Yahoo-Schätzungen sind oft „bereinigt“ (ohne Sonderkosten); andere Quellen nennen niedrigere Gewinne
