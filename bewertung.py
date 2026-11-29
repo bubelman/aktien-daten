@@ -357,7 +357,7 @@ def texte(z, x):
     if z["revision_pkt"] < 0:
         dagegen.append("Analysten senken Schätzungen")
     if x["zyk"]:
-        dagegen.append("Speicherchips: Gewinn vermutlich nahe der Spitze (2 Punkte Abzug)")
+        dagegen.append("Fluglinie: Gewinn schwankt mit der Konjunktur (2 Punkte Abzug)" if x.get("flug") else "Speicherchips: Gewinn vermutlich nahe der Spitze (2 Punkte Abzug)")
     if z["analysten"] < 5:
         dagegen.append(f"nur {z['analysten']} Analysten")
     # ohne Abzug, erklärt aber fehlende Punkte
@@ -647,7 +647,7 @@ def bewerte(y, fx, alt_by, heute=None):
     )
     zeile["warum"], zeile["finanzen"] = texte(zeile, dict(peg=peg, hoch=hoch, roe=roe, fcf=fcf, nde=nde, zyk=zyk,
                                                           news_kurz=(nw or {}).get("kurz"), heute=heute,
-                                                          finanz=y.get("sektor") == "Financial Services"))
+                                                          finanz=y.get("sektor") == "Financial Services", flug=y.get("branche") == "Airlines"))
     # Rohwerte für die Feinwertung (werden vor dem Speichern entfernt)
     sma = y.get("sma200")
     zeile["_roh"] = dict(abstand=abstand, peg=peg, hoch=hoch, roe=roe, fcf=fcf, nde=nde, marge=y.get("operative_marge"),
