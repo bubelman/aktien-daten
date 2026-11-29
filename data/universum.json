@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-22T02:42:40+00:00",
+ "stand": "2026-11-29T02:44:07+00:00",
  "indizes": {
   "S&P 500": {
    "gefunden": 503,
@@ -263,7 +263,7 @@
     "AMP.MI",
     "AVIO.MI",
     "AZM.MI",
-    "BMED.MI"
+    "BGN.MI"
    ]
   },
   "SMI": {
@@ -619,6 +619,6 @@
   "QRVO",
   "RAMP"
  ],
- "vorher": 3502,
- "nachher": 3502
+ "vorher": 4398,
+ "nachher": 4398
 }
