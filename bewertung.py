@@ -378,9 +378,12 @@ def texte(z, x):
         s.append(f"Die faire Mitte ({kurs_text(m)}) liegt etwa beim Kurs ({kurs_text(k)}).")
     else:
         s.append(f"Die faire Mitte ({kurs_text(m)}) liegt {de(abs(ab), 0)} % {'über' if ab > 0 else 'unter'} dem Kurs ({kurs_text(k)}).")
-    if z.get("kursziel_eur") and (m > 2 * z["kursziel_eur"] or ab > 150):
-        s.append(f"Achtung: Die faire Mitte liegt weit über dem Kursziel der Analysten ({kurs_text(z['kursziel_eur'])}). "
+    if z.get("hinweis_abstand") == "ziel":
+        s.append("Achtung: Die faire Mitte ist mehr als doppelt so hoch wie das Kursziel der Analysten. "
                  "Oft steckt ein Sondereffekt dahinter (z. B. Kundenanzahlungen im Cashflow oder ein Einmalgewinn).")
+    elif z.get("hinweis_abstand") == "abstand":
+        s.append("Achtung: Die faire Mitte liegt mehr als 150 % über dem Kurs. "
+                 "Oft steckt ein Sondereffekt oder ein veraltetes Kursziel dahinter.")
     warum = " ".join(s)
 
     f = []
@@ -584,8 +587,11 @@ def bewerte(y, fx, alt_by, heute=None):
     if kgv > 40:
         haken.append(f"KGV {kgv:.0f}")
     # Auftrag A16 (Chef, 29.11.2026): nur Hinweis, keine Punkte. Steht vorn, damit er unter den ersten 3 Haken sichtbar ist.
-    if rf(mitte) > 2 * round(ziel_eur, 1) or round(abstand * 100) > 150:
+    hinweis_abstand = "ziel" if mitte > 2 * ziel_eur * 1.001 else "abstand" if abstand > 1.5 else None
+    if hinweis_abstand == "ziel":
         haken.insert(0, "Faire Mitte weit über Kursziel – Sondereffekt möglich")
+    elif hinweis_abstand == "abstand":
+        haken.insert(0, "Abstand über 150 % – Sondereffekt möglich")
 
     unter_hoch = (kurs / y["hoch_52w"] - 1) if y.get("hoch_52w") else None
     a = alt_by.get(t, {})
@@ -593,7 +599,7 @@ def bewerte(y, fx, alt_by, heute=None):
         ticker=t, aktie=NAMEN.get(t) or kurzname(a.get("aktie") or (y.get("name_lang") if fx_von(y, fx) == 1.0 else None) or name_wahl(y.get("name"), y.get("name_lang")) or t), status="", punkte=int(punkte),
         kurs_eur=r2(kurs_eur), kgv=round(kgv, 1), wachstum_pct=round(gp, 1), peg=r2(peg),
         fair_lo_eur=rf(lo), fair_hi_eur=rf(hi), fair_mitte_eur=rf(mitte), abstand_pct=round(abstand * 100),
-        kursziel_eur=round(ziel_eur, 1), haken=", ".join(haken[:3]), seit=a.get("seit"), stand=None,
+        kursziel_eur=round(ziel_eur, 1), hinweis_abstand=hinweis_abstand, haken=", ".join(haken[:3]), seit=a.get("seit"), stand=None,
         id=a.get("id"), daten_stand=None, sektor=branche(y), trend=trend, trend_pkt=trend_pkt, revision_pkt=rev_pkt,
         unter_hoch_pct=None if unter_hoch is None else round(unter_hoch * 100),
         schwankung_pct=None if sw is None else round(sw * 100), zahlen_am=y.get("zahlen_am"),
@@ -1115,10 +1121,10 @@ def main():
     statuswechsel = sum(1 for r in liste if alt_by.get(r["ticker"], {}).get("status") not in (None, r["status"]))
     bericht = dict(
         stand_yahoo=Y.get("stand"), eurusd=fx, bewertet=len(zeilen), ausgefallen=ausfall, pruefung=pruef, kuerzel_verdacht=verdacht, split_verdacht=split_v,
-        abstand_verdacht=sorted([dict(ticker=z["ticker"], abstand_pct=z["abstand_pct"],
+        abstand_verdacht=sorted([dict(ticker=z["ticker"], abstand_pct=z["abstand_pct"], grund=z["hinweis_abstand"],
                                       kursziel_abstand_pct=round((z["kursziel_eur"] / z["kurs_eur"] - 1) * 100) if z["kurs_eur"] else None,
                                       punkte=z["punkte"])
-                                 for z in zeilen if z["kursziel_eur"] and (z["fair_mitte_eur"] > 2 * z["kursziel_eur"] or z["abstand_pct"] > 150)],
+                                 for z in zeilen if z.get("hinweis_abstand")],
                                 key=lambda d: -d["abstand_pct"]),
         top=[dict(ticker=t, aktie=by_now[t]["aktie"], kurs_eur=by_now[t]["kurs_eur"], fair=f"{de(by_now[t]['fair_lo_eur'], 0)}–{de(by_now[t]['fair_hi_eur'], 0)} €",
                   punkte=by_now[t]["punkte"], trend=by_now[t]["trend"], zahlen_am=by_now[t]["zahlen_am"]) for t in top],
