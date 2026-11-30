@@ -69,6 +69,15 @@
   .al-top-kurs { font-size: var(--cds-font-size-heading); }
   .al-top-ab { font-size: var(--cds-font-size-heading); font-weight: 600; }
   .al-top-meta { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: flex; flex-wrap: wrap; gap: 2px var(--cds-gap-sm); }
+  .wl-knopf { font: inherit; font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-sm); padding: var(--cds-pad-xs) var(--cds-pad-md); border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-bg); color: var(--color-fg); cursor: pointer; }
+  .wl-knopf[aria-pressed="true"] { border-color: var(--color-ok); color: var(--color-ok); }
+  .wl-knopf:disabled { opacity: .6; cursor: wait; }
+  .wl-tab { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); }
+  .wl-tab th, .wl-tab td { padding: var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); text-align: right; white-space: nowrap; }
+  .wl-tab th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); }
+  .wl-tab th:first-child, .wl-tab td:first-child { text-align: left; white-space: normal; }
+  .wl-wrap { overflow-x: auto; }
+  .wl-weg { font: inherit; font-size: var(--cds-font-size-caption); background: none; border: 0; color: var(--color-fg-muted); cursor: pointer; text-decoration: underline; }
   .al-chip { font-size: var(--cds-font-size-caption); padding: 1px var(--cds-pad-sm); border-radius: 999px; background: var(--color-bg); border: 1px solid var(--color-border-line); white-space: nowrap; }
   .al-range { display: block; width: 100%; height: 28px; }
   .al-range-lbl { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: -2px; }
@@ -194,6 +203,7 @@
   <nav class="al-tabs" role="tablist" aria-label="Bereiche">
     <button type="button" role="tab" data-tab="meine" aria-selected="true">Meine Aktien</button>
     <button type="button" role="tab" data-tab="alle" aria-selected="false">Alle Aktien</button>
+    <button type="button" role="tab" data-tab="watchlist" aria-selected="false">Watchlist</button>
     <button type="button" role="tab" data-tab="methode" aria-selected="false">So wird gerechnet</button>
   </nav>
 
@@ -420,6 +430,15 @@
     </div>
   </section>
 
+  <!-- ========== Watchlist ========== -->
+  <section class="al-panel" id="watchlist" data-panel="watchlist" role="tabpanel" hidden>
+    <p class="al-lead">Hier siehst du, wie sich gemerkte Aktien entwickeln. Merken geht in den Details jeder Aktie mit dem Knopf <b>„👁 Auf die Watchlist“</b>. Gespeichert wird der Stand von diesem Moment: Kurs, Punkte und Feinwert. Die Liste sieht nur du.</p>
+    <p class="al-note wl-unsaved" hidden>Das hat nicht geklappt, nichts wurde gespeichert. Bitte nochmal versuchen.</p>
+    <section class="al-card" id="watchlist-liste">
+      <div data-draw="watchlist" data-source="watchlist alle"></div>
+    </section>
+  </section>
+
   <!-- ========== So wird gerechnet ========== -->
   <section class="al-panel" id="methode" data-panel="methode" role="tabpanel" hidden>
     <section class="al-card" id="trefferquote" data-source="trefferquote">
@@ -549,6 +568,39 @@
     return q;
   };
 
+  // ---------- Watchlist (eigene Merkliste je Person, gespeichert in data/users/<id>/watchlist/eintraege) ----------
+  const wlZahl = (v) => { const x = num(v); return isNaN(x) ? null : x; };
+  const wlRows = () => { const g = daten('watchlist'); return g.status === 'ok' && Array.isArray(g.data) ? g.data.filter((x) => x && x.ticker) : []; };
+  const wlId = (t) => String(t).replace(/[^A-Za-z0-9_.~:@+-]/g, '_');
+  const wlFehler = (ok) => document.querySelectorAll('.wl-unsaved').forEach((p) => { p.hidden = ok; });
+  const wlSchreiben = async (ticker, row) => {
+    let ok = true;
+    try {
+      const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+      if (!db || !user) throw new Error('kein Zugriff');
+      const ref = db.doc(`data/users/${await user.id()}/watchlist/eintraege/${wlId(ticker)}`);
+      if (row) await ref.set(row); else await ref.delete();
+    } catch (e) { ok = false; }
+    wlFehler(ok);
+    return ok;
+  };
+  const wlKnopf = (r) => {
+    const drin = wlRows().some((x) => x.ticker === r.ticker);
+    const text = drin ? '✓ Auf der Watchlist – entfernen' : '👁 Auf die Watchlist';
+    const b = el('button', 'wl-knopf', text);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', String(drin));
+    b.addEventListener('click', async () => {
+      b.disabled = true; b.textContent = 'Speichere …';
+      const row = drin ? null : {ticker: r.ticker, aktie: r.aktie || r.ticker, gemerkt_am: new Date().toISOString(), daten_stand: r.stand || r.daten_stand || null,
+        kurs_eur: wlZahl(r.kurs_eur), punkte: wlZahl(r.punkte), feinwert: wlZahl(r.feinwert), fair_mitte_eur: wlZahl(r.fair_mitte_eur), abstand_pct: wlZahl(r.abstand_pct)};
+      const ok = await wlSchreiben(r.ticker, row);
+      b.disabled = false;
+      b.textContent = ok ? (drin ? '👁 Auf die Watchlist' : '✓ Gespeichert') : text;
+    });
+    return b;
+  };
+
   // ---------- Detailansicht (eine Spalte, nichts doppelt) ----------
   const zeigeDetail = (box, r) => {
     const w = `ticker=${encodeURIComponent(r.ticker)}`;
@@ -565,7 +617,7 @@
     const pb = mark(el('span', 'al-badge', r.punkte + ' von 10 Punkten'), 'punkte');
     chips.append(pb, mark(el('span', 'al-chip', 'Feinwert ' + fmtNum(num(r.feinwert), 0) + ' von 100'), 'feinwert'),
       mark(el('span', 'al-chip ' + (r.top_bedingungen ? 'pos' : 'muted'), r.top_bedingungen ? 'Top-Bedingungen ✓' : 'Top-Bedingungen ✗'), 'top_bedingungen'));
-    kopf.append(nm, el('div', 'al-top-sub', r.ticker + ' · ' + (r.sektor || '–') + ' · ' + region(r.ticker)), chips);
+    kopf.append(nm, el('div', 'al-top-sub', r.ticker + ' · ' + (r.sektor || '–') + ' · ' + region(r.ticker)), chips, wlKnopf(r));
     d.appendChild(kopf);
 
     // 2. Kurs und Abstand groß, 3. faire Spanne
@@ -696,7 +748,7 @@
   });
 
   // ---------- Reiter ----------
-  const TITEL = {meine: 'Meine Aktien', alle: 'Alle Aktien', methode: 'So wird gerechnet'};
+  const TITEL = {meine: 'Meine Aktien', alle: 'Alle Aktien', watchlist: 'Watchlist', methode: 'So wird gerechnet'};
   const zeigeReiter = (name, link) => {
     document.querySelectorAll('.al-tabs [data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === name)));
     document.querySelectorAll('[data-panel]').forEach((p) => { if (p.dataset.panel === name) p.removeAttribute('hidden'); else p.setAttribute('hidden', ''); });
@@ -1007,6 +1059,46 @@
     box.replaceChildren();
     const r = alleAktiv();
     if (r) zeigeDetail(box, r);
+  });
+
+  // ---------- Watchlist-Reiter ----------
+  dash.draw('watchlist', (box) => {
+    box.replaceChildren();
+    const g = daten('watchlist');
+    if (g.status !== 'ok') { box.appendChild(el('p', 'al-note', g.status === 'loading' ? 'Lade …' : 'Die Watchlist ist gerade nicht erreichbar.')); return; }
+    const rows = wlRows().sort((a, b) => String(b.gemerkt_am || '').localeCompare(String(a.gemerkt_am || '')));
+    if (!rows.length) { box.appendChild(el('p', 'al-note', 'Noch keine Aktie gemerkt. Öffne bei „Meine Aktien“ oder „Alle Aktien“ die Details einer Aktie und drück „👁 Auf die Watchlist“.')); return; }
+    const a = daten('alle');
+    const jetzt = new Map((a.status === 'ok' && Array.isArray(a.data) ? a.data : []).map((x) => [x.ticker, x]));
+    const datum = (s) => { const d = new Date(s); return isNaN(d) ? '–' : d.toLocaleDateString('de-DE', {day: '2-digit', month: '2-digit', year: 'numeric'}); };
+    const pfeil = (alt, neu, d) => (isNaN(alt) && isNaN(neu) ? '–' : fmtNum(alt, d) + ' → ' + fmtNum(neu, d));
+    const wrap = el('div', 'wl-wrap');
+    const t = el('table', 'wl-tab');
+    t.dataset.source = 'watchlist';
+    t.dataset.rowKey = 'ticker';
+    const kopf = el('tr');
+    ['Aktie', 'Gemerkt am', 'Kurs damals', 'Kurs jetzt', 'Veränderung', 'Punkte', 'Feinwert', ''].forEach((h) => kopf.appendChild(el('th', '', h)));
+    const th = el('thead'); th.appendChild(kopf); t.appendChild(th);
+    const tb = el('tbody');
+    for (const w of rows) {
+      const n = jetzt.get(w.ticker);
+      const kAlt = num(w.kurs_eur), kNeu = n ? num(n.kurs_eur) : NaN;
+      const veraend = !isNaN(kAlt) && kAlt > 0 && !isNaN(kNeu) ? (kNeu / kAlt - 1) * 100 : NaN;
+      const tr = el('tr'); tr.dataset.key = w.ticker;
+      const c1 = el('td'); c1.append(el('b', '', w.aktie || w.ticker), el('div', 'al-top-sub', w.ticker)); tr.appendChild(c1);
+      tr.appendChild(el('td', '', datum(w.gemerkt_am)));
+      tr.appendChild(el('td', '', fmtKurs(kAlt)));
+      tr.appendChild(el('td', '', n ? fmtKurs(kNeu) : 'nicht bewertet'));
+      tr.appendChild(el('td', cls(veraend), fmtPct1(veraend)));
+      tr.appendChild(el('td', '', pfeil(num(w.punkte), n ? num(n.punkte) : NaN, 0)));
+      tr.appendChild(el('td', '', pfeil(num(w.feinwert), n ? num(n.feinwert) : NaN, 1)));
+      const c8 = el('td'); const weg = el('button', 'wl-weg', 'entfernen'); weg.type = 'button';
+      weg.addEventListener('click', async () => { weg.disabled = true; weg.textContent = '…'; const ok = await wlSchreiben(w.ticker, null); if (!ok) { weg.disabled = false; weg.textContent = 'entfernen'; } });
+      c8.appendChild(weg); tr.appendChild(c8);
+      tb.appendChild(tr);
+    }
+    t.appendChild(tb); wrap.appendChild(t); box.appendChild(wrap);
+    box.appendChild(el('p', 'al-note', 'Veränderung = Kurs jetzt im Vergleich zum Kurs beim Merken. Alle Zahlen aus dem Bewertungsprogramm. Keine Kauf- oder Verkaufsempfehlung.'));
   });
 
   // ---------- Trefferquote ----------
