@@ -104,7 +104,15 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
-- 30.11.2026 15:45 (Chat): **Watchlist** ins Dashboard eingebaut (Levins Wunsch): Knopf „👁 Auf die Watchlist“ in jeder Detailansicht speichert Kurs, Punkte, Feinwert, faire Mitte, Abstand und Datum in data/users/<id>/watchlist/eintraege (nur Levin sieht es); neuer Reiter „Watchlist“ zeigt damals → jetzt. Neuer Datensatz datasets/watchlist (kind store). Seite live jetzt files/index.html v39 – dashboard/index.html im Repo ist älter: nächste Nachtschicht bitte die Kopie aus der Live-Seite erneuern. Nichts davon gibt Punkte.
+- 30.11.2026 (Nachtschicht 21:41, Mo, 2 Agenten: A18-Gegenprüfung, A17-Seite): **A17 erledigt** – Dashboard Version 40 (Commit 4f56c56): Überblick-Leiste über den Reitern
+  (Stand, bewertete Aktien, Zahl mit Top-Bedingungen, Levins Aktien mit Punkten, Trefferquote 1 Woche mit „wenige Wochen sagen wenig“). Nur vorhandene Datensätze (alle, meine,
+  trefferquote), nichts entfernt; lokal getestet 1440/390 px hell/dunkel, 0 Konsolenfehler, 0 stray_write, Zahlen mit Python nachgerechnet. Keine Punkte-Pfeile (kein Feld dafür).
+  Vorher Kopie der Live-Seite v39 (mit Watchlist) in dashboard/index.html (1054cbf). **8 Kürzel gesperrt** (5 Fonds EXG, UTF, ETY, USA, BST; WMK, NGL, NRP ohne Börsenwert/Schätzungen
+  bei Yahoo; Screener 30.11.; alle.json vorher/nachher gleich). **A18 Nacht 2**: 10 Aktien, 3 Währungsfehler HKD/CNY (siehe Gegenprüfung) – nicht behoben, Grund unter Bekannte Grenzen.
+  Prüfung: Fehlercode 0, "pruefung" leer, 3931 bewertet, 765 ausgefallen (337 ohne Gewinn, 213 ohne Kursziel), split_verdacht 32, abstand_verdacht 185.
+  Daten: 4697 Aktien alle mit Kurs 30.11., Grunddaten 30.11. 5:00 UTC, Screener 30.11. +150. Levins Aktien: ENR.DE 6, NVDA 5, AVGO 5, IFX.DE 4, SAP 4 Punkte, ANT nicht bewertet (KGV 204).
+  News: ANT verschiebt Training des nächsten Modells (Reuters 30.11., News-Agenten). Keine Zahlen in den nächsten 7 Tagen (AVGO 09.12.). runs fehlt weiter.
+- 30.11.2026 15:45 (Chat): **Watchlist** ins Dashboard eingebaut (Levins Wunsch): Knopf „👁 Auf die Watchlist“ in jeder Detailansicht speichert Kurs, Punkte, Feinwert, faire Mitte, Abstand und Datum in data/users/<id>/watchlist/eintraege (nur Levin sieht es); neuer Reiter „Watchlist“ zeigt damals → jetzt. Neuer Datensatz datasets/watchlist (kind store). Seite live v39 (Kopie in dashboard/index.html am 30.11. 21:41 erneuert). Nichts davon gibt Punkte.
 - 30.11.2026 (Nachtschicht 3:41, Mo, ohne Agenten): nur Prüfung, keine Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
   3833 bewertet, 713 ausgefallen (316 ohne Gewinn, 191 ohne Kursziel), split_verdacht 36, abstand_verdacht 180. Daten: 4547 = tickers.txt, Grunddaten 29.11. 6:53 UTC,
   4546 mit Kurs 27.11. (eine 26.11.; Wochenende). Screener 29.11. abends noch nicht gelaufen. Trefferquote Stand 27.11. schon hochgeladen → nichts zu tun (A15).
@@ -299,6 +307,12 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   EPS nächstes GJ > 10 % höher als zweite Quelle: 9618.HK (Yahoo 16,62 / SA 13,58 CNY, −18 %), 0293.HK (2,07 / 1,82 HKD), 6655.HK (2,21 / 1,96 CNY, A-Aktie) –
   wohl andere Analystenauswahl. **WGX.AX** Yahoo 0,448/0,547 AUD vs SA 0,67/0,80 (GJ 6/27, 6/28) → +46–50 %, evtl. Perioden-Verschiebung → nachprüfen.
 
+- A18 Nacht 2 (30.11.2026, 1 Hilfs-Agent; stockanalysis.com, marketscreener, investing.com): ok: 1070.HK (HKD), 1860.HK (USD richtig umgerechnet), ALK.AX, RRL.AX, 0425.HK (CNY ×1,1767 richtig).
+  **Währungsfehler (Schätzung in CNY, als HKD genommen, EPS ~15 % zu niedrig, KGV zu hoch → Bewertung eher zu schlecht):** 1688.HK (0,614 = CNY, stockanalysis.com/quote/she/002600/forecast/),
+  0525.HK (marketscreener.com/quote/stock/GUANGSHEN-RAILWAY-COMPANY-6499376/), 9911.HK (Yahoo meldet USD als Berichtswährung; uk.marketscreener.com/quote/stock/NEWBORN-TOWN-INC-103501720/).
+  WGX.AX: Yahoo eps_0y/+1y (0,448/0,547 AUD) wohl noch nicht ins nächste GJ weitergerollt (forwardEps 0,778 ≈ stockanalysis FY28 0,80) → Programm rechnet vorsichtig; RRL.AX ähnlich.
+  SDE.TO: +1y 1,49 vs 1,04 CAD (nur 2 Analysten, andere Auswahl).
+
 ## Offene Aufträge von Levin (die Nachtschicht erledigt sie zuerst, danach ins Protokoll verschieben)
 
 ### A6 (15.11.2026, Nachtschicht): Aufgaben-Texte ändern – braucht Levins Freigabe im Chat
@@ -329,13 +343,6 @@ datasets/trefferquote → data/trefferquote_zeilen.json (nie leer) mit Artifact 
 (if_version) source.url + updated = {at, by: "Claude (Nachtschicht)"} setzen. (Ersetzt A6.1 Schritt 4, bis Levin A6 freigibt.)
 Alte Datei nach Upload nicht löschen können (Löschen wurde am 25.11. nicht erlaubt) – liegen lassen, schadet nicht.
 
-### A17 (29.11.2026, vom Chef): Dashboard „Überblick“ oben auf der Seite
-Warum: Seite seit 25.11. unverändert (Version 32); Levin wünschte am 15.11. „schöner und übersichtlicher“, eine Startseite mit Überblick fehlt.
-Schritte: kleine Leiste über den Reitern aus den vorhandenen Datensätzen (meine, alle, trefferquote): Datenstand, Zahl bewerteter Aktien,
-Zahl mit Top-Bedingungen, Levins Aktien mit Punkten und Änderung (aus aenderungen, falls da), Trefferquote 1 Woche mit Hinweis „wenige Wochen sagen
-wenig“. Kein neuer Datensatz, keine Funktion entfernen, keine Plätze. Ablauf wie Schritt 2e (Kopie dashboard/index.html, Test 1440/390 px,
-runs prüfen). Erfolg: Seite Version 33, keine Konsolenfehler, runs ohne stray_write.
-
 ### A18 (29.11.2026, vom Chef): Stichprobe neue Märkte (Hongkong, Japan, Kanada, Australien)
 Warum: Diese Woche +1045 Kürzel, vor allem .T (509 bewertet), .HK (325), .TO (166), .AX (131). Viele HK-Firmen berichten in Renminbi;
 unter den extremen Abständen sind auffällig viele .HK (0293.HK, 1508.HK, 1070.HK, 9618.HK, 6655.HK).
@@ -343,7 +350,7 @@ Schritte: je Lauf 21:41 bis 10 Aktien (zuerst die mit 6+ Punkten und Abstand > 1
 und deren Währung mit einer zweiten Quelle (marketscreener, Twelve Data) vergleichen. Abweichung > 10 %: Ursache, bei Datenfehler beheben
 (Währungserkennung, Kürzel sperren). Ergebnis-Tabelle kurz hier unter „Gegenprüfung“. Über 3 Nächte verteilen, dann löschen.
 Erfolg: mind. 25 Aktien geprüft, Fehlerquote bekannt; gefundene Währungsfehler im Code behoben (Test vorher/nachher).
-Stand 29.11. (Nacht 1): 10 geprüft (Tabelle unter „Gegenprüfung“), 0 Währungsfehler. Nächste Nacht: weitere 10 (z. B. 1070.HK, 1688.HK, 0525.HK, 1860.HK, WGX.AX nachprüfen).
+Stand 30.11. (Nacht 2): 20 geprüft, 3 Währungsfehler (1688.HK, 0525.HK, 9911.HK: CNY als HKD). Nächste Nacht (3): weitere 5–10, v. a. HK-Firmen mit Bericht in CNY/USD, damit die Fehlerquote sicherer wird; danach Auftrag löschen.
 
 ## Chef – Plan
 ### 29.11.2026 (So) – Plan für die nächsten 1–2 Wochen
@@ -355,7 +362,7 @@ Trefferquote (echt, 1 Woche ab 20.11.): 7–10 Punkte +6,0 % (41 Aktien), alle +
 Alle Aufgaben zuletzt SUCCEEDED. Nächste Zahlen von Levins Aktien: AVGO 09.12.
 1. A16 Hinweis extreme faire Mitte + Vorschlag Deckel (Zweig) – erledigt 29.11. (Zweig vorschlag/deckel wartet auf Levin).
 2. A18 Stichprobe neue Märkte – Di–Do (je 10 Aktien).
-3. A17 Überblick im Dashboard – Fr/Sa.
+3. A17 Überblick im Dashboard – erledigt 30.11. (Seite Version 40).
 4. Laufend: A15 (3:41), Screener-Aktien prüfen; nach Ende des Screeners kein Ersatz nötig.
 An Levin gefragt: (1) Deckel faire Mitte (nach A16-Zahlen), (2) A6 Aufgaben-Texte aufräumen (Chef darf nach Ja update_trigger).
 Frühere Pläne kurz: 22.11. (A11 Notizen, A12 Splits, A13 Trend-Rückblick, A14 Wachstum, A7) – alle erledigt; A14 als Zweig vorschlag/wachstum, wartet
@@ -376,6 +383,9 @@ aber schwach (IC 1 Monat +0,031, t 1,32) → so lassen.
 - Fluglinien (24.11., AF.PA): nicht in ZYKLIKER, KGV oft 3–5, Cashflow mit Kundenanzahlungen → faire Mitte sehr hoch (AF.PA +705 %).
   Idee für den Chef: Fluglinien (Branche „Airlines“, 17 bewertet) als Zykliker zählen – Regeländerung, nur mit Levins Ja und Zweig.
 - ML.PA (Michelin): Yahoo liefert seit dem 14.11. keine Gewinnschätzung und Börsenwert 0 → fällt raus (beobachten).
+- HKD/CNY (A18, 30.11.): Faktor 1,18 ist zu nah an 1, um über forwardEps sicher zu erkennen, ob Schätzungen in CNY oder HKD stehen
+  (schaetz_faktor). Bei 3 von 20 geprüften HK-Aktien CNY als HKD genommen (EPS 15 % zu niedrig, also eher zu schlechte Bewertung). Lösung braucht ein
+  zweites Merkmal (z. B. finanz_waehrung CNY bei H-Aktien und Firmen mit Sitz in China) – erst nach Nacht 3 mit mehr Fällen entscheiden, mit Test vorher/nachher.
 - Noch „Währung unklar“: SHC.L, ABB.ST, EQT.ST, HEXA-B.ST (forwardEps passt zu keiner Umrechnung, Abweichung 25–60 %).
 - Ideen: Rückblick-Test der Trend-Regeln mit Kursdaten; Kurs-Gegenprüfung mit Twelve Data; Hinweis, wenn
   Analystenschätzung deutlich über dem Firmenausblick liegt.
