@@ -1,47 +1,46 @@
 {
-  "stand": "2026-11-27T20:53:48+01:00",
+  "stand": "2026-11-30T07:05:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
       "urteil": "negativ",
-      "kurz": "Huang zurück aber Behördenermittlungen laufen",
-      "grund": "Am 23.11.2026 setzte Nvidia Jensen Huang wieder als Chef ein. In derselben Mitteilung bestätigt Nvidia laufende Ermittlungen von Behörden und eine interne Prüfung wegen eines möglichen ausländischen Geheimdienst-Versuchs; Gegenpunkt: die US-Regierung sieht laut Nvidia kein Sicherheitsrisiko.",
+      "kurz": "Huang zurück aber Behördenprüfungen laufen",
+      "grund": "Huang ist seit etwa 23.11.2026 wieder Chef. Laut Reuters vom 25.11.2026 prüft die SEC Nvidia wegen möglicher Bilanzfragen; Kalifornien hat Nvidia am 19.11. eine Vorladung geschickt, Missouri ermittelt, dazu kommen Sammelklagen.",
       "quellen": [
-        "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
-        "https://www.koreajoongangdaily.com/business/huang-pitches-nvidia-comeback-wsj-reports-sec-probing-the-chipmaker/12978169"
+        "https://www.carriermanagement.com/news/2026/11/25/294391.htm",
+        "https://www.investing.com/news/economy-news/us-justice-department-did-not-open-probe-into-jensen-huang-before-reinstatement-sources-say-5051296"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "UCG.MI": {
       "urteil": "neutral",
-      "kurz": "Commerzbank-Kontrolle genehmigt Orcel wird Chefaufseher",
-      "grund": "Am 26.11.2026 meldete UniCredit, dass alle Genehmigungen für die Kontrolle über die Commerzbank vorliegen. CEO Orcel soll Aufsichtsratschef der Commerzbank werden, Vollzug bis 07.12.2026 geplant.",
+      "kurz": "Commerzbank-Übernahme vor letzter Genehmigung",
+      "grund": "Um den 19.11.2026 Einigung mit Berlin zur Commerzbank-Übernahme. Seit dem 23.11. keine neue Meldung gefunden.",
       "quellen": [
-        "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-bundesregierung-stellt-sich-hinter-orcels-plaene-fuer-den-aufsichtsrat/100273270.html",
-        "https://kfgo.com/2026/11/26/unicredit-pushes-for-commerzbank-management-shake-up-with-ceo-orcel-as-chair/"
+        "https://euronews.com/2026/11/19/commerzbank-welcomes-unicredit-commitments-after-berlin-agreement"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "SAP": {
       "urteil": "neutral",
-      "kurz": "Keine kursrelevanten Pflichtmeldungen",
-      "grund": "Seit dem 20.11.2026 nur kleinere Meldungen: Übernahme von TechWolf abgeschlossen (ca. 24.11.) und unbestätigte Berichte über Stellenabbau (26.11.). Die JPMorgan-Hochstufung vom 09.11. ist älter als 7 Tage.",
+      "kurz": "Keine wichtigen Nachrichten seit 23.11.",
+      "grund": "Seit dem 23.11.2026 keine kursrelevante Meldung. Die JPMorgan-Hochstufung stammt vom 09.11.2026 und ist älter als 7 Tage.",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/sap-aktie-jpmorgan-dreht-auf-overweight-961221"
+        "https://live.deutsche-boerse.com/nachrichten/ANALYSE-FLASH-JPMorgan-hebt-SAP-auf-Overweight---Ziel-auf-275-Euro-384024a4-ccb6-4ca9-b420-d23aca8f15fc"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "AVGO": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Nachrichten",
-      "grund": "Ab dem 20.11.2026 nichts Wesentliches gefunden. Die Abstufung durch Rothschild Redburn um den 13.11. ist älter als 7 Tage, Zahlen kommen im Dezember.",
+      "kurz": "Warten auf Zahlen am 9.12.",
+      "grund": "Vom 23. bis 30.11.2026 keine Firmenmeldung, nur allgemeine Schwäche bei KI-Aktien. Die Q4-Zahlen kommen am 09.12.2026.",
       "quellen": [
-        "https://fool.com/investing/2026/11/13/why-broadcom-stock-dove-today"
+        "https://uk.marketscreener.com/quote/stock/BROADCOM-INC-42668543/calendar/"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "IFX.DE": {
@@ -56,13 +55,12 @@
     },
     "ENR.DE": {
       "urteil": "neutral",
-      "kurz": "Kursschwäche ohne neue Firmennachrichten",
-      "grund": "Ab dem 20.11.2026 keine neue wesentliche Meldung; die Aktie fiel nach KI-Sorgen. Die höheren Ziele für 2030 und der Rückkauf vom 10./11.11. sind älter als 7 Tage.",
+      "kurz": "Kursschwäche ohne neue Firmenmeldung",
+      "grund": "Jahreszahlen und Ziele 2030 kamen am 11.11.2026 und sind älter als 7 Tage. Danach nur Meldungen zum Aktienrückkauf.",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-hier-geht-alles-963642",
-        "https://www.pressetext.com/news/20261110036"
+        "https://stock3.com/news/pta-cms-siemens-energy-ag-bekanntmachung-nach-art-5-abs-1-lit-b-abs-3-der-verordnung-eu-nr-596-2014-31-17397739"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "FSG.L": {
@@ -78,23 +76,22 @@
     },
     "SEZL": {
       "urteil": "neutral",
-      "kurz": "Keine neuen wichtigen Nachrichten",
-      "grund": "Seit dem 20.11.2026 gab es keine wesentlichen Meldungen. Die starken Q3-Zahlen und der angehobene Ausblick vom 04.11.2026 sind älter als 7 Tage.",
+      "kurz": "Keine wichtigen Nachrichten seit 23.11.",
+      "grund": "Letzte Meldung: Start von Sezzle Anywhere in Kanada am 18.11.2026.",
       "quellen": [
-        "https://finviz.com/news/415777/sezzle-reports-third-quarter-2026-results"
+        "https://finviz.com/news/424664/sezzle-anywhere-launches-in-canada-bringing-bnpl-everywhere-visa-is-accepted"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "QNST": {
       "urteil": "neutral",
-      "kurz": "Nur Konferenzteilnahme angekündigt",
-      "grund": "Zuletzt kam nur die Ankündigung der Teilnahme an der Stephens-Konferenz (November 2026). Die Rekordzahlen mit angehobenem Ausblick vom 04.11.2026 sind älter als 7 Tage.",
+      "kurz": "Keine wichtigen Nachrichten seit 23.11.",
+      "grund": "Letzte Meldung: Konferenzteilnahme am 17.11.2026. Rekordzahlen am 04.11.2026, also älter.",
       "quellen": [
-        "https://finviz.com/news/423193/quinstreet-to-participate-at-stephens-annual-investment-conference",
-        "https://www.morningstar.com/news/business-wire/20261104023267/quinstreet-reports-record-fiscal-first-quarter-2027-results"
+        "https://finviz.com/news/423193/quinstreet-to-participate-at-stephens-annual-investment-conference"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "PRGS": {
@@ -109,22 +106,22 @@
     },
     "JAZZ": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Nachrichten",
-      "grund": "Zwischen dem 20. und 27.11.2026 kündigte Jazz nur die Teilnahme an Investorenkonferenzen an. Die Q3-Zahlen von Anfang November liegen außerhalb des Fensters.",
+      "kurz": "Keine wichtigen Nachrichten seit 23.11.",
+      "grund": "Seit dem 23.11.2026 keine kursrelevante Meldung. Q3-Zahlen Anfang November 2026.",
       "quellen": [
-        "https://finviz.com/news/414811/jazz-pharmaceuticals-to-participate-in-upcoming-investor-conferences"
+        "https://finviz.com/news/413488/jazz-pharmaceuticals-announces-third-quarter-2026-financial-results"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "NBIX": {
       "urteil": "neutral",
-      "kurz": "Nur Konferenz- und Kongressauftritte",
-      "grund": "Zuletzt kamen nur Ankündigungen zur Jefferies-Konferenz und zum NEI-Kongress (November 2026). Die Q3-Zahlen von Anfang November sind älter als 7 Tage.",
+      "kurz": "Nur Konferenzteilnahme angekündigt",
+      "grund": "Seit dem 23.11.2026 nur die Teilnahme an einer Jefferies-Konferenz angekündigt.",
       "quellen": [
         "https://finviz.com/news/420450/neurocrine-biosciences-to-present-at-the-2026-jefferies-global-healthcare-conference"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "HTWS.L": {
@@ -139,12 +136,12 @@
     },
     "YOU": {
       "urteil": "neutral",
-      "kurz": "Keine neuen wichtigen Nachrichten",
-      "grund": "Seit dem 20.11.2026 gab es keine wesentlichen Meldungen. Die Q3-Zahlen mit angehobenem Ausblick kamen Anfang November 2026 und zählen nicht mehr.",
+      "kurz": "Keine wichtigen Nachrichten seit 23.11.",
+      "grund": "Letzte Mitteilung am 12.11.2026 (neue App und Rabattaktion). Q3-Zahlen mit höherem Ausblick am 04.11.2026, also älter.",
       "quellen": [
-        "https://finviz.com/news/415116/clear-announces-third-quarter-2026-financial-results"
+        "https://finviz.com/news/421624/great-holiday-travel-does-exist-clear-unveils-a-smarter-travel-app-new-ways-to-gift-and-our-best-deal-of-the-year"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "EPAC": {
@@ -165,26 +162,6 @@
         "https://www.londonstockexchange.com/en/news/article/SAGA/saga-announces-proposed-bond-offering/30d6-16-ba-0e-ee-4de6bd"
       ],
       "datum": "2026-11-27",
-      "von": "News-Agenten"
-    },
-    "SBH": {
-      "urteil": "neutral",
-      "kurz": "Q4 und Ausblick vor dem Zeitraum",
-      "grund": "Die guten Q4-Zahlen und der angehobene Ausblick 2027 kamen am 10.11.2026, also vor den letzten 7 Tagen. Seitdem keine wichtigen Nachrichten.",
-      "quellen": [
-        "https://finviz.com/news/420232/sally-beauty-reports-q4-earnings-above-estimates-and-raises-fy2027-outlook-above-consensus"
-      ],
-      "datum": "2026-11-20",
-      "von": "News-Agenten"
-    },
-    "REZI": {
-      "urteil": "neutral",
-      "kurz": "Q3-Zahlen vor dem Zeitraum",
-      "grund": "Die Q3-Zahlen samt neuem Ausblick kamen am 10.11.2026, also vor mehr als 7 Tagen. Seitdem keine wichtige neue Meldung gefunden.",
-      "quellen": [
-        "https://finviz.com/news/420488/resideo-announces-third-quarter-2026-financial-results-and-updates-2026-outlook"
-      ],
-      "datum": "2026-11-20",
       "von": "News-Agenten"
     },
     "HAUTO.OL": {
@@ -301,23 +278,22 @@
     },
     "PDD": {
       "urteil": "neutral",
-      "kurz": "Gewinn stark aber Umsatz schwächer",
-      "grund": "Am 19.11.2026 meldete PDD für Q3 einen bereinigten Gewinn von 31 Mrd. Yuan, der Umsatz von 108,3 Mrd. Yuan lag aber unter der Erwartung von 115,3 Mrd. Gute und schlechte Punkte gleichen sich aus.",
+      "kurz": "Q3-Zahlen kamen vor dem Zeitraum",
+      "grund": "Q3-Zahlen am 19.11.2026: Gewinn über, Umsatz unter Erwartung. Seit dem 23.11. nichts Wesentliches.",
       "quellen": [
-        "https://www.newsquawk.com/headlines/pdd-holdings-inc-pdd-q3-2026-cny-adj-net-income-31bln-revenue-1083bln-exp-1153bln",
-        "https://www.quiverquant.com/news/PDD+Holdings+Reports+Third+Quarter+2026+Unaudited+Financial+Results"
+        "https://www.tikr.com/blog/pdd-holdings-soars-6-on-forecast-beating-third-quarter-earnings"
       ],
-      "datum": "2026-11-26",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "WGX.AX": {
       "urteil": "neutral",
-      "kurz": "Nur Hauptversammlung am 26. November",
-      "grund": "In den letzten 7 Tagen keine wichtigen Meldungen gefunden. Die Hauptversammlung ist am 26.11.2026 in Perth.",
+      "kurz": "Hauptversammlung ohne Überraschung",
+      "grund": "Hauptversammlung am 26.11.2026 in Perth, keine neuen Prognosen gefunden. Letzte Quartalszahlen am 21.10.2026.",
       "quellen": [
         "https://scanx.trade/stock-market-news/companies/westgold-resources-sets-2026-agm-november-26-perth/49429738"
       ],
-      "datum": "2026-11-24",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "1980.T": {
@@ -350,24 +326,22 @@
     },
     "VU.PA": {
       "urteil": "neutral",
-      "kurz": "Pricer-Übernahme und Vusion-2030-Ziele",
-      "grund": "Am 17.11.2026 kündigte Vusion ein empfohlenes Übernahmeangebot für Pricer an. Am 18.11.2026 folgte der Kapitalmarkttag mit dem Ziel von ca. 3 Mrd. € Umsatz bis 2030; danach nichts Wesentliches.",
+      "kurz": "Keine neue Meldung seit 23.11.",
+      "grund": "Seit dem 23.11.2026 nichts Neues. Übernahmeangebot für Pricer (17.11.) und dm-Großauftrag (18.11.) sind älter.",
       "quellen": [
-        "https://www.actusnews.com/en/vusiongroup/pr/2026/11/17/vusion-announces-a-recommended-public-takeover-offer-to-the-shareholders-of-pricer",
-        "https://www.marketscreener.com/news/vusiongroup-vusion-announces-a-recommended-public-takeover-offer-to-the-shareholders-of-pricer-ce785edfde80fe25",
-        "https://www.finanznachrichten.de/nachrichten-2026-11/70161523-vusion-unveils-its-strategic-ambitions-for-2030-650.htm"
+        "https://www.ideal-investisseur.fr/actions-b/laction-vusion-signe-185-sur-un-mois-apres-son-plan-vusion-2030/29717.html"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "EMR.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Nachrichten",
-      "grund": "Zwischen dem 20. und 27.11.2026 fand sich keine wesentliche Meldung. Zuletzt stufte Canaccord Genuity am 06.11.2026 auf Buy hoch.",
+      "kurz": "Keine wichtigen Nachrichten gefunden",
+      "grund": "Seit dem 23.11.2026 keine kursrelevante Meldung. Letzter Quartalsbericht am 19.10.2026.",
       "quellen": [
-        "https://www.ad-hoc-news.de/boerse/news/nebenwerte/emerald-resources-stock-gets-buy-upgrade-despite-okvau-slowdown/70501536"
+        "https://announcements.asx.com.au/asxpdf/20261019/pdf/075htx77pvf57y.pdf"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "CHA": {
@@ -388,6 +362,46 @@
         "https://www.investing.com/news/stock-market-news/why-is-tal-education-stock-sliding-today-93CH-4982106"
       ],
       "datum": "2026-11-27",
+      "von": "News-Agenten"
+    },
+    "OBM.AX": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen Nachrichten gefunden",
+      "grund": "Seit dem 23.11.2026 keine kursrelevante Meldung gefunden.",
+      "quellen": [
+        "https://www.investsmart.com.au/security/asx/obm/ora-banda-mining-ltd/announcements"
+      ],
+      "datum": "2026-11-30",
+      "von": "News-Agenten"
+    },
+    "WAF.AX": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen Nachrichten gefunden",
+      "grund": "Seit dem 23.11.2026 keine kursrelevante Meldung. Treffer zu Burkina Faso stammen von 2025.",
+      "quellen": [
+        "https://www.fool.com.au/2026/10/08/west-african-resources-delivers-record-q3-gold-output-on-track-for-2026-targets/"
+      ],
+      "datum": "2026-11-30",
+      "von": "News-Agenten"
+    },
+    "BTO.TO": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen Nachrichten seit 23.11.",
+      "grund": "Seit dem 23.11.2026 nichts Neues. Am 04.11.2026 Kostenprognose gesenkt, Produktionsprognose bestätigt.",
+      "quellen": [
+        "https://www.engineeringnews.co.za/article/b2gold-lowers-full-year-aisc-guidance-maintains-production-guidance-2026-11-05"
+      ],
+      "datum": "2026-11-30",
+      "von": "News-Agenten"
+    },
+    "6490.T": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen Nachrichten gefunden",
+      "grund": "Seit dem 23.11.2026 keine kursrelevante Meldung. Halbjahreszahlen Anfang November.",
+      "quellen": [
+        "https://s.minkabu.jp/news/4669144"
+      ],
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     }
   }
