@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-30T07:05:00+01:00",
+  "stand": "2026-11-30T20:58:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -45,12 +45,12 @@
     },
     "IFX.DE": {
       "urteil": "neutral",
-      "kurz": "Kurszielsenkungen ohne Abstufungen",
-      "grund": "Am 26.11.2026 senkte die Deutsche Bank ihr Kursziel, Abstufungen gab es nicht. Am 25.11. schloss Infineon den Aktienrückkauf ab.",
+      "kurz": "Kurszielsenkung ohne Abstufung",
+      "grund": "Am 26.11.2026 senkte die Deutsche Bank ihr Kursziel, Abstufungen gab es nicht. Der Aktienrückkauf lief bis 27.11.2026.",
       "quellen": [
         "https://www.boerse-express.com/news/articles/infineon-aktie-ki-strom-treibt-rebound-961433"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "ENR.DE": {
@@ -187,12 +187,13 @@
     },
     "ANT": {
       "urteil": "neutral",
-      "kurz": "Börsengang knapp vor Zeitraum",
-      "grund": "Anthropic ging am 19.11.2026 zu 83 Dollar je Aktie an die Nasdaq. Danach keine weiteren wesentlichen Meldungen gefunden.",
+      "kurz": "Training des nächsten Modells verschoben",
+      "grund": "Laut Reuters vom 30.11.2026 verschiebt Anthropic das Training seines nächsten Modells um mindestens sechs Wochen auf Januar und führt eine Wartezeit von 14 Tagen ein. Die Aktie stieg am Montag um etwa 10 %.",
       "quellen": [
-        "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+        "https://www.investing.com/news/stock-market-news/anthropic-to-adopt-waiting-period-before-using-frontier-ai-to-improve-future-ai-models-5056133",
+        "https://www.investing.com/news/stock-market-news/anthropics-slide-tests-wall-streets-lofty-bets-on-future-ai-profits-5051214"
       ],
-      "datum": "2026-11-27",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "YMM": {
@@ -307,11 +308,11 @@
     "BDT.TO": {
       "urteil": "neutral",
       "kurz": "Keine neuen Meldungen",
-      "grund": "Vom 18. bis 25.11.2026 nichts Wichtiges. Aufträge über 1,1 Mrd. CAD kamen am 04.11.2026.",
+      "grund": "Vom 23. bis 30.11.2026 nichts Wichtiges gefunden. Die letzten großen Aufträge über 1,1 Mrd. CAD kamen am 04.11.2026.",
       "quellen": [
         "https://www.securities.io/es/bird-construction-expands-canadian-work-program-with-1-1-billion-in-awards/"
       ],
-      "datum": "2026-11-25",
+      "datum": "2026-11-30",
       "von": "News-Agenten"
     },
     "TRE.MC": {
@@ -400,6 +401,16 @@
       "grund": "Seit dem 23.11.2026 keine kursrelevante Meldung. Halbjahreszahlen Anfang November.",
       "quellen": [
         "https://s.minkabu.jp/news/4669144"
+      ],
+      "datum": "2026-11-30",
+      "von": "News-Agenten"
+    },
+    "ALK.AX": {
+      "urteil": "neutral",
+      "kurz": "Bohrfund bei Rockley ohne Ausblick",
+      "grund": "Am 17.11.2026 meldete Alkane Kupfer-Zink-Funde im Rockley-Projekt. Seit dem 23.11.2026 nichts Wichtiges gefunden.",
+      "quellen": [
+        "https://menafn.com/1111979332/Massive-Sulphide-Discovery-At-The-Rockley-Project"
       ],
       "datum": "2026-11-30",
       "von": "News-Agenten"
