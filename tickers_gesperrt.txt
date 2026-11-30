@@ -36,5 +36,5 @@ ETY 30.11.2026 Fonds (Eaton Vance Tax-Managed Diversified Equity Income Fund); S
 USA 30.11.2026 Fonds (Liberty All-Star Equity Fund); Screener 30.11., kuerzel_verdacht
 BST 30.11.2026 Fonds (BlackRock Science and Technology Trust); Screener 30.11., kuerzel_verdacht
 WMK 30.11.2026 Yahoo ohne Börsenwert und Gewinnschätzungen (Weis Markets), nicht bewertbar; Screener 30.11., kuerzel_verdacht
-NGL 30.11.2026 Yahoo ohne Börsenwert und Gewinnschätzungen (NGL Energy Partners LP), nicht bewertbar; Screener 30.11., kuerzel_verdacht
+NGL 30.11.2026 Yahoo ohne Börsenwert, Kursziel und eps_forward (NGL Energy Partners LP; nur 1 Analyst mit Jahresschätzung), nicht bewertbar; Screener 30.11., kuerzel_verdacht
 NRP 30.11.2026 Yahoo ohne Börsenwert und Gewinnschätzungen (Natural Resource Partners LP), nicht bewertbar; Screener 30.11., kuerzel_verdacht

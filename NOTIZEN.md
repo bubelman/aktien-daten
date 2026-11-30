@@ -107,7 +107,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
 - 30.11.2026 (Nachtschicht 21:41, Mo, 2 Agenten: A18-Gegenprüfung, A17-Seite): **A17 erledigt** – Dashboard Version 40 (Commit 4f56c56): Überblick-Leiste über den Reitern
   (Stand, bewertete Aktien, Zahl mit Top-Bedingungen, Levins Aktien mit Punkten, Trefferquote 1 Woche mit „wenige Wochen sagen wenig“). Nur vorhandene Datensätze (alle, meine,
   trefferquote), nichts entfernt; lokal getestet 1440/390 px hell/dunkel, 0 Konsolenfehler, 0 stray_write, Zahlen mit Python nachgerechnet. Keine Punkte-Pfeile (kein Feld dafür).
-  Vorher Kopie der Live-Seite v39 (mit Watchlist) in dashboard/index.html (1054cbf). **8 Kürzel gesperrt** (5 Fonds EXG, UTF, ETY, USA, BST; WMK, NGL, NRP ohne Börsenwert/Schätzungen
+  Vorher Kopie der Live-Seite v39 (mit Watchlist) in dashboard/index.html (1054cbf). **8 Kürzel gesperrt** (5 Fonds EXG, UTF, ETY, USA, BST; WMK, NRP ohne Börsenwert/Schätzungen, NGL ohne Börsenwert/Kursziel
   bei Yahoo; Screener 30.11.; alle.json vorher/nachher gleich). **A18 Nacht 2**: 10 Aktien, 3 Währungsfehler HKD/CNY (siehe Gegenprüfung) – nicht behoben, Grund unter Bekannte Grenzen.
   Prüfung: Fehlercode 0, "pruefung" leer, 3931 bewertet, 765 ausgefallen (337 ohne Gewinn, 213 ohne Kursziel), split_verdacht 32, abstand_verdacht 185.
   Daten: 4697 Aktien alle mit Kurs 30.11., Grunddaten 30.11. 5:00 UTC, Screener 30.11. +150. Levins Aktien: ENR.DE 6, NVDA 5, AVGO 5, IFX.DE 4, SAP 4 Punkte, ANT nicht bewertet (KGV 204).
