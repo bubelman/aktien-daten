@@ -104,6 +104,10 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 30.11.2026 (Nachtschicht 3:41, Mo, ohne Agenten): nur Prüfung, keine Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
+  3833 bewertet, 713 ausgefallen (316 ohne Gewinn, 191 ohne Kursziel), split_verdacht 36, abstand_verdacht 180. Daten: 4547 = tickers.txt, Grunddaten 29.11. 6:53 UTC,
+  4546 mit Kurs 27.11. (eine 26.11.; Wochenende). Screener 29.11. abends noch nicht gelaufen. Trefferquote Stand 27.11. schon hochgeladen → nichts zu tun (A15).
+  Levins Aktien: ENR.DE 6, NVDA 5, AVGO 5, SAP 4, IFX.DE 4, ANT 2 Punkte. Keine Zahlen am Vorabend, heute keine Termine (AVGO 09.12.).
 - 29.11.2026 (Nachtschicht 21:41, So, 2 Agenten: A18-Gegenprüfung, Prüf-Agent): **A16 erledigt.** Schritt 1 auf main (Commits 9eed0ca, a5d6824): Haken vorn
   „Faire Mitte weit über Kursziel – Sondereffekt möglich“ (Mitte > 2 × Kursziel, 104 Aktien) bzw. „Abstand über 150 % – Sondereffekt möglich“ (76), Satz in warum,
   Feld hinweis_abstand, bericht.json "abstand_verdacht". Test: nur haken/warum/hinweis_abstand bei 180 Aktien anders, Punkte/faire Werte gleich, Levins Aktien ohne Hinweis.
