@@ -104,6 +104,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 30.11.2026 15:45 (Chat): **Watchlist** ins Dashboard eingebaut (Levins Wunsch): Knopf „👁 Auf die Watchlist“ in jeder Detailansicht speichert Kurs, Punkte, Feinwert, faire Mitte, Abstand und Datum in data/users/<id>/watchlist/eintraege (nur Levin sieht es); neuer Reiter „Watchlist“ zeigt damals → jetzt. Neuer Datensatz datasets/watchlist (kind store). Seite live jetzt files/index.html v39 – dashboard/index.html im Repo ist älter: nächste Nachtschicht bitte die Kopie aus der Live-Seite erneuern. Nichts davon gibt Punkte.
 - 30.11.2026 (Nachtschicht 3:41, Mo, ohne Agenten): nur Prüfung, keine Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
   3833 bewertet, 713 ausgefallen (316 ohne Gewinn, 191 ohne Kursziel), split_verdacht 36, abstand_verdacht 180. Daten: 4547 = tickers.txt, Grunddaten 29.11. 6:53 UTC,
   4546 mit Kurs 27.11. (eine 26.11.; Wochenende). Screener 29.11. abends noch nicht gelaufen. Trefferquote Stand 27.11. schon hochgeladen → nichts zu tun (A15).
