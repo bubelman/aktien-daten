@@ -31,6 +31,13 @@
     .al-kpi:nth-child(n+3) { border-top: 1px solid var(--color-border-line); }
   }
 
+  /* Überblick-Leiste ganz oben (nur Punkte und Feinwert, keine Plätze) */
+  .al-kurz { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--cds-gap-md); margin: 0; padding: var(--cds-pad-xs) var(--cds-pad-md); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.5; min-width: 0; }
+  .al-kurz > span { min-width: 0; }
+  .al-kurz b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+  .al-kurz-meine > span { white-space: nowrap; }
+  .al-kurz-meine > span + span::before { content: "· "; color: var(--color-fg-muted); }
+
   /* Reiter */
   .al-tabs { display: flex; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); overflow-x: auto; scrollbar-width: none; position: sticky; top: 0; z-index: 3; background: var(--color-bg); }
   .al-tabs button { font: inherit; font-size: var(--cds-font-size-body); background: none; border: 0; border-bottom: 2px solid transparent; color: var(--color-fg-muted); padding: var(--cds-pad-sm) var(--cds-pad-md); cursor: pointer; white-space: nowrap; margin-bottom: -1px; }
@@ -199,6 +206,13 @@
     <h1 id="al-titel">Meine Aktien</h1>
     <span class="al-stand">Stand <span class="al-ph" data-draw="stand" data-source="meine_ueberblick"></span></span>
   </header>
+
+  <p class="al-kurz" id="kurz" aria-label="Überblick">
+    <span>Stand <b class="al-ph" data-draw="kurz_stand" data-source="alle"></b></span>
+    <span><b class="al-ph" data-draw="kurz_bewertet" data-source="alle"></b> bewertet, <b class="al-ph" data-draw="kurz_top" data-source="alle"></b> mit Top-Bedingungen</span>
+    <span>Meine: <span class="al-kurz-meine al-ph" data-draw="kurz_meine" data-source="meine"></span></span>
+    <span>Trefferquote 1 Woche: <span class="al-ph" data-draw="kurz_tq" data-source="trefferquote"></span> (wenige Wochen sagen wenig)</span>
+  </p>
 
   <nav class="al-tabs" role="tablist" aria-label="Bereiche">
     <button type="button" role="tab" data-tab="meine" aria-selected="true">Meine Aktien</button>
@@ -1186,5 +1200,50 @@
     tab.appendChild(tb);
     const hulle = el('div', 'al-vk-wrap'); hulle.appendChild(tab);
     box.appendChild(hulle);
+  });
+
+  // ---------- Überblick-Leiste ganz oben (aus alle, meine, trefferquote; nur Punkte, keine Plätze) ----------
+  dash.draw('kurz_stand', (e) => {
+    const rows = alleZeilen();
+    const st = rows ? (rows.find((r) => r.stand) || {}).stand : null;
+    const d = st ? new Date(st) : null;
+    e.textContent = d && !isNaN(d) ? new Intl.DateTimeFormat('de-DE', {day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin'}).format(d) : '';
+  });
+  dash.draw('kurz_bewertet', (e) => { const rows = alleZeilen(); e.textContent = rows ? nf(0).format(rows.length) : ''; });
+  dash.draw('kurz_top', (e) => { const rows = alleZeilen(); e.textContent = rows ? nf(0).format(rows.filter((r) => r.top_bedingungen === true).length) : ''; });
+  dash.draw('kurz_meine', (box) => {
+    box.replaceChildren();
+    const g = daten('meine');
+    if (g.status !== 'ok') return;
+    const rows = echte(g.data).sort((a, b) => (bewertet(a) === bewertet(b) ? (bewertet(a) ? num(a.rang) - num(b.rang) : 0) : (bewertet(a) ? -1 : 1)));
+    if (!rows.length) { box.textContent = 'noch keine'; return; }
+    for (const r of rows) {
+      const w = `ticker=${encodeURIComponent(r.ticker)}`;
+      if (box.firstChild) box.appendChild(document.createTextNode(' '));
+      const s = el('span', '', r.ticker + ' ');
+      if (bewertet(r)) {
+        const p = el('b', '', String(r.punkte)); p.dataset.field = 'punkte'; p.dataset.where = w;
+        s.appendChild(p);
+        s.title = (r.aktie || r.ticker) + ': ' + r.punkte + ' von 10 Punkten, Feinwert ' + fmtNum(num(r.feinwert), 0);
+      } else {
+        s.appendChild(el('span', '', '–'));
+        s.title = (r.aktie || r.ticker) + ': nicht bewertet' + (r.grund ? ' (' + r.grund + ')' : '');
+      }
+      box.appendChild(s);
+    }
+  });
+  dash.draw('kurz_tq', (e) => {
+    e.replaceChildren();
+    const g = daten('trefferquote');
+    if (g.status !== 'ok') return;
+    const zr = tqZeilen().filter((r) => r.zeitraum === '1 Woche');
+    const top = zr.find((r) => /^7/.test(String(r.gruppe)));
+    const alleZ = zr.find((r) => /^alle/i.test(String(r.gruppe)));
+    const alleWert = alleZ ? num(alleZ.schnitt_pct) : num((zr.find((r) => r.alle_schnitt_pct != null) || {}).alle_schnitt_pct);
+    if (!top && isNaN(alleWert)) { e.textContent = 'noch keine Auswertung'; return; }
+    const teil = (label, v) => { const s = el('span', '', label + ' '); s.appendChild(el('b', cls(v), fmtPct1(v))); return s; };
+    if (top) e.appendChild(teil('7–10 Pkt.', num(top.schnitt_pct)));
+    if (top && !isNaN(alleWert)) e.appendChild(document.createTextNode(', '));
+    if (!isNaN(alleWert)) e.appendChild(teil('alle', alleWert));
   });
 </script>
