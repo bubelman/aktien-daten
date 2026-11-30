@@ -1,28 +1,7 @@
 {
- "stand": "2026-11-27T12:10:00+01:00",
+ "stand": "2026-11-30T12:05:00+01:00",
  "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
  "aktien": {
-  "NVDA": {
-   "grund": "Meisterwähnte Aktie auf Reddit (2525 Erwähnungen in 24 Stunden); am 24.11. fast −6 % beim Ausverkauf der Chip-Aktien, am 25.11. vorbörslich weiter schwach.",
-   "quellen": [
-    "https://altindex.com/reddit-stocks",
-    "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html"
-   ],
-   "datum": "2026-11-25",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "DELL": {
-   "grund": "Zahlen am 24.11. über den Erwartungen mit höherer Jahresprognose (KI-Auftragsbestand 132 Mrd. $); auf Reddit 727 Erwähnungen in 24 Stunden (+1018 %), auf Stocktwits im Trend; Kurs im letzten Monat −37 %.",
-   "quellen": [
-    "https://altindex.com/reddit-stocks",
-    "https://finviz.com/news/423394/dell-must-prove-its-95-billion-ai-backlog-can-convert-despite-memory-constraints",
-    "https://trendspider.com/markets/trending-on-stocktwits/"
-   ],
-   "datum": "2026-11-25",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
   "APP": {
    "grund": "+44 % in einem Monat nach Rekord-Quartal (Umsatz +55 % auf 2,18 Mrd. $) und höherem Ausblick.",
    "quellen": [
@@ -30,34 +9,6 @@
     "https://stockanalysis.com/news/applovin-q3-2026-earnings/"
    ],
    "datum": "2026-11-27",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "SAN.PA": {
-   "grund": "+32 % in einem Monat nach Quartalszahlen über den Erwartungen, Kurs auf Mehrwochenhoch.",
-   "quellen": [
-    "https://en.ilsole24ore.com/art/sanofi-soars-on-the-paris-stock-exchange-as-results-beat-expectations-AJVWiCzB",
-    "https://tradingeconomics.com/san:fp/news/570410"
-   ],
-   "datum": "2026-11-26",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "HPQ": {
-   "grund": "+11,5 % am 25.11. nach Quartalszahlen (Umsatz 16,0 Mrd. $, +9,3 %).",
-   "quellen": [
-    "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026"
-   ],
-   "datum": "2026-11-26",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "CHTR": {
-   "grund": "+40 % in einem Monat, dabei +11 % an einem Tag nach einem Rückkaufangebot für Anleihen über 1,5 Mrd. $.",
-   "quellen": [
-    "https://www.tikr.com/blog/charter-soars-11-on-1-5-billion-tender-offer-for-long-dated-notes"
-   ],
-   "datum": "2026-11-26",
    "staerke": 2,
    "von": "Aktien-Scout"
   },
@@ -99,6 +50,36 @@
    ],
    "datum": "2026-11-27",
    "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "XERS": {
+   "grund": "+69 % in einem Monat nach starken Quartalszahlen: Recorlev-Umsatz fast verdoppelt, Ziel für 2030 auf über 1 Mrd. $ angehoben; Kurs auf Mehrjahreshoch.",
+   "quellen": [
+    "https://www.ibtimes.com.au/xeris-biopharma-shares-surge-revenue-forecast-1877967",
+    "https://finviz.com/news/417295/xeris-biopharma-beats-as-recorlev-nearly-doubles-revenue-growth-reaccelerates-and-the-2030-target-jumps-to-1-billion"
+   ],
+   "staerke": 2,
+   "datum": "2026-11-30",
+   "von": "Aktien-Scout"
+  },
+  "NXT.AX": {
+   "grund": "+67 % in einem Monat, nachdem Goodman und Digital Realty überraschend große Anteile gekauft haben; Anleger setzen auf eine Übernahme.",
+   "quellen": [
+    "https://www.marketindex.com.au/news/nextdc-shares-surge-42-as-goodman-and-digital-realty-raid-the-register",
+    "https://www.ibtimes.com.au/nextdc-shares-rise-goodman-digital-realty-stakes-1878005"
+   ],
+   "staerke": 3,
+   "datum": "2026-11-30",
+   "von": "Aktien-Scout"
+  },
+  "VRDN": {
+   "grund": "+60 % in einem Monat nach guten Studiendaten (VRDN-008) und weil die Markteinführung des ersten Mittels näher rückt.",
+   "quellen": [
+    "https://finance.yahoo.com/sectors/healthcare/articles/viridian-vrdn-climbs-33-looming-015056361.html",
+    "https://finviz.com/news/418916/viridian-therapeutics-announces-positive-vrdn-008-phase-1-results-supporting-potential-best-in-class-profile-with-every-8-week-subcutaneous-dosing"
+   ],
+   "staerke": 2,
+   "datum": "2026-11-30",
    "von": "Aktien-Scout"
   }
  }
