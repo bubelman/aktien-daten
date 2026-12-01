@@ -104,6 +104,12 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 01.12.2026 (Nachtschicht 3:41, Di, ohne Agenten): nur Prüfung, keine Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
+  3931 bewertet, 757 ausgefallen (337 ohne Gewinn, 205 ohne Kursziel, 105 Wachstum), split_verdacht 31, abstand_verdacht 184. Daten: 4689 = tickers.txt, Grunddaten 30.11. 5:00 UTC,
+  4686 mit Kurs 30.11. (US-Schluss da); BBBY, ACT.DE 27.11., OCI.AS 26.11. (ohne Börsenwert, beobachten). Screener 30.11. abends noch nicht gelaufen. Trefferquote Stand 27.11. schon hochgeladen (A15: nichts zu tun).
+  Kurssprünge > 30 %: **VTY.L −75 %** (206 → 51 p) echt: Kapitalerhöhung 500 Mio. £ (cityam.com/vistry-taps-shareholders-for-500m-as-housebuilder-faces-huge-loss/), Kursziel bei Yahoo noch alt, 0 Punkte;
+  SMMT +92 %, CABO +49 % (Börsenwert nur 12 Mio. $), 2020.OL +35 % – alle drei nicht bewertet. Kurse NVDA 152,55 $, AVGO 324,30 $, ANT 106,45 $ (+15,9 %) = Twelve Data.
+  Levins Aktien: ENR.DE 6, NVDA 5, AVGO 5, IFX.DE 4, SAP 4 Punkte, ANT nicht bewertet (KGV 208). Keine Zahlen am Vorabend, heute keine Termine (AVGO 09.12.).
 - 30.11.2026 (Nachtschicht 21:41, Mo, 2 Agenten: A18-Gegenprüfung, A17-Seite): **A17 erledigt** – Dashboard Version 40 (Commit 4f56c56): Überblick-Leiste über den Reitern
   (Stand, bewertete Aktien, Zahl mit Top-Bedingungen, Levins Aktien mit Punkten, Trefferquote 1 Woche mit „wenige Wochen sagen wenig“). Nur vorhandene Datensätze (alle, meine,
   trefferquote), nichts entfernt; lokal getestet 1440/390 px hell/dunkel, 0 Konsolenfehler, 0 stray_write, Zahlen mit Python nachgerechnet. Keine Punkte-Pfeile (kein Feld dafür).
