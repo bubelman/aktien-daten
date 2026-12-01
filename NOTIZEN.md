@@ -286,6 +286,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   Ausgelassen: AF.PA und 9201.T (Fluglinien-Muster), KTB (Lee-Verkauf, Zahlen im Umbruch). Hype-Liste: 10 Aktien (neu INSM, GKOS, SPCX; erneuert APP, KYMR; ALAB, CMG, CRWV entfernt).
 - 30.11.2026 (Scout 11:48): keine neue Aktie (keine Hochstufungen nach dem 26.11. mit Quelle gefunden). Gemeldet: OBM.AX, WGX.AX (+2 Punkte seit 24.11.),
   6490.T, 4568.T, ETON. Hype-Liste: 8 Aktien (neu XERS, NXT.AX, VRDN; NVDA, DELL, SAN.PA, HPQ, CHTR nach 3 Tagen entfernt). Reddit/Stocktwits-Seiten waren nicht abrufbar.
+- 01.12.2026 (Aufpasser 9:13): Schnappschuss vom 30.11. fehlte (geplanter GitHub-Lauf Mo 22:37 UTC wurde nicht gestartet). Workflow schnappschuss.yml von Hand gestartet, data/verlauf/2026-11-30.json ist da.
 
 ## Gegenprüfung mit dem Internet (Nachtschicht, reihum)
 - ENR.DE: 15.11.2026 – Kurs 131,28 €, Kursziel-Durchschnitt 192,21 € (28 Analysten), Gewinn GJ 2028 8,48 € – alles gleich wie
