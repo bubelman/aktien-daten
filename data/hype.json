@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T12:10:00+01:00",
+ "stand": "2026-12-02T11:53:05+01:00",
  "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
  "aktien": {
   "XERS": {
@@ -33,51 +33,53 @@
    "von": "Aktien-Scout"
   },
   "ANT": {
-   "grund": "Am 30.11. +15,9 %; auf Reddit am 1.12. am zweithäufigsten erwähnt (1.030 Erwähnungen, +267 %).",
+   "grund": "542 Erwähnungen auf Reddit in 24 Stunden; Baird empfiehlt am 1.12. Kaufen.",
    "quellen": [
-    "https://altindex.com/reddit-stocks",
-    "https://www.benzinga.com/markets/equities/26/11/63515160/ant-nvda-panw-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week"
+    "https://altindex.com/wallstreetbets",
+    "https://dailytradealert.com/2026/12/01/analyst-upgrades-and-downgrades-for-tuesday-12-1/"
    ],
-   "datum": "2026-12-01",
    "staerke": 3,
+   "datum": "2026-12-02",
    "von": "Aktien-Scout"
   },
   "NVDA": {
-   "grund": "Auf Reddit am 1.12. die meisten Erwähnungen (1.441, +109 %), dazu viel Gesprächsstoff in der Woche.",
+   "grund": "Meisterwähnte Aktie auf Reddit (über 1.000 Erwähnungen in 24 Stunden); +2,7 % am 1.12. nach Vorstellung von „Kyber Galaxy“ mit SpaceX.",
    "quellen": [
-    "https://altindex.com/reddit-stocks",
-    "https://www.benzinga.com/markets/equities/26/11/63515160/ant-nvda-panw-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week"
+    "https://altindex.com/wallstreetbets",
+    "https://apewisdom.io/wallstreetbets/",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
    ],
-   "datum": "2026-12-01",
-   "staerke": 2,
+   "staerke": 3,
+   "datum": "2026-12-02",
    "von": "Aktien-Scout"
   },
   "GOOGL": {
-   "grund": "Am 30.11. +7,4 %; Google auf Reddit am 1.12. stark erwähnt (GOOG 553, +167 %).",
+   "grund": "GOOG und GOOGL zusammen über 300 Erwähnungen auf Reddit in 24 Stunden, mehr als siebenmal so viele wie am Vortag.",
    "quellen": [
-    "https://altindex.com/reddit-stocks"
+    "https://altindex.com/wallstreetbets",
+    "https://apewisdom.io/wallstreetbets/"
    ],
-   "datum": "2026-12-01",
    "staerke": 2,
+   "datum": "2026-12-02",
    "von": "Aktien-Scout"
   },
   "MU": {
-   "grund": "Am 30.11. +6,7 % auf 690 $; auf Reddit am 1.12. 161 Erwähnungen (+89 %).",
+   "grund": "136 Erwähnungen auf Reddit in 24 Stunden; Kurs in einem Monat −17 %.",
    "quellen": [
-    "https://altindex.com/reddit-stocks"
+    "https://altindex.com/wallstreetbets",
+    "https://apewisdom.io/wallstreetbets/"
    ],
-   "datum": "2026-12-01",
-   "staerke": 1,
+   "staerke": 2,
+   "datum": "2026-12-02",
    "von": "Aktien-Scout"
   },
   "APP": {
-   "grund": "+60 % in einem Monat nach Rekord-Quartal (Umsatz +55 % auf 2,18 Mrd. $) und höherem Ausblick.",
+   "grund": "+87 % in einem Monat; Susquehanna empfiehlt am 1.12. Kaufen.",
    "quellen": [
-    "https://www.tikr.com/blog/applovin-is-up-71-in-a-week-take-profits-or-buy-more",
-    "https://stockanalysis.com/news/applovin-q3-2026-earnings/"
+    "https://dailytradealert.com/2026/12/01/analyst-upgrades-and-downgrades-for-tuesday-12-1/"
    ],
-   "datum": "2026-12-01",
-   "staerke": 2,
+   "staerke": 3,
+   "datum": "2026-12-02",
    "von": "Aktien-Scout"
   },
   "INSM": {
@@ -98,6 +100,57 @@
    ],
    "datum": "2026-12-01",
    "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "MRVL": {
+   "grund": "Rekordumsatz von 3,16 Mrd. $ (+52 %), trotzdem −5 % nachbörslich am 1.12.; 250 Erwähnungen auf Reddit.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
+    "https://altindex.com/wallstreetbets"
+   ],
+   "staerke": 2,
+   "datum": "2026-12-02",
+   "von": "Aktien-Scout"
+  },
+  "BE": {
+   "grund": "+18 % am 1.12.; Erwähnungen auf Reddit in 24 Stunden um über 8.000 % gestiegen.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
+    "https://apewisdom.io/wallstreetbets/"
+   ],
+   "staerke": 2,
+   "datum": "2026-12-02",
+   "von": "Aktien-Scout"
+  },
+  "BRK-B": {
+   "grund": "Warren Buffett ist gestorben (Berkshire am 1.12.); 173 Erwähnungen auf Reddit in 24 Stunden.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
+    "https://altindex.com/wallstreetbets"
+   ],
+   "staerke": 3,
+   "datum": "2026-12-02",
+   "von": "Aktien-Scout"
+  },
+  "SNDK": {
+   "grund": "Auf beiden Reddit-Listen weit oben (115 Erwähnungen in 24 Stunden), obwohl der Kurs in einem Monat 35 % gefallen ist.",
+   "quellen": [
+    "https://altindex.com/wallstreetbets",
+    "https://apewisdom.io/wallstreetbets/"
+   ],
+   "staerke": 1,
+   "datum": "2026-12-02",
+   "von": "Aktien-Scout"
+  },
+  "SPCX": {
+   "grund": "178 Erwähnungen auf Reddit in 24 Stunden; Nvidia plant mit SpaceX Rechenzentren im All (1.12.).",
+   "quellen": [
+    "https://altindex.com/wallstreetbets",
+    "https://apewisdom.io/wallstreetbets/",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+   ],
+   "staerke": 2,
+   "datum": "2026-12-02",
    "von": "Aktien-Scout"
   }
  }
