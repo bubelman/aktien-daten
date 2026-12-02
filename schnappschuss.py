@@ -135,10 +135,54 @@ def datenstand_datum(yahoo="data/aktien.json"):
         return HEUTE
 
 
+def stand_fertig(stand):
+    """True, wenn "stand" (ISO, UTC) nach US-Börsenschluss liegt: 16–24 Uhr New York oder vor 8 Uhr am Morgen danach
+    (gehört laut datenstand_datum zum Vortag). Kurse von 8–16 Uhr New York sind Tageskurse, kein Schluss (A19)."""
+    from zoneinfo import ZoneInfo
+    try:
+        t = dt.datetime.fromisoformat(str(stand).replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
+        return t.hour >= 16 or t.hour < 8
+    except Exception:
+        return False
+
+
+def handel_vorbei(tag, jetzt=None):
+    """True, wenn es in New York schon nach 17 Uhr am Tag `tag` ist (oder später). Dann kommen für diesen Tag keine
+    besseren Kurse mehr (Kurse-Schleife endet 22 Uhr UTC) – auch wenn der letzte Abruf vor Börsenschluss lag."""
+    from zoneinfo import ZoneInfo
+    jetzt = (jetzt or dt.datetime.now(dt.timezone.utc)).astimezone(ZoneInfo("America/New_York"))
+    return (jetzt.date(), jetzt.hour) >= (dt.date.fromisoformat(tag), 17) and jetzt.date() >= dt.date.fromisoformat(tag)
+
+
 def main():
+    """A19 (02.12.2026): GitHub startet den geplanten Lauf oft viele Stunden zu spät (02.12.: Lauf für den 01.12. erst
+    um 17:48 UTC am 02.12. → Schnappschuss 2026-12-02 mit Tageskursen). Darum:
+    - Kurse noch aus dem laufenden US-Handel → nichts schreiben (sauber aufhören); außer es ist in New York schon nach
+      17 Uhr an dem Tag (dann kommt nichts Besseres mehr; ein späterer Lauf mit Schlusskursen ersetzt die Datei).
+    - Datei für den Tag gibt es schon und sie stammt aus Schlusskursen ("daten_stand" nach Börsenschluss) → aufhören.
+    - Sonst (keine Datei, alte Datei ohne daten_stand oder mit Tageskursen) → schreiben bzw. ersetzen.
+    So schaden doppelte Auslöser (cron, Kurse-Schleife, Reserve-cron, Hand-Start) nicht.
+    --erzwingen: immer schreiben (nur für Hand-Starts)."""
     os.makedirs(ORDNER, exist_ok=True)
     tag = datenstand_datum().isoformat()
-    s = schnappschuss(bewerten(), tag)
+    try:
+        stand = json.load(open("data/aktien.json")).get("stand")
+    except Exception:
+        stand = None
+    pfad = f"{ORDNER}/{tag}.json"
+    if "--erzwingen" not in sys.argv:
+        if not stand_fertig(stand) and not handel_vorbei(tag):
+            print(f"Kurse noch aus dem US-Handel (stand {stand}) – kein Schnappschuss, nichts zu tun.")
+            return
+        if os.path.exists(pfad):
+            try:
+                alt_stand = json.load(open(pfad)).get("daten_stand")
+            except Exception:
+                alt_stand = None
+            if alt_stand and stand_fertig(alt_stand):
+                print(f"Schnappschuss {tag} gibt es schon (Schlusskurse, stand {alt_stand}) – nichts zu tun.")
+                return
+    s = schnappschuss(bewerten(), tag, daten_stand=stand)
     json.dump(s, open(f"{ORDNER}/{tag}.json", "w"), separators=(",", ":"))
     ergebnis = trefferquote(s)
     print(json.dumps(ergebnis, ensure_ascii=False)[:600])

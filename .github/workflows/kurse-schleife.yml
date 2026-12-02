@@ -60,4 +60,7 @@ jobs:
           else
             # Abends/Wochenende: der Wecker startet die Schleife am nächsten Börsentag um 4:30 UTC (A7)
             gh workflow run kurse-wecker.yml --ref main && echo "Heute keine weitere Runde – Wecker gestartet"
+            # A19: nach dem letzten Kurs-Abruf (mit US-Schluss) den Schnappschuss anstoßen – der geplante Lauf kommt oft
+            # Stunden zu spät oder gar nicht. Doppelte Starts schaden nicht (schnappschuss.py hört dann sofort auf).
+            gh workflow run schnappschuss.yml --ref main && echo "Schnappschuss gestartet" || echo "Schnappschuss-Start fehlgeschlagen"
           fi

@@ -5,6 +5,9 @@ on:
   workflow_dispatch: {}
   schedule:
     - cron: "37 22 * * 1-5"
+    # Reserve (A19, 02.12.2026): 0:07 UTC Di–Sa. Um diese Zeit gehört "stand" noch zum US-Handelstag davor.
+    # Gibt es den Schnappschuss schon (aus Schlusskursen), hört schnappschuss.py sofort auf (kein Commit).
+    - cron: "07 0 * * 2-6"
 permissions:
   contents: write
 jobs:
