@@ -353,13 +353,31 @@ Die geplante Nachtschicht darf update_trigger nicht ausführen („Permission de
 Bis dahin: Trefferquote im Dashboard nur so aktuell wie der letzte Upload von Hand (15.11. abends).
 Wer es mit Levin im Chat macht: danach diesen Auftrag löschen.
 
-### A3 (Rest): Trefferquote
-- A3.2 langer Rückblick-Test mit Kursdaten (yfinance im GitHub-Workflow) – jetzt genau beschrieben als A13 (Chef, 22.11.).
-- Hinweis: Yahoo ist aus der Cloud-Umgebung der Aufgaben gesperrt (403); yfinance geht nur im GitHub-Workflow.
+### A19 (02.12.2026, vom Chef): Schnappschuss darf nicht mehr ausfallen – Nachtschicht 21:41, zuerst
+Warum: Der geplante Lauf schnappschuss.yml (cron 22:37 UTC) kam am 30.11. und am 01.12. nicht; beide Male musste der Aufpasser am
+nächsten Morgen von Hand starten (Protokoll 01.12. und 02.12.). Ohne Schnappschuss fehlen Tage in der Trefferquote.
+Schritte:
+1. schnappschuss.py bzw. der Workflow: Gibt es data/verlauf/<datenstand_datum>.json schon, sofort sauber aufhören (Erfolg, kein Commit).
+2. Zusätzliche Auslöser, ohne KI und ohne Mehrkosten: (a) kurse-schleife.yml startet nach dem letzten Kurs-Abruf des Tages
+   (der Zweig, der heute keine weitere Runde startet, Zeile ~62) zusätzlich `gh workflow run schnappschuss.yml --ref main`;
+   (b) zweiter cron in schnappschuss.yml, z. B. "07 0 * * 2-6" (UTC), als Reserve. Achtung: datenstand_datum muss dann noch
+   den Vortag ergeben (vor den ersten Asien-Kursen des neuen Tages) – prüfen, sonst Reserve-Zeit anpassen oder weglassen.
+3. Test: Workflow von Hand starten, wenn die Datei für heute schon da ist → kein neuer Commit, Lauf grün. Code mit
+   python -m py_compile; YAML mit python -c "import yaml…". Nichts an Punkten oder Trefferquote-Rechnung ändern.
+Erfolg: in den nächsten 5 Börsentagen kein „Schnappschuss nachgeholt“ mehr vom Aufpasser.
 
-### A5 (Rest): stray_write-Test
-- A5.4 behoben (Länder- und Branchen-Auswahl fest im HTML, Seite Version 31). Offen nur der Test: nach dem nächsten Öffnen der Seite
-  data/users/me "runs" ohne stray_write? Dann A5 löschen. A5.2/A5.3 siehe A6.
+### A20 (02.12.2026, vom Chef): Aktiensplits in der Trefferquote berücksichtigen – nach A19 (gleiche oder nächste Nacht)
+Warum: Trefferquote und vorhersagekraft.py rechnen die Rendite aus kurs_eur im alten Schnappschuss gegen heute. Splits
+schneiden nur über die Ausreißer-Grenze (−75 % / +150 %) raus. Seit Ende Oktober gab es in den Daten u. a. GRT-UN.TO 3:1 (−66 %),
+6787.T 2:1 (−50 %), 1440.HK, EMBJ, 8976.T 4:1 (genau an der Grenze) – die zählen als echte Verluste; Zusammenlegungen bis 1:2
+(+100 %) als Gewinne. Das verzerrt die Zahlen (ist eine Messung, keine Bewertungsregel).
+Schritte:
+1. In schnappschuss.py (Trefferquote) und vorhersagekraft.py: liegt split_datum aus data/aktien.json nach dem Tag des alten
+   Schnappschusses und bis heute, den alten Kurs durch split_faktor teilen. Nur Faktoren ≥ 1,5 oder ≤ 0,67 (wie A12 sinngemäß).
+2. Test: Trefferquote mit echten Verlauf-Dateien vorher/nachher; nur Aktien mit Split dürfen sich ändern (Liste ins Protokoll,
+   z. B. GRT-UN.TO dann etwa −66 % → ~0 %). Punkte/faire Werte in alle.json unverändert.
+3. Grenze ehrlich nennen: split_faktor kennt nur den letzten Split der letzten 60 Tage.
+Erfolg: keine Split-Aktie mehr mit Scheinverlust in trefferquote_zeilen.json.
 
 ### A15 (Rest, 25.11.2026, vom Chef): Trefferquote frisch halten – Schritt 1 und 3 am 25.11. erledigt
 Ab jetzt in jedem Lauf 3:41 (Teil von Schritt 1, ohne Agenten): ist "stand" in data/trefferquote.json neuer als updated.at von
@@ -368,6 +386,16 @@ datasets/trefferquote → data/trefferquote_zeilen.json (nie leer) mit Artifact 
 Alte Datei nach Upload nicht löschen können (Löschen wurde am 25.11. nicht erlaubt) – liegen lassen, schadet nicht.
 
 ## Chef – Plan
+### 02.12.2026 (Mi) – heute Nacht
+Lage: 4840 Aktien, 4028 bewertet, Prüfung ok, Dashboard frisch (13:35), alle Aufgaben zuletzt SUCCEEDED. Chef-Aufträge A16–A18 erledigt.
+Trefferquote echt (seit 25.11.): 7–10 Punkte +6,8 % (61), alle +3,7 %; IC Punkte ≈ 0 → noch ohne Aussage.
+1. A19 Schnappschuss mit Reserve-Auslöser (2 Ausfälle in Folge, Aufpasser musste nachholen) – offen.
+2. A20 Splits in der Trefferquote bereinigen (GRT-UN.TO, 6787.T u. a. als Scheinverluste) – offen.
+3. Aufgeräumt (Chef): A3-Rest (= A13, erledigt) und A5 gelöscht. A5-Test war nie abschließbar: data/users/me "runs" gibt es nicht
+   (geprüft 02.12.); stray_write wird künftig nur im lokalen Seitentest geprüft. Nachtschicht muss „runs fehlt“ nicht mehr melden.
+Warten weiter auf Levin: Deckel faire Mitte (Zweig vorschlag/deckel), A14 (Zweig vorschlag/wachstum), A6 Aufgaben-Texte.
+Nächste Zahlen von Levins Aktien: AVGO 09.12. abends → Zahlen-Check Do 10.12. 3:41.
+
 ### 29.11.2026 (So) – Plan für die nächsten 1–2 Wochen
 Lage: 4547 Aktien im Programm (alle mit Kurs), 3833 bewertet, 713 ausgefallen (316 ohne Gewinn, 191 ohne Kursziel); Fehlercode 0, pruefung leer.
 Woche: +1045 Kürzel (3502 → 4547), +776 bewertet (3057 → 3833). Screener: noch 689 Kandidaten (~5 Abende), dann ist die Liste über 1 Mrd. € durch.
