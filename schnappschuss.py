@@ -47,6 +47,52 @@ def schnappschuss(alle, datum, **extra):
     return {"datum": datum, **extra, "felder": FELDER, "aktien": snap}
 
 
+def _split_datum(d):
+    """split_datum aus aktien.json als date: ISO-Text (so schreibt es fetch.py) oder Zahl in Sekunden/Millisekunden
+    (wie Yahoos lastSplitDate; Umwandlung wie fetch.split_aus_info). Unlesbar: None."""
+    try:
+        if isinstance(d, (int, float)) and not isinstance(d, bool):
+            sek = d / 1000 if d > 1e11 else d
+            return dt.datetime.fromtimestamp(sek, dt.timezone.utc).date()
+        return dt.date.fromisoformat(str(d)[:10])
+    except (ValueError, TypeError, OverflowError, OSError):
+        return None
+
+
+def splits_laden(pfad="data/aktien.json"):
+    """{Kürzel: (split_datum als date, split_faktor)} aus aktien.json (A20, 02.12.2026). split_faktor = neue Aktien je
+    alte (3:1 → 3, Zusammenlegung 1:10 → 0,1). Nur deutliche Splits (Faktor ≥ 1,5 oder ≤ 0,67, 3:2 zählt noch); kleinere
+    (5:4, Gratisaktien) bleiben unbereinigt.
+    GRENZE: fetch.py speichert nur Yahoos lastSplitDate/lastSplitFactor und nur, wenn der Split höchstens 60 Tage alt
+    ist. Also nur der LETZTE Split der letzten 60 Tage: zwei Splits im Zeitraum oder ältere Splits (Zeitraum 3 Monate
+    und länger) werden nicht bereinigt (fallen dann ggf. weiter über die Ausreißer-Grenze raus).
+    Fehler beim Laden: {} (dann ohne Bereinigung), der Lauf bricht nicht ab."""
+    try:
+        Y = json.load(open(pfad))
+        aus = {}
+        for y in Y.get("aktien") or []:
+            f, d = y.get("split_faktor"), _split_datum(y.get("split_datum"))
+            if not isinstance(f, (int, float)) or not d or f <= 0 or 0.67 < f < 1.5:
+                continue
+            aus[y["ticker"]] = (d, float(f))
+        return aus
+    except Exception as e:
+        print("Splits nicht geladen, Trefferquote ohne Split-Bereinigung:", repr(e)[:200], file=sys.stderr)
+        return {}
+
+
+def kurs_vorher_bereinigt(k0, ticker, von, bis, splits):
+    """Alter Kurs k0 vom Tag von (date), umgerechnet auf Aktien nach einem Split, der nach von und spätestens am Tag
+    bis (date, Endkurs) lag: k0 / split_faktor. Sonst k0 unverändert. Splitdatum = erster Handelstag mit neuem Kurs
+    (so in den Verlauf-Dateien geprüft: SNDK 20.11., 6861.T 19.11., GRT-UN.TO 24.11. schon mit geteiltem Kurs).
+    Schnappschüsse vom Wochenende enthalten Freitagskurse, darum zählen von/bis am Wochenende als Freitag."""
+    s = splits.get(ticker)
+    freitag = lambda d: d - dt.timedelta(days=max(0, d.weekday() - 4))  # Wochenend-Datei = Freitagskurse
+    if s and freitag(von) < s[0] <= freitag(bis):
+        return k0 / s[1]
+    return k0
+
+
 def gruppe(p):
     return "7–10" if p >= 7 else "5–6" if p >= 5 else "3–4" if p >= 3 else "unter 3"
 
@@ -61,6 +107,8 @@ def trefferquote(ende):
     zeilen = []
     mittel = lambda xs: round(sum(xs) / len(xs) * 100, 1) if xs else None
     genutzt = {}
+    splits = splits_laden()  # Aktiensplits (A20): alten Kurs auf neue Aktienzahl umrechnen
+    ergebnis["split_bereinigt"] = []
     for name, tage in ZEITRAEUME:
         alt = [d for d in dateien if (stand - dt.date.fromisoformat(os.path.basename(d)[:10])).days >= tage]
         if alt:
@@ -78,6 +126,12 @@ def trefferquote(ende):
             k1 = (jetzt.get(t) or [None] * 5)[2]
             if not k0 or not k1:  # kein Kurs am Anfang oder am Ende: überspringen
                 continue
+            k0b = kurs_vorher_bereinigt(k0, t, dt.date.fromisoformat(a["datum"]), stand, splits)
+            if k0b != k0:
+                ergebnis["split_bereinigt"].append(dict(zeitraum=name, seit=a["datum"], ticker=t, split_faktor=splits[t][1],
+                                                        split_datum=splits[t][0].isoformat(), kurs_eur_vorher=k0,
+                                                        kurs_eur_vorher_bereinigt=round(k0b, 4), kurs_eur_jetzt=k1))
+                k0 = k0b
             ret = k1 / k0 - 1
             if ret > AUSREISSER_HOCH or ret < AUSREISSER_TIEF:
                 ergebnis["ausreisser"].append(dict(zeitraum=name, seit=a["datum"], ticker=t,
@@ -104,7 +158,7 @@ def trefferquote(ende):
         ergebnis["hinweis"] = "Wenige Wochen sagen wenig."
     try:  # Vorhersagekraft (IC, Fünftel; A10 Teil 3) – ein Fehler darf den Schnappschuss nicht abbrechen
         import vorhersagekraft
-        ergebnis["vorhersagekraft"] = vorhersagekraft.berechnen(ORDNER)
+        ergebnis["vorhersagekraft"] = vorhersagekraft.berechnen(ORDNER, splits=splits)
     except Exception as e:
         print("Vorhersagekraft fehlgeschlagen:", repr(e)[:200], file=sys.stderr)
         ergebnis["vorhersagekraft"] = {"fehler": repr(e)[:200]}

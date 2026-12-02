@@ -19,6 +19,9 @@ Regeln:
 - Handelstage = vorhandene Schnappschüsse in Reihenfolge (fehlt ein Tag, zählt der nächste vorhandene).
 - Rendite aus kurs_eur, d. h. inkl. Wechselkursänderung; Ausreißer (> +150 % / < −75 %) fallen weg wie in
   schnappschuss.trefferquote().
+- Aktiensplits (A20, 02.12.2026): liegt split_datum aus data/aktien.json nach Tag t und spätestens am Endtag, wird der
+  alte Kurs durch split_faktor geteilt (schnappschuss.splits_laden/kurs_vorher_bereinigt; nur der letzte Split der
+  letzten 60 Tage ist bekannt, siehe dort).
 """
 import datetime as dt, glob, json, os
 
@@ -85,8 +88,15 @@ def tage_laden(ordner=ORDNER):
     return sorted((t, teil, a, fe) for (t, teil), (a, fe) in je.items())
 
 
-def berechnen(ordner=ORDNER):
+def berechnen(ordner=ORDNER, aktien="data/aktien.json", splits=None):
+    """splits: {Kürzel: (Datum, Faktor)} wie schnappschuss.splits_laden(); None = aus `aktien` laden."""
     tage = tage_laden(ordner)
+    try:  # Split-Bereinigung (A20); geht der Import schief: ohne Bereinigung weiter
+        from schnappschuss import splits_laden, kurs_vorher_bereinigt
+        if splits is None:
+            splits = splits_laden(aktien)
+    except Exception:
+        splits, kurs_vorher_bereinigt = {}, None
     folge = sorted({t for t, *_ in tage})  # Handelstage
     kurse = {}  # Handelstag → {Kürzel: kurs_eur}; echte Schnappschüsse haben Vorrang
     for t, teil, a, fe in sorted(tage, key=lambda x: x[1] == "echt"):
@@ -115,6 +125,8 @@ def berechnen(ordner=ORDNER):
                     k0, k1, x = v[ik], ende.get(k), v[ifk]
                     if not k0 or not k1 or x is None:
                         continue
+                    if splits:
+                        k0 = kurs_vorher_bereinigt(k0, k, t, folge[i + h], splits)
                     r = k1 / k0 - 1
                     if r > AUSREISSER_HOCH or r < AUSREISSER_TIEF:
                         continue
