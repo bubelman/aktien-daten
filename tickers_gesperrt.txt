@@ -38,3 +38,6 @@ BST 30.11.2026 Fonds (BlackRock Science and Technology Trust); Screener 30.11., 
 WMK 30.11.2026 Yahoo ohne Börsenwert und Gewinnschätzungen (Weis Markets), nicht bewertbar; Screener 30.11., kuerzel_verdacht
 NGL 30.11.2026 Yahoo ohne Börsenwert, Kursziel und eps_forward (NGL Energy Partners LP; nur 1 Analyst mit Jahresschätzung), nicht bewertbar; Screener 30.11., kuerzel_verdacht
 NRP 30.11.2026 Yahoo ohne Börsenwert und Gewinnschätzungen (Natural Resource Partners LP), nicht bewertbar; Screener 30.11., kuerzel_verdacht
+OCI.AS 02.12.2026 Delisting Euronext Amsterdam 27.11. nach Zusammenschluss mit Orascom Construction (ideal-investisseur.fr/en/stock-news/oci-shareholder-approval-granted-delisting-from-euronext-amsterdam-on-27-november/28317.html); kuerzel_verdacht
+HQH 02.12.2026 Fonds (abrdn Healthcare Investors); Screener, kuerzel_verdacht
+JFR 02.12.2026 Fonds (Nuveen Floating Rate Income Fund); Screener, kuerzel_verdacht
