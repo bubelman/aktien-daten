@@ -104,6 +104,12 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 02.12.2026 (Nachtschicht 3:41, Mi, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
+  4028 bewertet, 811 ausgefallen (364 ohne Gewinn, 229 ohne Kursziel, 39 ohne Schätzung), split_verdacht 36, abstand_verdacht 190. Daten: 4840 = tickers.txt, alle mit Kurs
+  (4831 Stand 01.12., US-Schluss da; OCI.AS weiter 26.11.), Grunddaten 01.12. 6:20 UTC. Kurse NVDA 156,67 $, AVGO 341,86 $ (+5,4 %) = Twelve Data.
+  Kurssprünge > 30 %: 9926.HK +31 %, 1626.HK −31 %, 2020.OL −47 % (alle nicht bewertet; 2020.OL-Daten weiter unstimmig). **A15:** trefferquote.json (Stand 30.11., 24 Zeilen)
+  hochgeladen (/_blob/bd5fa784…), datasets/trefferquote Version 8. Levins Aktien: AVGO 7 (vorher 5), ENR.DE 6, NVDA 5, IFX.DE 4, SAP 4, ANT −1 Punkte (jetzt bewertet).
+  Keine Zahlen am Vorabend, heute keine Termine (AVGO 09.12.). runs fehlt weiter.
 - 01.12.2026 (Nachtschicht 21:41, Di, 1 Recherche-Agent): **A18 abgeschlossen (Nacht 3), keine Code-Änderung.** Idee geprüft: Bei 39 HK-Aktien (Bericht CNY) und 16 Toronto-Aktien
   (Bericht USD) ist forwardEps = Schätzung +1y („gleich“) → Programm nimmt Faktor 1. Verdacht: dann stehen beide in Berichtswährung. Zweite Quelle (marketscreener, stockanalysis) widerlegt das:
   von 11 „gleich“-Fällen 0 klar in Berichtswährung, 5 in Kurswährung (LUG.TO, KNT.TO, EFN.TO klar; 0688.HK, CS.TO eher), 2 unklar (1109.HK, TXR.TO), 4 nicht prüfbar. Kontrolle 9988.HK (Faktor umgerechnet) = CNY, richtig.
