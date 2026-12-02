@@ -189,15 +189,21 @@ def datenstand_datum(yahoo="data/aktien.json"):
         return HEUTE
 
 
-def stand_fertig(stand):
-    """True, wenn "stand" (ISO, UTC) nach US-Börsenschluss liegt: 16–24 Uhr New York oder vor 8 Uhr am Morgen danach
-    (gehört laut datenstand_datum zum Vortag). Kurse von 8–16 Uhr New York sind Tageskurse, kein Schluss (A19)."""
+def _stand_ny_stunde(stand):
     from zoneinfo import ZoneInfo
     try:
-        t = dt.datetime.fromisoformat(str(stand).replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
-        return t.hour >= 16 or t.hour < 8
+        return dt.datetime.fromisoformat(str(stand).replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York")).hour
     except Exception:
-        return False
+        return None
+
+
+def stand_fertig(stand):
+    """True, wenn "stand" (ISO, UTC) zwischen US-Börsenschluss und Handelsbeginn in Australien/Japan liegt:
+    16–18 Uhr New York (Sydney öffnet im Dezember 23 Uhr UTC = 18 Uhr New York). Nur dann sind alle Kurse
+    Schlusskurse desselben Tages. 8–16 Uhr = laufender US-Handel; ab 18 Uhr und am Morgen danach stehen schon
+    Kurse des nächsten Tages aus Asien/Europa drin (A19, Prüf-Agent 02.12.)."""
+    h = _stand_ny_stunde(stand)
+    return h is not None and 16 <= h < 18
 
 
 def handel_vorbei(tag, jetzt=None):
@@ -211,8 +217,9 @@ def handel_vorbei(tag, jetzt=None):
 def main():
     """A19 (02.12.2026): GitHub startet den geplanten Lauf oft viele Stunden zu spät (02.12.: Lauf für den 01.12. erst
     um 17:48 UTC am 02.12. → Schnappschuss 2026-12-02 mit Tageskursen). Darum:
-    - Kurse noch aus dem laufenden US-Handel → nichts schreiben (sauber aufhören); außer es ist in New York schon nach
-      17 Uhr an dem Tag (dann kommt nichts Besseres mehr; ein späterer Lauf mit Schlusskursen ersetzt die Datei).
+    - Schreiben nur mit Kursen von 16–18 Uhr New York (nach US-Schluss, vor Asien). Kurse aus dem US-Handel nur als
+      Notlösung, wenn es in New York schon nach 17 Uhr ist; Kurse vom späten Abend/Morgen danach nie (sonst Kurse
+      vom nächsten Tag aus Asien/Europa in der Datei).
     - Datei für den Tag gibt es schon und sie stammt aus Schlusskursen ("daten_stand" nach Börsenschluss) → aufhören.
     - Sonst (keine Datei, alte Datei ohne daten_stand oder mit Tageskursen) → schreiben bzw. ersetzen.
     So schaden doppelte Auslöser (cron, Kurse-Schleife, Reserve-cron, Hand-Start) nicht.
@@ -225,9 +232,13 @@ def main():
         stand = None
     pfad = f"{ORDNER}/{tag}.json"
     if "--erzwingen" not in sys.argv:
-        if not stand_fertig(stand) and not handel_vorbei(tag):
-            print(f"Kurse noch aus dem US-Handel (stand {stand}) – kein Schnappschuss, nichts zu tun.")
-            return
+        h = _stand_ny_stunde(stand)
+        if not stand_fertig(stand):
+            # Notlösung: letzter Abruf lag im US-Handel (8–16 Uhr New York) und heute kommt nichts mehr → trotzdem
+            # schreiben (ein späterer Lauf mit Schlusskursen ersetzt die Datei). Kurse vom Abend/Morgen danach: nie.
+            if not (h is not None and 8 <= h < 16 and handel_vorbei(tag)):
+                print(f"Kurse nicht aus der Zeit nach US-Schluss (stand {stand}) – kein Schnappschuss, nichts zu tun.")
+                return
         if os.path.exists(pfad):
             try:
                 alt_stand = json.load(open(pfad)).get("daten_stand")
