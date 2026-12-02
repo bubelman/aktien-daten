@@ -104,6 +104,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 02.12.2026 9:15 Aufpasser: Schnappschuss vom 01.12. fehlte (geplanter Lauf 22:37 UTC kam nicht) → schnappschuss.yml von Hand gestartet, Lauf ok, data/verlauf/2026-12-01.json da. Sonst alles ok.
 - 02.12.2026 (Nachtschicht 3:41, Mi, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
   4028 bewertet, 811 ausgefallen (364 ohne Gewinn, 229 ohne Kursziel, 39 ohne Schätzung), split_verdacht 36, abstand_verdacht 190. Daten: 4840 = tickers.txt, alle mit Kurs
   (4831 Stand 01.12., US-Schluss da; OCI.AS weiter 26.11.), Grunddaten 01.12. 6:20 UTC. Kurse NVDA 156,67 $, AVGO 341,86 $ (+5,4 %) = Twelve Data.
