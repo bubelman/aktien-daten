@@ -43,3 +43,9 @@ HQH 02.12.2026 Fonds (abrdn Healthcare Investors); Screener, kuerzel_verdacht
 JFR 02.12.2026 Fonds (Nuveen Floating Rate Income Fund); Screener, kuerzel_verdacht
 DV 03.12.2026 Übernahme durch Nielsen abgeschlossen 30.11. (13,60 $ je Aktie, nicht mehr börsennotiert; sec.gov/Archives/edgar/data/0001819928/000110465926132642/tm2630612d1_ex99-1.htm); kein Kurs seit 30.11.
 HZO 03.12.2026 Übernahme durch Safe Harbor Marinas (Blackstone) abgeschlossen, NYSE-Handel eingestellt (53 $ je Aktie; sec.gov/Archives/edgar/data/0001057060/000119312526483675/d194454dex991.htm); kein Kurs seit 30.11.
+VAL 03.12.2026 Übernahme durch Transocean abgeschlossen 01.12. (worldoil.com/news/2026/12/1/transocean-closes-valaris-acquisition-bringing-fleet-to-68-drilling-units/); kein Kurs seit 01.12.
+TECH 03.12.2026 Übernahme durch Merck KGaA abgeschlossen, Nasdaq-Delisting (sec.gov/Archives/edgar/data/0000842023/000114036126046493/ef20086889_ex99-1.htm); kein Kurs seit 02.12.
+DSGR 03.12.2026 Going-Private abgeschlossen 01.12., kein Nasdaq-Handel mehr (inddist.com/mergers-acquisitions/news/22979234/distribution-solutions-group-officially-becomes-a-private-company)
+PSNL 03.12.2026 Übernahme durch Tempus abgeschlossen 01.12. (biospace.com/press-releases/tempus-completes-acquisition-of-personalis)
+VAU.AX 03.12.2026 Übernahme durch Genesis Minerals, ASX-Delisting 27.11. (mining.com.au/genesis-minerals-completes-vault-gold-takeover/)
+JWEL.TO 03.12.2026 Übernahme durch Kirin Holdings abgeschlossen, TSX-Delisting (bnnbloomberg.ca/business/company-news/2026/12/01/canadian-vitamin-maker-jamieson-wellness-acquired-by-tokyo-based-kirin/)

@@ -104,6 +104,12 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 03.12.2026 (Nachtschicht 21:41, Do, 1 Recherche-Agent): **6 Übernahmen entfernt und gesperrt**: VAL (Transocean, 01.12.), TECH (Merck KGaA), DSGR (Going-Private 01.12.),
+  PSNL (Tempus), VAU.AX (Genesis Minerals, ASX-Delisting 27.11.), JWEL.TO (Kirin); Quellen in tickers_gesperrt.txt. Ohne frischen Kurs, nichts gefunden: BNT.TO, ZIPDC.AX, BBBY, ACT.DE, 1440.HK (beobachten).
+  Test: 4116 → 4112 bewertet (VAL, TECH, DSGR, VAU.AX), keine Punkte/fairen Mitten sonst geändert, Feinwert max ±0,1. Prüfung: Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
+  868 ausgefallen (384 ohne Gewinn, 258 ohne Kursziel), split_verdacht 33, abstand_verdacht 200. Daten: 4985 Aktien, 4974 mit Kurs 03.12., Grunddaten 03.12. 5:10 UTC; kein Screener-Zuwachs seit 02.12.
+  Kein Kurssprung > 30 % bei bewerteten Aktien. Levins Aktien: ENR.DE 8 (vorher 6), AVGO 7, NVDA 5 (News negativ: Kongress befragt Huang), IFX.DE 4, SAP 4 Punkte, ANT nicht bewertet (KGV 240).
+  Nächste Zahlen: AVGO 09.12. abends → Zahlen-Check Do 10.12. 3:41. Keine Code- oder Seitenänderung (Budget, nichts sauber Prüfbares offen).
 - 03.12.2026 (Nachtschicht 3:41, Do, ohne Agenten): **Schnappschuss 02.12. nachgeholt** – der Lauf um 19:20 UTC lief noch mit der alten Schleife (vor A19), die Reserve 0:07 UTC kam nicht
   → schnappschuss.yml um 2:43 UTC von Hand gestartet; 2026-12-02.json jetzt mit Schlusskursen (daten_stand 22:23 UTC = 17:23 New York), 4117 Aktien. **A15:** trefferquote.json (Stand 02.12., 26 Zeilen)
   hochgeladen (/_blob/83ec9873…), datasets/trefferquote Version 9. **DV und HZO entfernt und gesperrt** (7c281ac; DV: Nielsen-Übernahme abgeschlossen 30.11., HZO: Safe Harbor/Blackstone, NYSE-Handel
