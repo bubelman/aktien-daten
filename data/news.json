@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-03T06:58:00+01:00",
+  "stand": "2026-12-03T20:53:22+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -233,11 +233,9 @@
     "TRE.MC": {
       "urteil": "neutral",
       "kurz": "Keine sicher datierten neuen Nachrichten",
-      "grund": "Vom 20. bis 27.11.2026 fand sich keine sicher datierte wesentliche Meldung. Die 9M-Zahlen mit Rekord-Auftragsbestand kamen bereits Mitte November 2026.",
-      "quellen": [
-        "https://www.democrata.es/en/economy/tecnicas-reunidas-increases-its-profit-by-12-by-september-and-resumes-the-interim-dividend-after-marking-a-record-order-book/"
-      ],
-      "datum": "2026-11-27",
+      "grund": "Für die letzten 7 Tage (bis 03.12.2026) keine sicher datierte wichtige Nachricht gefunden.",
+      "quellen": [],
+      "datum": "2026-12-03",
       "von": "News-Agenten"
     },
     "VU.PA": {
@@ -342,6 +340,27 @@
       "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Letzte Zahlen kamen am 09.11.2026 (Umsatz 360,4 Mio. USD).",
       "quellen": [
         "https://www.stocktitan.net/news/TDW/"
+      ],
+      "datum": "2026-12-03",
+      "von": "News-Agenten"
+    },
+    "WAWI.OL": {
+      "urteil": "neutral",
+      "kurz": "Anleiherückkauf abgeschlossen",
+      "grund": "Am 30.11.2026 meldete die Firma das Ergebnis eines Anleiherückkaufs (angekündigt am 13.11.). Sonst nur Finanzkalender und Zinsfestsetzung.",
+      "quellen": [
+        "https://www.walleniuswilhelmsen.com/who-we-are/investors/stock-exchange-notices",
+        "https://www.marketscreener.com/news/wallenius-wilhelmsen-plans-buyback-of-nok930-million-sustainability-linked-bonds-ce785ed9da80fe20"
+      ],
+      "datum": "2026-12-03",
+      "von": "News-Agenten"
+    },
+    "1910.HK": {
+      "urteil": "neutral",
+      "kurz": "Laufender Aktienrückkauf",
+      "grund": "Samsonite kauft täglich eigene Aktien zurück, zuletzt am 30.11.2026 rund 336.600 Stück. Keine wichtigen anderen Nachrichten gefunden.",
+      "quellen": [
+        "https://longbridge.com/en/news/307265587"
       ],
       "datum": "2026-12-03",
       "von": "News-Agenten"
