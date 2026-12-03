@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-02T20:58:32+01:00",
+  "stand": "2026-12-03T06:58:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -92,16 +92,6 @@
       "datum": "2026-12-02",
       "von": "News-Agenten"
     },
-    "PRGS": {
-      "urteil": "neutral",
-      "kurz": "Keine neuen Firmenmeldungen",
-      "grund": "Die letzte Firmenmitteilung ist vom 1. Oktober 2026 (neue KI-Funktionen). Seit dem 18. November 2026 gibt es keine neue Meldung.",
-      "quellen": [
-        "https://investors.progress.com/press-releases"
-      ],
-      "datum": "2026-11-25",
-      "von": "News-Agenten"
-    },
     "JAZZ": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen Nachrichten seit 25.11.",
@@ -190,16 +180,6 @@
         "https://chinaglobalsouth.com/2026/11/09/china-huaxin-brazil-csn-cement-acquisition/"
       ],
       "datum": "2026-11-27",
-      "von": "News-Agenten"
-    },
-    "PRU.AX": {
-      "urteil": "neutral",
-      "kurz": "Routinemäßige Aktienrückkäufe",
-      "grund": "Am 18.11.2026 kaufte Perseus wie üblich eigene Aktien zurück. Sonst nichts Wesentliches.",
-      "quellen": [
-        "https://kalkine.com.au/news/announcements/perseus-mining-buys-back-485783-shares-on-18-november-2026"
-      ],
-      "datum": "2026-11-25",
       "von": "News-Agenten"
     },
     "NOBA.ST": {
@@ -354,6 +334,16 @@
         "https://www.investsmart.com.au/security/asx/rsg/resolute-mining-limited/announcements"
       ],
       "datum": "2026-12-02",
+      "von": "News-Agenten"
+    },
+    "TDW": {
+      "urteil": "neutral",
+      "kurz": "keine wichtigen neuen Nachrichten",
+      "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Letzte Zahlen kamen am 09.11.2026 (Umsatz 360,4 Mio. USD).",
+      "quellen": [
+        "https://www.stocktitan.net/news/TDW/"
+      ],
+      "datum": "2026-12-03",
       "von": "News-Agenten"
     }
   }
