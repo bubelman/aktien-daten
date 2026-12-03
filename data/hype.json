@@ -1,37 +1,7 @@
 {
- "stand": "2026-12-02T11:53:05+01:00",
+ "stand": "2026-12-03T12:15:00+01:00",
  "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
  "aktien": {
-  "XERS": {
-   "grund": "+69 % in einem Monat nach starken Quartalszahlen: Recorlev-Umsatz fast verdoppelt, Ziel für 2030 auf über 1 Mrd. $ angehoben; Kurs auf Mehrjahreshoch.",
-   "quellen": [
-    "https://www.ibtimes.com.au/xeris-biopharma-shares-surge-revenue-forecast-1877967",
-    "https://finviz.com/news/417295/xeris-biopharma-beats-as-recorlev-nearly-doubles-revenue-growth-reaccelerates-and-the-2030-target-jumps-to-1-billion"
-   ],
-   "staerke": 2,
-   "datum": "2026-11-30",
-   "von": "Aktien-Scout"
-  },
-  "NXT.AX": {
-   "grund": "+67 % in einem Monat, nachdem Goodman und Digital Realty überraschend große Anteile gekauft haben; Anleger setzen auf eine Übernahme.",
-   "quellen": [
-    "https://www.marketindex.com.au/news/nextdc-shares-surge-42-as-goodman-and-digital-realty-raid-the-register",
-    "https://www.ibtimes.com.au/nextdc-shares-rise-goodman-digital-realty-stakes-1878005"
-   ],
-   "staerke": 3,
-   "datum": "2026-11-30",
-   "von": "Aktien-Scout"
-  },
-  "VRDN": {
-   "grund": "+60 % in einem Monat nach guten Studiendaten (VRDN-008) und weil die Markteinführung des ersten Mittels näher rückt.",
-   "quellen": [
-    "https://finance.yahoo.com/sectors/healthcare/articles/viridian-vrdn-climbs-33-looming-015056361.html",
-    "https://finviz.com/news/418916/viridian-therapeutics-announces-positive-vrdn-008-phase-1-results-supporting-potential-best-in-class-profile-with-every-8-week-subcutaneous-dosing"
-   ],
-   "staerke": 2,
-   "datum": "2026-11-30",
-   "von": "Aktien-Scout"
-  },
   "ANT": {
    "grund": "542 Erwähnungen auf Reddit in 24 Stunden; Baird empfiehlt am 1.12. Kaufen.",
    "quellen": [
@@ -42,83 +12,12 @@
    "datum": "2026-12-02",
    "von": "Aktien-Scout"
   },
-  "NVDA": {
-   "grund": "Meisterwähnte Aktie auf Reddit (über 1.000 Erwähnungen in 24 Stunden); +2,7 % am 1.12. nach Vorstellung von „Kyber Galaxy“ mit SpaceX.",
-   "quellen": [
-    "https://altindex.com/wallstreetbets",
-    "https://apewisdom.io/wallstreetbets/",
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
-   ],
-   "staerke": 3,
-   "datum": "2026-12-02",
-   "von": "Aktien-Scout"
-  },
-  "GOOGL": {
-   "grund": "GOOG und GOOGL zusammen über 300 Erwähnungen auf Reddit in 24 Stunden, mehr als siebenmal so viele wie am Vortag.",
-   "quellen": [
-    "https://altindex.com/wallstreetbets",
-    "https://apewisdom.io/wallstreetbets/"
-   ],
-   "staerke": 2,
-   "datum": "2026-12-02",
-   "von": "Aktien-Scout"
-  },
-  "MU": {
-   "grund": "136 Erwähnungen auf Reddit in 24 Stunden; Kurs in einem Monat −17 %.",
-   "quellen": [
-    "https://altindex.com/wallstreetbets",
-    "https://apewisdom.io/wallstreetbets/"
-   ],
-   "staerke": 2,
-   "datum": "2026-12-02",
-   "von": "Aktien-Scout"
-  },
   "APP": {
    "grund": "+87 % in einem Monat; Susquehanna empfiehlt am 1.12. Kaufen.",
    "quellen": [
     "https://dailytradealert.com/2026/12/01/analyst-upgrades-and-downgrades-for-tuesday-12-1/"
    ],
    "staerke": 3,
-   "datum": "2026-12-02",
-   "von": "Aktien-Scout"
-  },
-  "INSM": {
-   "grund": "+53 % in einem Monat; nach starken Verkaufszahlen kam ein Bericht über Übernahmeinteresse.",
-   "quellen": [
-    "https://www.quiverquant.com/news/Insmed+gains+after+takeover+report+adds+to+momentum+from+strong+recent+execution",
-    "https://zacks.com/stock/news/3019743/insm-q3-earnings-miss-stock-soars-on-sales-beat-raised-guidance"
-   ],
-   "datum": "2026-12-01",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "KYMR": {
-   "grund": "+41 % in einem Monat; Daten der Ekzem-Studie sollen früher kommen.",
-   "quellen": [
-    "https://www.ibtimes.com.au/kymera-therapeutics-stock-soars-early-trial-enrollment-1871320",
-    "https://www.trefis.com/stock/spy/articles/628237/market-movers-winners-nvda-kymr-axti-losers-swrd-tron-agl/2026-11-24"
-   ],
-   "datum": "2026-12-01",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "MRVL": {
-   "grund": "Rekordumsatz von 3,16 Mrd. $ (+52 %), trotzdem −5 % nachbörslich am 1.12.; 250 Erwähnungen auf Reddit.",
-   "quellen": [
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
-    "https://altindex.com/wallstreetbets"
-   ],
-   "staerke": 2,
-   "datum": "2026-12-02",
-   "von": "Aktien-Scout"
-  },
-  "BE": {
-   "grund": "+18 % am 1.12.; Erwähnungen auf Reddit in 24 Stunden um über 8.000 % gestiegen.",
-   "quellen": [
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
-    "https://apewisdom.io/wallstreetbets/"
-   ],
-   "staerke": 2,
    "datum": "2026-12-02",
    "von": "Aktien-Scout"
   },
@@ -132,25 +31,75 @@
    "datum": "2026-12-02",
    "von": "Aktien-Scout"
   },
-  "SNDK": {
-   "grund": "Auf beiden Reddit-Listen weit oben (115 Erwähnungen in 24 Stunden), obwohl der Kurs in einem Monat 35 % gefallen ist.",
+  "CRM": {
+   "grund": "−10,7 % vorbörslich am 3.12., weil Salesforce fürs laufende Quartal nur noch 8–10 % Wachstum erwartet; bei finanzen.net unter den meistgesuchten Aktien.",
    "quellen": [
-    "https://altindex.com/wallstreetbets",
-    "https://apewisdom.io/wallstreetbets/"
+    "https://www.techi.com/premarket-salesforce-snowflake-ai-hardware-stocks-thursday-nvidia-senate-hearing/",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+    "https://www.finanzen.net/boersenkurse"
    ],
-   "staerke": 1,
-   "datum": "2026-12-02",
+   "staerke": 3,
+   "datum": "2026-12-03",
    "von": "Aktien-Scout"
   },
-  "SPCX": {
-   "grund": "178 Erwähnungen auf Reddit in 24 Stunden; Nvidia plant mit SpaceX Rechenzentren im All (1.12.).",
+  "NVDA": {
+   "grund": "Meistgesuchte Aktie bei finanzen.net (3.12.); Jensen Huang spricht am 3.12. vor dem US-Senat über Exportregeln; −3,2 % am 2.12.",
    "quellen": [
-    "https://altindex.com/wallstreetbets",
-    "https://apewisdom.io/wallstreetbets/",
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+    "https://www.finanzen.net/boersenkurse",
+    "https://www.techi.com/premarket-salesforce-snowflake-ai-hardware-stocks-thursday-nvidia-senate-hearing/",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+   ],
+   "staerke": 3,
+   "datum": "2026-12-03",
+   "von": "Aktien-Scout"
+  },
+  "SNOW": {
+   "grund": "+8 % vorbörslich am 3.12. nach 45 % mehr Produktumsatz und höherem Jahresziel.",
+   "quellen": [
+    "https://www.techi.com/premarket-salesforce-snowflake-ai-hardware-stocks-thursday-nvidia-senate-hearing/",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
    ],
    "staerke": 2,
-   "datum": "2026-12-02",
+   "datum": "2026-12-03",
+   "von": "Aktien-Scout"
+  },
+  "RIOT": {
+   "grund": "+75 % in einem Monat nach einem Mietvertrag über 28 Mrd. $ für ein KI-Rechenzentrum und der Hochstufung auf Kaufen durch Jefferies.",
+   "quellen": [
+    "https://finviz.com/news/420304/riot-platforms-stock-surges-after-jefferies-upgrade",
+    "https://stocktwits.com/news-articles/markets/equity/riot-stock-heads-for-biggest-weekly-gain-in-5-months-after-signing-its-largest-ever-ai-data-center-lease/cNGLixuR93Y"
+   ],
+   "staerke": 2,
+   "datum": "2026-12-03",
+   "von": "Aktien-Scout"
+  },
+  "ARGX": {
+   "grund": "+16 % am 2.12., weil eine wichtige Studie (Phase 3, EMPASSION) ihr Ziel erreicht hat.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+   ],
+   "staerke": 2,
+   "datum": "2026-12-03",
+   "von": "Aktien-Scout"
+  },
+  "MDB": {
+   "grund": "−19 % am 2.12. trotz besserer Zahlen, weil Anleger langsameres Wachstum fürchten.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
+   ],
+   "staerke": 2,
+   "datum": "2026-12-03",
+   "von": "Aktien-Scout"
+  },
+  "MU": {
+   "grund": "Bei finanzen.net unter den meistgesuchten Aktien (+3,6 % am 3.12.), vorbörslich in den USA +1,9 %.",
+   "quellen": [
+    "https://www.finanzen.net/boersenkurse",
+    "https://www.techi.com/premarket-salesforce-snowflake-ai-hardware-stocks-thursday-nvidia-senate-hearing/"
+   ],
+   "staerke": 1,
+   "datum": "2026-12-03",
    "von": "Aktien-Scout"
   }
  }

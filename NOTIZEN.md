@@ -319,6 +319,9 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
 - 01.12.2026 (Aufpasser 9:13): Schnappschuss vom 30.11. fehlte (geplanter GitHub-Lauf Mo 22:37 UTC wurde nicht gestartet). Workflow schnappschuss.yml von Hand gestartet, data/verlauf/2026-11-30.json ist da.
 - 01.12.2026 (Scout 11:48): 1 neue Aktie: GALP.LS (Galp Energia, BNP Paribas stuft am 30.11. auf Outperform hoch, Quelle dailytradealert.com; erste Aktie aus Lissabon). Gemeldet: RSG.AX, ALK.AX, 4443.T, NFI.TO, 0325.HK.
   Ausgelassen: 0293.HK, AF.PA, 9201.T (Fluglinien-Muster), KTB (wie 27.11.). Hype-Liste: 10 Aktien (neu ANT, NVDA, GOOGL, MU über AltIndex/Reddit; erneuert APP, INSM, KYMR; GKOS, SPCX entfernt). CNBC/Stocktwits nicht abrufbar.
+- 03.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 1.12. fast alle schon in tickers.txt; COMP: Gewinn nicht belegt). Gemeldet: TDW, 6857.T, PD.TO, IMG.TO, 9449.T.
+  Ausgelassen: EQH (Fusion mit Corebridge steht kurz bevor), WAWI.OL und 9201.T (Sondereffekt-Muster). Hype-Liste: 10 Aktien (neu CRM, SNOW, RIOT, ARGX, MDB; erneuert NVDA, MU;
+  behalten ANT, APP, BRK-B; Rest entfernt, Obergrenze 10). altindex.com war veraltet (Stand 27.10.), ApeWisdom nicht abrufbar.
 
 ## Gegenprüfung mit dem Internet (Nachtschicht, reihum)
 - ENR.DE: 15.11.2026 – Kurs 131,28 €, Kursziel-Durchschnitt 192,21 € (28 Analysten), Gewinn GJ 2028 8,48 € – alles gleich wie
