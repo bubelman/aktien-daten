@@ -104,6 +104,13 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 03.12.2026 (Nachtschicht 3:41, Do, ohne Agenten): **Schnappschuss 02.12. nachgeholt** – der Lauf um 19:20 UTC lief noch mit der alten Schleife (vor A19), die Reserve 0:07 UTC kam nicht
+  → schnappschuss.yml um 2:43 UTC von Hand gestartet; 2026-12-02.json jetzt mit Schlusskursen (daten_stand 22:23 UTC = 17:23 New York), 4117 Aktien. **A15:** trefferquote.json (Stand 02.12., 26 Zeilen)
+  hochgeladen (/_blob/83ec9873…), datasets/trefferquote Version 9. **DV und HZO entfernt und gesperrt** (7c281ac; DV: Nielsen-Übernahme abgeschlossen 30.11., HZO: Safe Harbor/Blackstone, NYSE-Handel
+  eingestellt; Quellen sec.gov in tickers_gesperrt.txt). Test: 4117 → 4115 bewertet, sonst keine Punkte/fairen Mitten geändert. Prüfung: Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
+  split_verdacht 35, abstand_verdacht 199. Daten: 4987 Aktien, 4975 mit Kurs 02.12. (US-Schluss da: NVDA 151,72 $, AVGO 340,36 $ = Twelve Data); AES, TECH, VAL, BBBY, ACT.DE u. a. 01.12. (beobachten).
+  Kurssprung > 30 %: **THEON.AS +44 %** echt: Safran in exklusiven Gesprächen über Mehrheit zu ca. 47 € je Aktie (nltimes.nl/2026/12/02/french-group-safran-talks-acquire-majority-stake-dutch-listed-theon) → bei Abschluss sperren.
+  Levins Aktien: AVGO 7, ENR.DE 6, NVDA 5, IFX.DE 4, SAP 4 Punkte, ANT nicht bewertet (KGV 224). Keine Zahlen am Vorabend, heute keine Termine (AVGO 09.12.).
 - 02.12.2026 (Nachtschicht 21:41, Mi, 2 Agenten: A20-Code, Prüf-Agent): **A19 erledigt** (Commits 1c24bf3 + Nachbesserung): schnappschuss.py schreibt nur mit Kursen
   von 16–18 Uhr New York (nach US-Schluss, vor Asien; neues Feld daten_stand); gibt es die Datei schon aus Schlusskursen → sauber aufhören. Notlösung: Kurse aus dem
   US-Handel nur, wenn es in NY schon nach 17 Uhr ist. Neue Auslöser: kurse-schleife.yml startet schnappschuss.yml nach dem letzten Abruf; Reserve-cron 0:07 UTC Di–Sa.
