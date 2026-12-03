@@ -1,82 +1,78 @@
 {
- "stand": "2026-12-02T17:03:12+00:00",
+ "stand": "2026-12-03T21:13:18+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2468,
+   "ueber_grenze": 2461,
    "ohne_wechselkurs": 0,
-   "neu": 90
+   "neu": 28
   },
   "de": {
    "gefunden": 2388,
-   "ueber_grenze": 788,
+   "ueber_grenze": 787,
    "ohne_wechselkurs": 0,
-   "neu": 3
+   "neu": 1
   },
   "gb": {
    "gefunden": 3000,
-   "ueber_grenze": 34,
+   "ueber_grenze": 35,
    "ohne_wechselkurs": 0
   },
   "fr": {
    "gefunden": 1007,
-   "ueber_grenze": 137,
-   "ohne_wechselkurs": 0,
-   "neu": 2
+   "ueber_grenze": 136,
+   "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 369,
+   "gefunden": 370,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 185,
-   "ueber_grenze": 77,
+   "gefunden": 188,
+   "ueber_grenze": 75,
    "ohne_wechselkurs": 0,
-   "neu": 2
+   "neu": 1
   },
   "it": {
    "gefunden": 3000,
-   "ueber_grenze": 83,
+   "ueber_grenze": 84,
    "ohne_wechselkurs": 0,
-   "neu": 4
+   "neu": 1
   },
   "ch": {
-   "gefunden": 594,
-   "ueber_grenze": 184,
+   "gefunden": 563,
+   "ueber_grenze": 182,
    "ohne_wechselkurs": 0,
-   "neu": 5
+   "neu": 1
   },
   "se": {
-   "gefunden": 943,
+   "gefunden": 957,
    "ueber_grenze": 170,
-   "ohne_wechselkurs": 0,
-   "neu": 14
-  },
-  "dk": {
-   "gefunden": 580,
-   "ueber_grenze": 46,
    "ohne_wechselkurs": 0,
    "neu": 2
   },
+  "dk": {
+   "gefunden": 578,
+   "ueber_grenze": 46,
+   "ohne_wechselkurs": 0
+  },
   "no": {
-   "gefunden": 580,
+   "gefunden": 587,
    "ueber_grenze": 67,
    "ohne_wechselkurs": 0,
-   "neu": 5
+   "neu": 2
   },
   "fi": {
-   "gefunden": 200,
+   "gefunden": 199,
    "ueber_grenze": 41,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 193,
+   "gefunden": 196,
    "ueber_grenze": 43,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
@@ -86,486 +82,486 @@
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 697,
+   "ueber_grenze": 709,
    "ohne_wechselkurs": 0,
-   "neu": 84
+   "neu": 70
   },
   "ca": {
-   "gefunden": 1032,
-   "ueber_grenze": 268,
+   "gefunden": 1053,
+   "ueber_grenze": 270,
    "ohne_wechselkurs": 0,
-   "neu": 16
+   "neu": 11
   },
   "au": {
-   "gefunden": 1915,
-   "ueber_grenze": 205,
-   "ohne_wechselkurs": 0,
-   "neu": 18
+   "gefunden": 1914,
+   "ueber_grenze": 207,
+   "ohne_wechselkurs": 1,
+   "neu": 13
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 554,
+   "ueber_grenze": 555,
    "ohne_wechselkurs": 2,
-   "neu": 42
+   "neu": 27
   }
  },
  "neu": [
-  "PHYS",
-  "PSLV",
-  "CEF",
-  "TXGN.SW",
-  "ART.MC",
-  "CLM",
-  "SKIS-B.ST",
-  "PBT",
-  "TMC",
-  "INR",
-  "2175.T",
-  "MAL.TO",
-  "CJ.TO",
-  "BPT.AX",
-  "ZIP.AX",
-  "DRR.AX",
-  "BGA.AX",
-  "9621.HK",
-  "2669.HK",
-  "HOS",
-  "HROW",
-  "DJT",
-  "JBIO",
-  "AMRC",
-  "BAND",
-  "ANRO",
-  "INBX",
-  "PGY",
-  "VOYG",
-  "HQH",
-  "BH-A",
-  "ASIC",
-  "MLP.DE",
-  "MFEA.MI",
-  "DNR.MI",
-  "RWAY.MI",
-  "NWL.MI",
-  "ZUGN.SW",
-  "BILI-A.ST",
-  "ACAD.ST",
-  "NEWA-B.ST",
-  "BIOG-B.ST",
-  "BETS-B.ST",
-  "DFDS.CO",
-  "BNOR.OL",
-  "XIOR.BR",
-  "7740.T",
-  "581A.T",
-  "4516.T",
-  "4722.T",
-  "8273.T",
-  "9746.T",
-  "4041.T",
-  "7994.T",
-  "6777.T",
-  "3148.T",
-  "6703.T",
-  "8850.T",
-  "2201.T",
-  "3282.T",
-  "3569.T",
-  "3292.T",
-  "5451.T",
-  "7296.T",
-  "1861.T",
-  "4107.T",
-  "9869.T",
-  "3234.T",
-  "8346.T",
-  "BIR.TO",
-  "JWEL.TO",
-  "PXT.TO",
-  "LUNR.TO",
-  "PGF.AX",
-  "TAH.AX",
-  "ASB.AX",
-  "1117.HK",
-  "1836.HK",
-  "0934.HK",
-  "2065.HK",
-  "1833.HK",
-  "1333.HK",
-  "1783.HK",
-  "6616.HK",
-  "9636.HK",
-  "0517.HK",
-  "1368.HK",
-  "6067.HK",
-  "0152.HK",
-  "2675.HK",
-  "NBR",
-  "FLNG",
-  "PNTG",
-  "ECAT",
-  "SLN",
-  "NVGS",
-  "WBTN",
-  "RHLD",
-  "DXYZ",
-  "PD.TO",
-  "CRON",
-  "ALX",
-  "CTBI",
-  "ATLC",
-  "UMH",
-  "WB",
-  "AMSC",
-  "SENEA",
-  "SBGI",
-  "PDM",
-  "JCAP",
-  "MLTX",
-  "DOLE",
-  "MUC",
-  "OSBC",
-  "AGRO",
-  "KARD",
-  "MYI",
-  "OPRA",
-  "SECZ",
-  "TK",
-  "PD",
-  "SIBN",
-  "RDVT",
-  "RPD",
-  "CBLL",
-  "ATEC",
-  "SPH",
-  "INOD",
-  "GDYN",
-  "JFR",
-  "RPC",
-  "PWP",
-  "PFS0.DE",
-  "ICAD.PA",
-  "MEDCL.PA",
-  "IDIA.SW",
-  "ARYN.SW",
-  "MILDEF.ST",
-  "SCST.ST",
-  "NORION.ST",
-  "MTG-B.ST",
-  "MIPS.ST",
-  "VIT-B.ST",
-  "SJF.CO",
-  "ELK.OL",
-  "NORCO.OL",
-  "FIA1S.HE",
-  "8566.T",
-  "2602.T"
+  "UTG",
+  "6834.T",
+  "485A.T",
+  "4565.T",
+  "ORE.TO",
+  "CHE-UN.TO",
+  "LTR.AX",
+  "MXT.AX",
+  "MAH.AX",
+  "1286.HK",
+  "0697.HK",
+  "9606.HK",
+  "2233.HK",
+  "GOLD",
+  "WOLF",
+  "AMBQ",
+  "VSTM",
+  "AVEX",
+  "NUTX",
+  "WLDN",
+  "SPTX",
+  "CHG.DE",
+  "NORBT.OL",
+  "VLCC.OL",
+  "2492.T",
+  "6472.T",
+  "2127.T",
+  "8609.T",
+  "7630.T",
+  "9960.T",
+  "7906.T",
+  "1885.T",
+  "6315.T",
+  "7744.T",
+  "7970.T",
+  "4099.T",
+  "446A.T",
+  "6412.T",
+  "7242.T",
+  "1833.T",
+  "2270.T",
+  "4547.T",
+  "9948.T",
+  "2659.T",
+  "7313.T",
+  "1515.T",
+  "8130.T",
+  "7864.T",
+  "4045.T",
+  "7458.T",
+  "547A.T",
+  "7981.T",
+  "3295.T",
+  "9678.T",
+  "8964.T",
+  "8986.T",
+  "7278.T",
+  "8393.T",
+  "3186.T",
+  "2160.T",
+  "3591.T",
+  "6590.T",
+  "9682.T",
+  "5186.T",
+  "8218.T",
+  "CFP.TO",
+  "AIF.TO",
+  "CJT.TO",
+  "CAS.TO",
+  "ABRA.TO",
+  "VZLA.TO",
+  "MEQ.TO",
+  "MI6.AX",
+  "RDX.AX",
+  "CIP.AX",
+  "PRN.AX",
+  "IMD.AX",
+  "PYC.AX",
+  "EOS.AX",
+  "GNP.AX",
+  "0856.HK",
+  "3393.HK",
+  "0336.HK",
+  "9615.HK",
+  "1361.HK",
+  "1280.HK",
+  "0546.HK",
+  "0081.HK",
+  "2142.HK",
+  "1428.HK",
+  "0778.HK",
+  "1030.HK",
+  "2546.HK",
+  "2556.HK",
+  "0565.HK",
+  "2666.HK",
+  "6802.HK",
+  "0999.HK",
+  "AMPX",
+  "OMER",
+  "FOR",
+  "BOW",
+  "LCID",
+  "NBXG",
+  "DRTS",
+  "WRD",
+  "OBX",
+  "CSTL",
+  "IMTX",
+  "ECVT",
+  "ELE.TO",
+  "DSL",
+  "LADR",
+  "OPEN",
+  "ACEL",
+  "PSQL",
+  "MSDL",
+  "FLNC",
+  "PHM.MC",
+  "ARIS.MI",
+  "BSLN.SW",
+  "RUSTA.ST",
+  "INSTAL.ST",
+  "PAL.VI",
+  "4887.T",
+  "1934.T",
+  "8616.T",
+  "4478.T",
+  "9627.T",
+  "5032.T",
+  "4095.T",
+  "3076.T",
+  "8511.T",
+  "2805.T",
+  "6055.T",
+  "319A.T",
+  "2124.T",
+  "1946.T",
+  "9956.T",
+  "456A.T",
+  "7976.T",
+  "8360.T",
+  "8278.T",
+  "6101.T",
+  "8392.T",
+  "1333.T",
+  "8600.T",
+  "3087.T",
+  "6376.T",
+  "2337.T"
  ],
  "financedatabase": 93936,
  "zweitlistings_aussortiert": 2,
- "kandidaten_gesamt": 290,
+ "kandidaten_gesamt": 158,
  "beispiele": [
   [
-   "PHYS",
-   "Sprott Physical Gold Trust",
-   12.0
+   "UTG",
+   "Reaves Utility Income Fund",
+   2.8
   ],
   [
-   "PSLV",
-   "Sprott Physical Silver Trust",
-   8.4
-  ],
-  [
-   "CEF",
-   "Sprott Physical Gold and Silver Trust",
-   5.5
-  ],
-  [
-   "TXGN.SW",
-   "TX Group AG",
-   1.9
-  ],
-  [
-   "ART.MC",
-   "Arteche Lantegi Elkartea, S.A.",
-   1.7
-  ],
-  [
-   "CLM",
-   "Cornerstone Strategic Investment Fund, Inc.",
-   1.6
-  ],
-  [
-   "SKIS-B.ST",
-   "SkiStar AB (publ)",
-   1.4
-  ],
-  [
-   "PBT",
-   "Permian Basin Royalty Trust",
-   1.3
-  ],
-  [
-   "TMC",
-   "TMC the metals company Inc.",
-   1.3
-  ],
-  [
-   "INR",
-   "Infinity Natural Resources, Inc.",
-   1.3
-  ],
-  [
-   "2175.T",
-   "SMS Co., Ltd.",
-   1.3
-  ],
-  [
-   "MAL.TO",
-   "Magellan Aerospace Corporation",
-   1.3
-  ],
-  [
-   "CJ.TO",
-   "Cardinal Energy Ltd.",
-   1.3
-  ],
-  [
-   "BPT.AX",
-   "Beach Energy Limited",
-   1.3
-  ],
-  [
-   "ZIP.AX",
-   "Zip Co Limited",
-   1.3
-  ],
-  [
-   "DRR.AX",
-   "Deterra Royalties Limited",
-   1.3
-  ],
-  [
-   "BGA.AX",
-   "Bega Cheese Limited",
-   1.3
-  ],
-  [
-   "9621.HK",
-   "RelyEZ Energy Storage Technology Co., Ltd.",
-   1.3
-  ],
-  [
-   "2669.HK",
-   "China Overseas Property Holdings Limited",
-   1.3
-  ],
-  [
-   "HOS",
-   "Hornbeck Offshore Services, Inc",
+   "6834.T",
+   "SEIKOH GIKEN Co., Ltd.",
    1.2
   ],
   [
-   "HROW",
-   "Harrow, Inc.",
+   "485A.T",
+   "PowerX, Inc.",
    1.2
   ],
   [
-   "DJT",
-   "Trump Media & Technology Group Corp.",
+   "4565.T",
+   "Nxera Pharma Co., Ltd.",
    1.2
   ],
   [
-   "JBIO",
-   "Jade Biosciences, Inc.",
+   "ORE.TO",
+   "Orezone Gold Corporation",
    1.2
   ],
   [
-   "AMRC",
-   "Ameresco, Inc.",
+   "CHE-UN.TO",
+   "Chemtrade Logistics Income Fund",
    1.2
   ],
   [
-   "BAND",
-   "Bandwidth Inc.",
+   "LTR.AX",
+   "Liontown Limited",
    1.2
   ],
   [
-   "ANRO",
-   "Alto Neuroscience, Inc.",
+   "MXT.AX",
+   "Metrics Master Income Trust",
    1.2
   ],
   [
-   "INBX",
-   "Inhibrx Biosciences, Inc.",
+   "MAH.AX",
+   "Macmahon Holdings Limited",
    1.2
   ],
   [
-   "PGY",
-   "Pagaya Technologies Ltd.",
+   "1286.HK",
+   "Impro Precision Industries Limited",
    1.2
   ],
   [
-   "VOYG",
-   "Voyager Technologies, Inc.",
+   "0697.HK",
+   "Shoucheng Holdings Limited",
    1.2
   ],
   [
-   "HQH",
-   "Abrdn Healthcare Investors",
+   "9606.HK",
+   "Duality Biotherapeutics, Inc.",
    1.2
   ],
   [
-   "BH-A",
-   "Biglari Holdings Inc.",
+   "2233.HK",
+   "West China Cement Limited",
    1.2
   ],
   [
-   "ASIC",
-   "Ategrity Specialty Insurance Co",
-   1.2
+   "GOLD",
+   "Gold.com, Inc.",
+   1.1
   ],
   [
-   "MLP.DE",
-   "MLP SE",
-   1.2
+   "WOLF",
+   "Wolfspeed, Inc.",
+   1.1
   ],
   [
-   "MFEA.MI",
-   "MFE-Mediaforeurope N.V.",
-   1.2
+   "AMBQ",
+   "Ambiq Micro, Inc.",
+   1.1
   ],
   [
-   "DNR.MI",
-   "Industrie De Nora S.p.A.",
-   1.2
+   "VSTM",
+   "Verastem, Inc.",
+   1.1
   ],
   [
-   "RWAY.MI",
-   "Rai Way S.p.A.",
-   1.2
+   "AVEX",
+   "AEVEX Corp.",
+   1.1
   ],
   [
-   "NWL.MI",
-   "NewPrinces S.p.A.",
-   1.2
+   "NUTX",
+   "Nutex Health Inc.",
+   1.1
   ],
   [
-   "ZUGN.SW",
-   "Zug Estates Holding AG",
-   1.2
+   "WLDN",
+   "Willdan Group, Inc.",
+   1.1
   ],
   [
-   "BILI-A.ST",
-   "Bilia AB (publ)",
-   1.2
+   "SPTX",
+   "Seaport Therapeutics, Inc.",
+   1.1
   ],
   [
-   "ACAD.ST",
-   "AcadeMedia AB (publ)",
-   1.2
+   "CHG.DE",
+   "CHAPTERS Group AG",
+   1.1
   ],
   [
-   "NEWA-B.ST",
-   "New Wave Group AB (publ)",
-   1.2
+   "NORBT.OL",
+   "Norbit ASA",
+   1.1
   ],
   [
-   "BIOG-B.ST",
-   "BioGaia AB (publ)",
-   1.2
+   "VLCC.OL",
+   "Volare Shipping Ltd.",
+   1.1
   ],
   [
-   "BETS-B.ST",
-   "Betsson AB (publ)",
-   1.2
+   "2492.T",
+   "Infomart Corporation",
+   1.1
   ],
   [
-   "DFDS.CO",
-   "DFDS A/S",
-   1.2
+   "6472.T",
+   "NTN Corporation",
+   1.1
   ],
   [
-   "BNOR.OL",
-   "BlueNord ASA",
-   1.2
+   "2127.T",
+   "Nihon M&A Center Holdings Inc.",
+   1.1
   ],
   [
-   "XIOR.BR",
-   "Xior Student Housing NV",
-   1.2
+   "8609.T",
+   "Okasan Securities Group Inc.",
+   1.1
   ],
   [
-   "7740.T",
-   "Tamron Co.,Ltd.",
-   1.2
+   "7630.T",
+   "Ichibanya Co., Ltd.",
+   1.1
   ],
   [
-   "581A.T",
-   "GO Inc.",
-   1.2
+   "9960.T",
+   "Totech Corporation",
+   1.1
   ],
   [
-   "4516.T",
-   "Nippon Shinyaku Co., Ltd.",
-   1.2
+   "7906.T",
+   "YONEX Co., Ltd.",
+   1.1
   ],
   [
-   "4722.T",
-   "Future Corporation",
-   1.2
+   "1885.T",
+   "TOA Corporation",
+   1.1
   ],
   [
-   "8273.T",
-   "Izumi Co., Ltd.",
-   1.2
+   "6315.T",
+   "TOWA Corporation",
+   1.1
   ],
   [
-   "9746.T",
-   "TKC Corporation",
-   1.2
+   "7744.T",
+   "Noritsu Koki Co., Ltd.",
+   1.1
   ],
   [
-   "4041.T",
-   "Nippon Soda Co., Ltd.",
-   1.2
+   "7970.T",
+   "Shin-Etsu Polymer Co.,Ltd.",
+   1.1
   ],
   [
-   "7994.T",
-   "Okamura Corporation",
-   1.2
+   "4099.T",
+   "Shikoku Kasei Holdings Corporation",
+   1.1
   ],
   [
-   "6777.T",
-   "santec Holdings Corporation",
-   1.2
+   "446A.T",
+   "Northsand, Inc.",
+   1.1
   ],
   [
-   "3148.T",
-   "Create SD Holdings Co., Ltd.",
-   1.2
+   "6412.T",
+   "Heiwa Holdings Inc.",
+   1.1
   ],
   [
-   "6703.T",
-   "Oki Electric Industry Co., Ltd.",
-   1.2
+   "7242.T",
+   "KYB Corporation",
+   1.1
   ],
   [
-   "8850.T",
-   "Starts Corporation Inc.",
-   1.2
+   "1833.T",
+   "Okumura Corporation",
+   1.1
   ],
   [
-   "2201.T",
-   "Morinaga&Co., Ltd.",
-   1.2
+   "2270.T",
+   "MEGMILK SNOW BRAND Co.,Ltd.",
+   1.1
   ],
   [
-   "3282.T",
-   "Comforia Residential REIT, Inc",
-   1.2
+   "4547.T",
+   "Kissei Pharmaceutical Co., Ltd.",
+   1.1
+  ],
+  [
+   "9948.T",
+   "ARCS Company Limited",
+   1.1
+  ],
+  [
+   "2659.T",
+   "SAN-A CO.,LTD.",
+   1.1
+  ],
+  [
+   "7313.T",
+   "TS TECH Co., Ltd.",
+   1.1
+  ],
+  [
+   "1515.T",
+   "Nittetsu Mining Co., Ltd.",
+   1.1
+  ],
+  [
+   "8130.T",
+   "Sangetsu Corporation",
+   1.1
+  ],
+  [
+   "7864.T",
+   "Fuji Seal International, Inc.",
+   1.1
+  ],
+  [
+   "4045.T",
+   "Toagosei Co., Ltd.",
+   1.1
+  ],
+  [
+   "7458.T",
+   "Daiichikosho Co., Ltd.",
+   1.1
+  ],
+  [
+   "547A.T",
+   "Muninova Holdings Inc.",
+   1.1
+  ],
+  [
+   "7981.T",
+   "Takara Standard Co.,Ltd.",
+   1.1
+  ],
+  [
+   "3295.T",
+   "Hulic Reit, Inc.",
+   1.1
+  ],
+  [
+   "9678.T",
+   "Kanamoto Co.,Ltd.",
+   1.1
+  ],
+  [
+   "8964.T",
+   "Mitsui Fudosan Retail Fund Investment Corporation",
+   1.1
+  ],
+  [
+   "8986.T",
+   "Daiwa Securities Living Investment Corporation",
+   1.1
+  ],
+  [
+   "7278.T",
+   "EXEDY Corporation",
+   1.1
+  ],
+  [
+   "8393.T",
+   "The Miyazaki Bank, Ltd.",
+   1.1
+  ],
+  [
+   "3186.T",
+   "NEXTAGE Co., Ltd.",
+   1.1
+  ],
+  [
+   "2160.T",
+   "GNI Group Ltd.",
+   1.1
   ]
  ],
- "vorher": 4840,
- "nachher": 4990
+ "vorher": 4979,
+ "nachher": 5129
 }
