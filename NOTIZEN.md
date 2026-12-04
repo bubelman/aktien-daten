@@ -104,6 +104,12 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 04.12.2026 (Nachtschicht 21:41, Fr, ohne Agenten): nur Prüfung, keine Code- oder Seitenänderung (nichts sauber Prüfbares offen, Budget). bewertung.py Fehlercode 0, "pruefung" leer,
+  kuerzel_verdacht leer, 4208 bewertet, 930 ausgefallen (408 Gewinn nicht positiv, 289 kein Kursziel, 116 Wachstum), split_verdacht 42, abstand_verdacht 219. Daten: 5139 = tickers.txt, alle mit Kurs
+  (5134 Stand 04.12., 5 Stand 03.12.), Grunddaten 04.12. 4:58 UTC, stündliche Kurse bis 20:25 UTC. **Screener ist durch**: Lauf 04.12. nur noch 11 Kandidaten (data/screener.json kandidaten_gesamt 11),
+  ab jetzt nur noch einzelne Neue. Kein Kurssprung > 30 %. **Chip-Ausverkauf 04.12.**: NVDA −8 % (Bericht, Nvidia verpasse die 10-Q-Frist 04.12., forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/),
+  AVGO −8 %, dazu Bericht über stockendes OpenAI-Wachstum und US-Arbeitsmarkt −6000 Stellen. Levins Aktien: ENR.DE 8, NVDA 5, AVGO 5 (vorher 7, Kurs −8 %), IFX.DE 5 (vorher 4), SAP 4 Punkte, ANT nicht bewertet (KGV 245).
+  Nächste Zahlen: AVGO 09.12. abends → Zahlen-Check Do 10.12. 3:41.
 - 04.12.2026 (Nachtschicht 3:41, Fr, ohne Agenten): **BOW entfernt und gesperrt** (Bowhead Specialty, Übernahme durch American Family abgeschlossen; beinsure.com, insurancejournal.com
   in tickers_gesperrt.txt; Kurs nur bis 30.11.; war nicht bewertet, alle.json vorher/nachher gleich). **A15:** trefferquote.json (Stand 03.12., 26 Zeilen) hochgeladen (/_blob/63a95ecf…),
   datasets/trefferquote Version 10. Schnappschuss 03.12. kam pünktlich (daten_stand 21:20 UTC, A19 wirkt). Prüfung: Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 4204 bewertet,
@@ -353,7 +359,9 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
 - SAP: 27.11.2026 – Kurs 209,37 $ (Schluss 25.11.) = Twelve Data 209,37 $ (NYSE). Kursziel nicht neu geprüft (zuletzt 21.11.).
 - AVGO: 27.11.2026 – Kurs 312,34 $ = Twelve Data 312,24 $ (Schluss 27.11.). Kursziel/Gewinn: Twelve Data und FMP nur mit teurem Tarif (zuletzt 19.11. geprüft).
 - NVDA: 27.11.2026 – Kurs 150,49 $ / Twelve Data 150,62 $ (Schluss 27.11.) → passt.
-- Als Nächstes: IFX.DE, dann ENR.DE (Kursziel und Gewinn).
+- AVGO: 04.12.2026 – Kursziel-Mittel Yahoo 519,17 $ (47 Analysten) / marketscreener 523,28 $ (50, Stand 27.11.; marketscreener.com/quote/stock/BROADCOM-INC-42668543/consensus/) → −0,8 %, passt.
+  Gewinnschätzung zweite Quelle nicht abrufbar.
+- Als Nächstes: SAP (Kursziel, zuletzt 21.11.), dann NVDA (Kursziel, zuletzt 20.11.).
 - A18 Nacht 1 (29.11.2026, 1 Hilfs-Agent; Quellen v. a. stockanalysis.com/quote/<börse>/<kürzel>/forecast/, investing.com, marketscreener):
   Währung der Gewinnschätzung bei allen 10 richtig (CNY bei 6655/6963/2400/9618/1508.HK, HKD 0293.HK, AUD, JPY; USD bei BTO.TO nicht ausdrücklich belegt).
   Kursziele alle innerhalb ±5 % (6655.HK nicht prüfbar). Passt: BTO.TO, OBM.AX, 9201.T, 6963.HK, 2400.HK, 1508.HK.
