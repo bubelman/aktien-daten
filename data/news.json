@@ -1,64 +1,68 @@
 {
-  "stand": "2026-12-03T20:53:22+01:00",
+  "stand": "2026-12-04T06:54:47+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
       "urteil": "negativ",
-      "kurz": "Kongress befragt Ex-Chef Huang",
-      "grund": "Am 1.12.2026 wurde Ex-Chef Jensen Huang von drei Ausschüssen des US-Repräsentantenhauses zu einer möglichen Gefährdung der nationalen Sicherheit befragt, am 2.12. folgt der Chefjurist. Huang ist seit 12.11. nicht mehr Chef, eine Rückkehr ist nicht bestätigt.",
+      "kurz": "Kongress befragt Huang zwölf Stunden",
+      "grund": "Am 1.12.2026 wurde Nvidia-Chef Jensen Huang fast 12 Stunden unter Eid von zwei Ausschüssen des Repräsentantenhauses befragt; Abgeordnete warfen ihm Blindheit bei der nationalen Sicherheit vor. Weitere Anhörungen sind für Januar geplant; das Justizministerium ermittelt gegen die Firma Megaspeed, nicht gegen Nvidia.",
       "quellen": [
-        "https://www.euronews.com/2026/11/17/jensen-huang-to-face-house-interviews-on-nvidias-sales-to-china-on-december-1",
-        "https://www.aljazeera.com/economy/2026/11/17/jensen-huang-to-testify-before-us-house-committees-next-month"
+        "https://www.kpbs.org/news/science-technology/2026/12/01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security",
+        "https://news.bgov.com/bloomberg-government-news/nvidias-jensen-huang-arrives-at-us-capitol-for-questioning-1"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "UCG.MI": {
       "urteil": "neutral",
-      "kurz": "Commerzbank-Übernahme läuft weiter",
-      "grund": "UniCredit will die Commerzbank übernehmen; die Einigung mit Berlin wurde am 19.11.2026 gemeldet. Seit dem 25.11. keine neue wichtige Meldung.",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "Vom 27.11. bis 4.12.2026 keine wesentliche neue Meldung gefunden.",
       "quellen": [
-        "https://euronews.com/2026/11/19/commerzbank-welcomes-unicredit-commitments-after-berlin-agreement"
+        "https://www.unicreditgroup.eu/en/press-media/press-releases/2026/july/unicredit-announces-final-results-of-tender-offer.html"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "SAP": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Seit dem 25.11.2026 gab es keine wesentliche Meldung. Die Hochstufung durch JPMorgan auf Overweight (Kursziel 275 Euro) ist vom 9.11.2026.",
+      "kurz": "Bericht über möglichen Stellenabbau",
+      "grund": "Laut Bericht vom 26.11.2026 erwägt SAP wegen KI, rund 10 Prozent der Stellen zu streichen. SAP hat das nicht kommentiert, die Pläne sind nicht final.",
       "quellen": [
-        "https://live.deutsche-boerse.com/nachrichten/ANALYSE-FLASH-JPMorgan-hebt-SAP-auf-Overweight---Ziel-auf-275-Euro-384024a4-ccb6-4ca9-b420-d23aca8f15fc"
+        "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Kreise-SAP-erwaegt-Abbau-wegen-KI-von-rund-10-Prozent-aller-Stellen-f343b6c1-22e8-4ce1-aa3d-4994989b1ac9",
+        "https://www.boersen-zeitung.de/personen/bei-sap-wackeln-10-000-stellen"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "AVGO": {
       "urteil": "neutral",
-      "kurz": "Warten auf Zahlen um 10.12.",
-      "grund": "Vom 25.11. bis 2.12.2026 keine wesentliche Meldung gefunden. Die Quartalszahlen kommen um den 10./11.12.2026.",
-      "quellen": [],
-      "datum": "2026-12-02",
+      "kurz": "Analystenlob vor Zahlen am 9.12.",
+      "grund": "Morgan Stanley nannte Broadcom am 30.11.2026 Top-Wert unter den Chipaktien, die Aktie stieg am 1.12. deutlich. Echte Hochstufungen waren es nicht, die Zahlen kommen am 9.12.2026.",
+      "quellen": [
+        "https://fool.com/investing/2026/12/01/why-broadcom-stock-rallied-today"
+      ],
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "IFX.DE": {
       "urteil": "neutral",
-      "kurz": "Keine neuen Nachrichten seit Zahlen",
-      "grund": "Seit dem 25.11.2026 keine wesentliche Meldung. Jahreszahlen und Ausblick kamen am 10.11.2026; Jefferies senkte am 11.11. das Kursziel auf 74 Euro und blieb bei Buy.",
+      "kurz": "Keine wichtigen neuen Nachrichten",
+      "grund": "Vom 27.11. bis 4.12.2026 keine wesentliche Meldung gefunden. Jahreszahlen und Ausblick kamen am 10.11.2026.",
       "quellen": [
-        "https://live.deutsche-boerse.com/nachrichten/ANALYSE-FLASH-Jefferies-senkt-Ziel-fuer-Infineon-auf-74-Euro---Buy-90771120-a98a-451e-97d6-9ca6090326a5"
+        "https://www.boerse-express.com/news/articles/infineon-aktie-ki-strom-treibt-rebound-961433"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "ENR.DE": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Seit dem 25.11.2026 keine wesentliche Meldung. Rekord-Jahreszahlen (11.11.) und gemischte Kursziel-Änderungen (12.11.) liegen davor.",
+      "urteil": "positiv",
+      "kurz": "1,4-Mrd-Rahmenvertrag in Saudi-Arabien",
+      "grund": "Am 30.11.2026 meldete Siemens Energy einen Rahmenvertrag über sieben Jahre mit erwartet 1,4 Mrd. Euro für Transformatoren in Saudi-Arabien. Dazu baut die Firma ihr Werk in Dammam für rund 140 Mio. Euro aus.",
       "quellen": [
-        "https://goldesel.de/aktien/news/siemens-energy-aktie-bofa-und-lbbw-senken-kursziele-jpmorgan-hebt-an"
+        "https://www.boersen-zeitung.de/unternehmen-branchen/ein-letzter-milliarden-auftrag-fuer-siemens-energy-vor-der-umbenennung",
+        "https://stock3.com/news/siemens-energy-schliesst-milliarden-rahmenvertrag-in-saudi-arabien-17420885"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "FSG.L": {
@@ -74,22 +78,22 @@
     },
     "SEZL": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Seit dem 25.11.2026 nichts Wichtiges. Q3-Zahlen mit angehobenem Ausblick kamen Anfang November.",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "Vom 27.11. bis 4.12.2026 nichts Wesentliches gefunden. Zuletzt kamen Anfang November die Q3-Zahlen.",
       "quellen": [
         "https://finviz.com/news/415777/sezzle-reports-third-quarter-2026-results"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "QNST": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Letzte Firmenmeldung vom 16.11.2026 (Investorenkonferenz). Seitdem nichts Wichtiges.",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "Vom 27.11. bis 4.12.2026 nichts Wesentliches gefunden. Zuletzt meldete QuinStreet am 4.11.2026 Rekordzahlen.",
       "quellen": [
-        "https://finviz.com/news/423193/quinstreet-to-participate-at-stephens-annual-investment-conference"
+        "https://www.morningstar.com/news/business-wire/20261104023267/quinstreet-reports-record-fiscal-first-quarter-2027-results"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "JAZZ": {
@@ -124,12 +128,12 @@
     },
     "YOU": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Letzte Pressemitteilung vom 12.11.2026. Seit dem 25.11. nichts Wichtiges.",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "Vom 27.11. bis 4.12.2026 nichts Wesentliches gefunden. Zuletzt kamen Anfang November die Q3-Zahlen.",
       "quellen": [
-        "https://ir.clearme.com/news-events/press-releases"
+        "https://finviz.com/news/415116/clear-announces-third-quarter-2026-financial-results"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "EPAC": {
@@ -164,12 +168,12 @@
     },
     "ANT": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten nach Börsengang",
-      "grund": "Seit dem 25.11.2026 keine wesentliche Meldung. Börsengang zu 83 Dollar und Handelsstart an der Nasdaq waren am 19.11.2026.",
+      "kurz": "Aktie wieder über Ausgabepreis",
+      "grund": "Am 27.11.2026 stieg die Aktie um knapp 11 Prozent auf 91,88 Dollar, über den Ausgabepreis von 83 Dollar. Wichtige Firmennachrichten gab es nicht.",
       "quellen": [
-        "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+        "https://news.bgov.com/capital-markets/anthropic-shares-jump-after-volatile-first-week-since-ipo-1"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "6655.HK": {
@@ -204,12 +208,12 @@
     },
     "WGX.AX": {
       "urteil": "neutral",
-      "kurz": "Hauptversammlung ohne Neuigkeiten",
-      "grund": "Die Hauptversammlung war am 26.11.2026. Einen geänderten Ausblick oder andere wichtige Meldungen gab es nicht.",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "Vom 27.11. bis 4.12.2026 keine wesentliche Nachricht gefunden. Zuletzt kam der Bericht zum Septemberquartal Ende Oktober.",
       "quellen": [
-        "https://scanx.trade/stock-market-news/companies/westgold-resources-sets-2026-agm-november-26-perth/49429738"
+        "https://www.newswire.ca/news-releases/september-2026-quarterly-results-887338993.html"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "1980.T": {
@@ -222,12 +226,12 @@
     },
     "BDT.TO": {
       "urteil": "neutral",
-      "kurz": "Keine neuen Meldungen seit 20.11.",
-      "grund": "Letzte Firmenmeldung vom 20.11.2026 (Kapitalerhöhung über 253 Mio. CAD abgeschlossen). Seit dem 25.11. nichts Neues.",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "Vom 27.11. bis 4.12.2026 kein neuer Großauftrag und keine Prognoseänderung gefunden.",
       "quellen": [
         "https://www.bird.ca/news"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "TRE.MC": {
@@ -250,10 +254,12 @@
     },
     "EMR.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Seit dem 25.11.2026 keine wichtigen Börsenmeldungen gefunden.",
-      "quellen": [],
-      "datum": "2026-12-02",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "Vom 27.11. bis 4.12.2026 keine wesentliche Börsenmitteilung gefunden. Zuletzt kam der Quartalsbericht im Oktober.",
+      "quellen": [
+        "https://announcements.asx.com.au/asxpdf/20261019/pdf/075htx77pvf57y.pdf"
+      ],
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "CHA": {
@@ -278,60 +284,62 @@
     },
     "OBM.AX": {
       "urteil": "neutral",
-      "kurz": "Erste Ressource Little Gem",
-      "grund": "Am 30.11.2026 meldete die Firma eine erste Ressource für Little Gem (rund 1 Mio. Unzen Gold), am 26.11. weitere Bohrerfolge. Das sind Explorationsnachrichten.",
+      "kurz": "Keine neuen Meldungen seit Hauptversammlung",
+      "grund": "Am 18.11.2026 fiel die Aktie am Tag der Hauptversammlung um rund 10 Prozent, die Prognose blieb gleich. Danach nichts Wesentliches gefunden.",
       "quellen": [
-        "https://www.investsmart.com.au/security/asx/obm/ora-banda-mining-ltd/announcements"
+        "https://www.ibtimes.com.au/ora-banda-mining-shares-fall-gold-stocks-slide-1878821"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "WAF.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Seit dem 25.11.2026 keine wichtigen Meldungen gefunden; Ziele für 2026 zuletzt im Oktober bestätigt.",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "Vom 27.11. bis 4.12.2026 nichts Wesentliches gefunden. Zuletzt meldete WAF am 8.10.2026 eine Rekordproduktion.",
       "quellen": [
         "https://www.fool.com.au/2026/10/08/west-african-resources-delivers-record-q3-gold-output-on-track-for-2026-targets/"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "BTO.TO": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Seit dem 25.11.2026 nichts Wichtiges. Q3-Zahlen kamen am 4.11.2026.",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "In den letzten 7 Tagen nichts Wesentliches gefunden. Zuletzt kamen am 4.11.2026 die Q3-Zahlen mit gesenkter Kostenprognose.",
       "quellen": [
         "https://finviz.com/news/416205/b2gold-reports-q3-2026-results-lowers-annual-all-in-sustaining-cost-guidance-and-remains-on-track-to-achieve-production-guidance"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "6490.T": {
       "urteil": "neutral",
-      "kurz": "Aktiensplit 1:3 zum 31.12.",
-      "grund": "Laut Zaikei (02.12.2026) teilt PILLAR die Aktie zum 31.12.2026 im Verhältnis 1:3. Die letzte Prognose- und Dividendenerhöhung war am 12.11.2026 und ist älter als 7 Tage.",
+      "kurz": "Keine wesentlichen neuen Meldungen",
+      "grund": "Vom 27.11. bis 4.12.2026 nichts Wesentliches gefunden. Zuletzt kamen die Halbjahreszahlen bis 30.9.2026.",
       "quellen": [
-        "https://www.zaikei.co.jp/article/20261202/880043.html"
+        "https://s.minkabu.jp/news/4669144"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "ALK.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Seit dem 25.11.2026 keine wichtigen Meldungen gefunden.",
-      "quellen": [],
-      "datum": "2026-12-02",
+      "kurz": "Keine neuen Meldungen seit 20.11.",
+      "grund": "Am 20.11.2026 meldete Alkane einen Fund am Projekt Rockley. Danach nichts Wesentliches gefunden.",
+      "quellen": [
+        "https://menafn.com/1111979332/Massive-Sulphide-Discovery-At-The-Rockley-Project"
+      ],
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "RSG.AX": {
       "urteil": "neutral",
-      "kurz": "Keine neuen wichtigen Meldungen",
-      "grund": "Bis 02.12.2026 keine neue wichtige Meldung gefunden. Die gesenkte Syama-Prognose stammt von Oktober.",
+      "kurz": "Keine neuen Meldungen im Zeitraum",
+      "grund": "Vom 27.11. bis 4.12.2026 nichts Neues gefunden. Gesenkte Prognose (21.9.) und Update zur Mine in Mali (29.10.) liegen länger zurück.",
       "quellen": [
-        "https://www.investsmart.com.au/security/asx/rsg/resolute-mining-limited/announcements"
+        "https://www.kitco.com/news/off-the-wire/2026-10-29/resolute-says-mali-mine-largely-stabilised-after-disruptions-output"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "TDW": {
