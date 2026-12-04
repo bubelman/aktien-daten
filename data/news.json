@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-04T06:54:47+01:00",
+  "stand": "2026-12-04T20:58:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -244,12 +244,12 @@
     },
     "VU.PA": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Seit dem 25.11.2026 nichts Wichtiges. Ziele für 2030 kamen beim Kapitalmarkttag am 18.11.2026.",
+      "kurz": "KI-Projekt mit Auchan und Accenture",
+      "grund": "Am 30.11.2026 kündigten Vusion, Auchan und Accenture ein gemeinsames KI-Projekt für Filialen an. Sonst keine wichtigen neuen Meldungen.",
       "quellen": [
-        "https://www.finanznachrichten.de/nachrichten-2026-11/70161523-vusion-unveils-its-strategic-ambitions-for-2030-650.htm"
+        "https://www.vusion.com/newsroom"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     },
     "EMR.AX": {
@@ -371,6 +371,16 @@
         "https://longbridge.com/en/news/307265587"
       ],
       "datum": "2026-12-03",
+      "von": "News-Agenten"
+    },
+    "CMM.AX": {
+      "urteil": "neutral",
+      "kurz": "Mt-Gibson-Ressource wächst auf 6,9 Mio Unzen",
+      "grund": "Am 2.12.2026 meldete Capricorn gute Bohrergebnisse und eine größere Goldressource bei Mt Gibson. Am 4.12. folgten Börsenhinweise zu neuen Aktien, ohne Details.",
+      "quellen": [
+        "https://www.investsmart.com.au/security/asx/cmm/capricorn-metals-ltd/announcements"
+      ],
+      "datum": "2026-12-04",
       "von": "News-Agenten"
     }
   }
