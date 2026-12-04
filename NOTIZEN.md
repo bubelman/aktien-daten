@@ -104,6 +104,11 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 04.12.2026 (Nachtschicht 3:41, Fr, ohne Agenten): **BOW entfernt und gesperrt** (Bowhead Specialty, Übernahme durch American Family abgeschlossen; beinsure.com, insurancejournal.com
+  in tickers_gesperrt.txt; Kurs nur bis 30.11.; war nicht bewertet, alle.json vorher/nachher gleich). **A15:** trefferquote.json (Stand 03.12., 26 Zeilen) hochgeladen (/_blob/63a95ecf…),
+  datasets/trefferquote Version 10. Schnappschuss 03.12. kam pünktlich (daten_stand 21:20 UTC, A19 wirkt). Prüfung: Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 4204 bewertet,
+  924 ausgefallen (405 Gewinn nicht positiv, 290 Kursziel, 115 Wachstum), split_verdacht 34, abstand_verdacht 206. Daten: 5128 Aktien, alle mit Kurs 03.12. bis auf 4; Screener 03.12. +150, alle mit Grunddaten, 91 bewertet.
+  Kein Kurssprung > 30 %. US-Schluss da: NVDA 150,57 $, AVGO 344,08 $ = Twelve Data. Levins Aktien: ENR.DE 8, AVGO 7, NVDA 5, IFX.DE 4, SAP 4 Punkte, ANT nicht bewertet. Keine Zahlen am Vorabend, heute keine Termine (AVGO 09.12.).
 - 03.12.2026 (Nachtschicht 21:41, Do, 1 Recherche-Agent): **6 Übernahmen entfernt und gesperrt**: VAL (Transocean, 01.12.), TECH (Merck KGaA), DSGR (Going-Private 01.12.),
   PSNL (Tempus), VAU.AX (Genesis Minerals, ASX-Delisting 27.11.), JWEL.TO (Kirin); Quellen in tickers_gesperrt.txt. Ohne frischen Kurs, nichts gefunden: BNT.TO, ZIPDC.AX, BBBY, ACT.DE, 1440.HK (beobachten).
   Test: 4116 → 4112 bewertet (VAL, TECH, DSGR, VAU.AX), keine Punkte/fairen Mitten sonst geändert, Feinwert max ±0,1. Prüfung: Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer,
