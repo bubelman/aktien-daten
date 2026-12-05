@@ -1,177 +1,163 @@
 {
- "stand": "2026-12-04T10:49:38+00:00",
+ "stand": "2026-12-05T03:09:08+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2441,
+   "ueber_grenze": 2454,
    "ohne_wechselkurs": 0,
-   "neu": 1
+   "neu": 4
   },
   "de": {
-   "gefunden": 2386,
-   "ueber_grenze": 797,
+   "gefunden": 2380,
+   "ueber_grenze": 806,
    "ohne_wechselkurs": 0
   },
   "gb": {
    "gefunden": 3000,
-   "ueber_grenze": 36,
+   "ueber_grenze": 35,
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 1012,
-   "ueber_grenze": 133,
+   "gefunden": 1017,
+   "ueber_grenze": 137,
    "ohne_wechselkurs": 0,
-   "neu": 2
+   "neu": 1
   },
   "nl": {
-   "gefunden": 370,
+   "gefunden": 377,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 188,
-   "ueber_grenze": 77,
+   "gefunden": 190,
+   "ueber_grenze": 78,
    "ohne_wechselkurs": 0
   },
   "it": {
    "gefunden": 3000,
-   "ueber_grenze": 81,
+   "ueber_grenze": 84,
    "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 558,
-   "ueber_grenze": 178,
+   "gefunden": 559,
+   "ueber_grenze": 180,
    "ohne_wechselkurs": 0
   },
   "se": {
-   "gefunden": 963,
-   "ueber_grenze": 166,
-   "ohne_wechselkurs": 0
+   "gefunden": 964,
+   "ueber_grenze": 171,
+   "ohne_wechselkurs": 0,
+   "neu": 2
   },
   "dk": {
-   "gefunden": 578,
-   "ueber_grenze": 43,
+   "gefunden": 579,
+   "ueber_grenze": 46,
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 587,
-   "ueber_grenze": 64,
+   "gefunden": 592,
+   "ueber_grenze": 67,
    "ohne_wechselkurs": 0
   },
   "fi": {
-   "gefunden": 199,
+   "gefunden": 200,
    "ueber_grenze": 41,
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 196,
-   "ueber_grenze": 41,
+   "gefunden": 198,
+   "ueber_grenze": 43,
    "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 874,
+   "ueber_grenze": 877,
    "ohne_wechselkurs": 0
   },
   "jp": {
    "gefunden": 3000,
    "ueber_grenze": 699,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ohne_wechselkurs": 0
   },
   "ca": {
-   "gefunden": 1055,
-   "ueber_grenze": 264,
+   "gefunden": 1056,
+   "ueber_grenze": 272,
    "ohne_wechselkurs": 0,
-   "neu": 1
+   "neu": 2
   },
   "au": {
-   "gefunden": 1921,
-   "ueber_grenze": 198,
-   "ohne_wechselkurs": 1,
-   "neu": 2
+   "gefunden": 1910,
+   "ueber_grenze": 207,
+   "ohne_wechselkurs": 1
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 554,
-   "ohne_wechselkurs": 2,
-   "neu": 4
+   "ueber_grenze": 553,
+   "ohne_wechselkurs": 2
   }
  },
  "neu": [
-  "NLST",
-  "ALTA.PA",
-  "DBG.PA",
-  "9601.T",
-  "FDY.TO",
-  "SSM.AX",
-  "GQG.AX",
-  "1236.HK",
-  "1511.HK",
-  "2616.HK",
-  "2585.HK"
+  "CAN",
+  "ALIG.ST",
+  "SGP",
+  "ERA.PA",
+  "LOMA",
+  "CODI",
+  "APOTEA.ST",
+  "PET.TO",
+  "IAU.TO"
  ],
  "financedatabase": 93936,
  "zweitlistings_aussortiert": 2,
- "kandidaten_gesamt": 11,
+ "kandidaten_gesamt": 9,
  "beispiele": [
   [
-   "NLST",
-   "Netlist, Inc.",
-   1.9
+   "CAN",
+   "Canaan Inc.",
+   1.7
   ],
   [
-   "ALTA.PA",
-   "Altarea SCA",
-   1.9
+   "ALIG.ST",
+   "Alimak Group AB (publ)",
+   1.2
   ],
   [
-   "DBG.PA",
-   "Derichebourg SA",
-   1.3
+   "SGP",
+   "SpyGlass Pharma, Inc.",
+   1.1
   ],
   [
-   "9601.T",
-   "Shochiku Co., Ltd.",
+   "ERA.PA",
+   "ERAMET S.A.",
+   1.1
+  ],
+  [
+   "LOMA",
+   "Loma Negra Compañía Industrial Argentina Sociedad Anónima",
    1.0
   ],
   [
-   "FDY.TO",
-   "Faraday Copper Corp.",
+   "CODI",
+   "Compass Diversified",
    1.0
   ],
   [
-   "SSM.AX",
-   "Service Stream Limited",
+   "APOTEA.ST",
+   "Apotea AB (publ)",
    1.0
   ],
   [
-   "GQG.AX",
-   "GQG Partners Inc.",
+   "PET.TO",
+   "Pet Valu Holdings Ltd.",
    1.0
   ],
   [
-   "1236.HK",
-   "Shenzhen Ldrobot Co., Ltd",
-   1.0
-  ],
-  [
-   "1511.HK",
-   "Uisee Technologies (Beijing) Co., Ltd.",
-   1.0
-  ],
-  [
-   "2616.HK",
-   "CStone Pharmaceuticals",
-   1.0
-  ],
-  [
-   "2585.HK",
-   "Mokingran Jewellery Group Co., Ltd.",
+   "IAU.TO",
+   "i-80 Gold Corp.",
    1.0
   ]
  ],
- "vorher": 5128,
- "nachher": 5139
+ "vorher": 5139,
+ "nachher": 5148
 }
