@@ -1126,6 +1126,12 @@ def main():
                                       punkte=z["punkte"])
                                  for z in zeilen if z.get("hinweis_abstand")],
                                 key=lambda d: -d["abstand_pct"]),
+        # Nur Hinweis für die Nachtschicht (keine Punkte): bewertete Aktien mit Börsenwert unter 0,3 Mrd. €.
+        # Aufnahmegrenze ist 1 Mrd. €; so klein heißt: starker Kursrutsch oder falsch aufgenommen (Daten oft dünn).
+        klein_verdacht=sorted([dict(ticker=z["ticker"], marktwert_mio_eur=round(z["marktwert_eur"] / 1e6),
+                                    analysten=z.get("analysten"), punkte=z["punkte"])
+                               for z in zeilen if z.get("marktwert_eur") and z["marktwert_eur"] < 3e8],
+                              key=lambda d: d["marktwert_mio_eur"]),
         top=[dict(ticker=t, aktie=by_now[t]["aktie"], kurs_eur=by_now[t]["kurs_eur"], fair=f"{de(by_now[t]['fair_lo_eur'], 0)}–{de(by_now[t]['fair_hi_eur'], 0)} €",
                   punkte=by_now[t]["punkte"], trend=by_now[t]["trend"], zahlen_am=by_now[t]["zahlen_am"]) for t in top],
         depot=None if a.ohne_depots else dict(wert_eur=wert, rendite_pct=verlauf[-1]["rendite_pct"], vergleich_pct=verlauf[-1]["vergleich_pct"],

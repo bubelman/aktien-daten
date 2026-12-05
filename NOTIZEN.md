@@ -104,6 +104,13 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 05.12.2026 (Nachtschicht 21:41, Sa, ohne Agenten): **Neue Prüfung „klein_verdacht“** in bericht.json (bewertete Aktien mit Börsenwert unter 0,3 Mrd. €, nur Hinweis, keine Punkte).
+  Heute 7: WZR.AX 40, ONTEX.BR 100, BPOST.BR 162, NUS 172, VRRM 191, VTY.L 227, JACK 255 Mio. €. **WZR.AX entfernt und gesperrt** (Wisr, Börsenwert ca. 53 Mio. AUD laut stockopedia/stockanalysis, Yahoo-Daten unstimmig:
+  eps_forward 0,009 vs. +1y 0,90 AUD → hatte 5 Punkte). Test: alle.json vorher/nachher gleich (WZR.AX fällt erst mit den nächsten Grunddaten weg), Fehlercode 0, "pruefung" leer, 4212 bewertet,
+  935 ausgefallen (414 Gewinn nicht positiv, 290 kein Kursziel), split_verdacht 43, abstand_verdacht 215, kuerzel_verdacht leer. Daten: 5148 Aktien alle mit Kurs (5142 Stand 04.12.), Grunddaten 05.12. 5:30 UTC; Screener 05.12. +9, alle mit Daten, 5 bewertet.
+  Auffällig (echte Kursstürze, keine Datenfehler): VRRM 1,36 $ (52-W-Hoch 23 $), GTM 3,24 $. **NVDA:** 10-Q verspätet (Form 12b-25), Firma meldet Schwächen in den Finanzkontrollen wegen der Huang-Untersuchung; neue Frist 09.12.
+  (techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/). Gegenprüfung SAP-Kursziel nicht möglich (WebFetch im unbeaufsichtigten Lauf nicht freigegeben).
+  Levins Aktien: ENR.DE 8, NVDA 5, AVGO 5, IFX.DE 5, SAP 4 Punkte, ANT nicht bewertet (KGV 253). Nächste Zahlen: AVGO 09.12. abends → Zahlen-Check Do 10.12. 3:41.
 - 05.12.2026 (Nachtschicht 3:41, Sa, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 4208 bewertet,
   930 ausgefallen (408 Gewinn nicht positiv, 289 kein Kursziel, 42 ohne Schätzung), split_verdacht 42, abstand_verdacht 218. Daten: 5139 = tickers.txt, alle mit Kurs (5134 Stand 04.12., 5 Stand 03.12.),
   Grunddaten 04.12. 4:58 UTC, Schnappschuss 04.12. da. **A15:** trefferquote.json (Stand 04.12., 26 Zeilen) hochgeladen (/_blob/94eba811…), datasets/trefferquote Version 11.
