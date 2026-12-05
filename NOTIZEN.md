@@ -104,6 +104,11 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 05.12.2026 (Nachtschicht 3:41, Sa, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 4208 bewertet,
+  930 ausgefallen (408 Gewinn nicht positiv, 289 kein Kursziel, 42 ohne Schätzung), split_verdacht 42, abstand_verdacht 218. Daten: 5139 = tickers.txt, alle mit Kurs (5134 Stand 04.12., 5 Stand 03.12.),
+  Grunddaten 04.12. 4:58 UTC, Schnappschuss 04.12. da. **A15:** trefferquote.json (Stand 04.12., 26 Zeilen) hochgeladen (/_blob/94eba811…), datasets/trefferquote Version 11.
+  Kurssprung > 30 %: nur SPWR +58 % (2,28 → 3,60 $, nicht bewertet). US-Schluss da: NVDA 138,81 $ (−7,8 %), AVGO 317,18 $ (−7,8 %) = Twelve Data.
+  Levins Aktien: ENR.DE 8, NVDA 5, AVGO 5, IFX.DE 5, SAP 4 Punkte, ANT nicht bewertet. Keine Zahlen am Vorabend, heute Samstag keine Termine (AVGO 09.12. → Check Do 10.12. 3:41).
 - 04.12.2026 (Nachtschicht 21:41, Fr, ohne Agenten): nur Prüfung, keine Code- oder Seitenänderung (nichts sauber Prüfbares offen, Budget). bewertung.py Fehlercode 0, "pruefung" leer,
   kuerzel_verdacht leer, 4208 bewertet, 930 ausgefallen (408 Gewinn nicht positiv, 289 kein Kursziel, 116 Wachstum), split_verdacht 42, abstand_verdacht 219. Daten: 5139 = tickers.txt, alle mit Kurs
   (5134 Stand 04.12., 5 Stand 03.12.), Grunddaten 04.12. 4:58 UTC, stündliche Kurse bis 20:25 UTC. **Screener ist durch**: Lauf 04.12. nur noch 11 Kandidaten (data/screener.json kandidaten_gesamt 11),
