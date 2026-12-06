@@ -238,3 +238,31 @@ Rückblick-Test, (b) Londoner Fonds ohne Kursziel sperren.
   es wird zu viel: weniger Agenten, Lauf 0:41 nur bei offenen großen Aufträgen.
   Letzte Zahl: 42 % am So 15.11. 19:22; die Nacht 15./16.11. hat laut Levin etwa 20 % verbraucht → etwa 62 % (Mo 16.11.).
   Diese Zahl gilt für die Woche bis Mi 18.11.; seit Mi 18.11. neue Woche, noch keine neue Zahl von Levin.
+
+## Alte Chef-Pläne (archiviert 06.12.2026)
+### 02.12.2026 (Mi) – heute Nacht (alt)
+Lage: 4840 Aktien, 4028 bewertet, Prüfung ok, Dashboard frisch (13:35), alle Aufgaben zuletzt SUCCEEDED. Chef-Aufträge A16–A18 erledigt.
+Trefferquote echt (seit 25.11.): 7–10 Punkte +6,8 % (61), alle +3,7 %; IC Punkte ≈ 0 → noch ohne Aussage.
+1. A19 Schnappschuss mit Reserve-Auslöser – erledigt 02.12. 21:41.
+2. A20 Splits in der Trefferquote bereinigen – erledigt 02.12. 21:41.
+3. Aufgeräumt (Chef): A3-Rest (= A13, erledigt) und A5 gelöscht. A5-Test war nie abschließbar: data/users/me "runs" gibt es nicht
+   (geprüft 02.12.); stray_write wird künftig nur im lokalen Seitentest geprüft. Nachtschicht muss „runs fehlt“ nicht mehr melden.
+Warten weiter auf Levin: Deckel faire Mitte (Zweig vorschlag/deckel), A14 (Zweig vorschlag/wachstum), A6 Aufgaben-Texte.
+Nächste Zahlen von Levins Aktien: AVGO 09.12. abends → Zahlen-Check Do 10.12. 3:41.
+
+### 29.11.2026 (So) – Plan für die nächsten 1–2 Wochen
+Lage: 4547 Aktien im Programm (alle mit Kurs), 3833 bewertet, 713 ausgefallen (316 ohne Gewinn, 191 ohne Kursziel); Fehlercode 0, pruefung leer.
+Woche: +1045 Kürzel (3502 → 4547), +776 bewertet (3057 → 3833). Screener: noch 689 Kandidaten (~5 Abende), dann ist die Liste über 1 Mrd. € durch.
+Gut: Übernahmen/Delistings schnell gesperrt (UTZ, HWX.TO, REC.MI, BIPC u. a.), A13–A15 erledigt, Trefferquote im Dashboard täglich frisch.
+Schwach: Seite seit 25.11. gleich, A6/A5-Test weiter offen, keine Antwort von Levin zu A14 und Londoner Fonds.
+Trefferquote (echt, 1 Woche ab 20.11.): 7–10 Punkte +6,0 % (41 Aktien), alle +4,8 %; IC Punkte ≈ 0 (10 Tage) → noch ohne Aussage.
+Alle Aufgaben zuletzt SUCCEEDED. Nächste Zahlen von Levins Aktien: AVGO 09.12.
+1. A16 Hinweis extreme faire Mitte + Vorschlag Deckel (Zweig) – erledigt 29.11. (Zweig vorschlag/deckel wartet auf Levin).
+2. A18 Stichprobe neue Märkte – erledigt 01.12. (~29 geprüft, 3 Währungsfehler HK, kein sicheres Merkmal für eine Code-Lösung).
+3. A17 Überblick im Dashboard – erledigt 30.11. (Seite Version 40).
+4. Laufend: A15 (3:41), Screener-Aktien prüfen; nach Ende des Screeners kein Ersatz nötig.
+An Levin gefragt: (1) Deckel faire Mitte (nach A16-Zahlen), (2) A6 Aufgaben-Texte aufräumen (Chef darf nach Ja update_trigger).
+Frühere Pläne kurz: 22.11. (A11 Notizen, A12 Splits, A13 Trend-Rückblick, A14 Wachstum, A7) – alle erledigt; A14 als Zweig vorschlag/wachstum, wartet
+auf Levins Ja (+52 bewertet, keine bisherige Aktie ändert Punkte). 25.11.: A13 Rest + A15 erledigt. A13-Ergebnis: Trend-Punkte richtige Richtung,
+aber schwach (IC 1 Monat +0,031, t 1,32) → so lassen.
+

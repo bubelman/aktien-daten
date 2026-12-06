@@ -416,32 +416,46 @@ datasets/trefferquote → data/trefferquote_zeilen.json (nie leer) mit Artifact 
 (if_version) source.url + updated = {at, by: "Claude (Nachtschicht)"} setzen. (Ersetzt A6.1 Schritt 4, bis Levin A6 freigibt.)
 Alte Datei nach Upload nicht löschen können (Löschen wurde am 25.11. nicht erlaubt) – liegen lassen, schadet nicht.
 
-## Chef – Plan
-### 02.12.2026 (Mi) – heute Nacht
-Lage: 4840 Aktien, 4028 bewertet, Prüfung ok, Dashboard frisch (13:35), alle Aufgaben zuletzt SUCCEEDED. Chef-Aufträge A16–A18 erledigt.
-Trefferquote echt (seit 25.11.): 7–10 Punkte +6,8 % (61), alle +3,7 %; IC Punkte ≈ 0 → noch ohne Aussage.
-1. A19 Schnappschuss mit Reserve-Auslöser – erledigt 02.12. 21:41.
-2. A20 Splits in der Trefferquote bereinigen – erledigt 02.12. 21:41.
-3. Aufgeräumt (Chef): A3-Rest (= A13, erledigt) und A5 gelöscht. A5-Test war nie abschließbar: data/users/me "runs" gibt es nicht
-   (geprüft 02.12.); stray_write wird künftig nur im lokalen Seitentest geprüft. Nachtschicht muss „runs fehlt“ nicht mehr melden.
-Warten weiter auf Levin: Deckel faire Mitte (Zweig vorschlag/deckel), A14 (Zweig vorschlag/wachstum), A6 Aufgaben-Texte.
-Nächste Zahlen von Levins Aktien: AVGO 09.12. abends → Zahlen-Check Do 10.12. 3:41.
+### A21 (06.12.2026, vom Chef): Dashboard schlanker – alle.json kleiner, Seite schneller
+Warum: alle.json ist am 06.12. 6,75 MB groß (4213 Aktien × 54 Felder) und wächst jede Woche (+380 bewertet in 7 Tagen). Allein „warum“ (1,4 MB)
+und „finanzen“ (1,2 MB) sind fast 40 %. Am Handy lädt die Seite das bei jedem Öffnen. Keine Regeländerung, nur die Form der Daten.
+Schritte (Lauf 21:41, 1 Code-Agent mit eigener Arbeitskopie, 1 Prüf-Agent):
+1. Messen: Seite lokal (Playwright, 390 px, CPU 4× gebremst) mit echter alle.json laden; Zeit bis die Liste steht notieren. Dateigröße notieren.
+2. In dashboard/index.html nachsehen, welche Felder aus alle.json die Seite wirklich nutzt (auch Detailansicht, Watchlist, Filter, Überblick-Leiste).
+   Auch Scout, News-Agenten und „Meine Aktien aktualisieren“ lesen alle.json (neu/alle.json lokal) – Felder, die sie brauchen, bleiben.
+3. In bewertung.py beim Schreiben von alle.json (nicht liste.json, nicht meine.json) sparen: Kommazahlen sinnvoll runden (z. B. % auf 1, € auf 2 Stellen),
+   leere Felder (null, "", []) weglassen, wenn die Seite damit klarkommt, Felder, die keiner nutzt, weglassen (z. B. je Zeile "stand", wenn es oben steht).
+   Texte in „warum“/„finanzen“ nicht kürzen oder umformulieren.
+4. Test: bewertung.py Fehlercode 0, "pruefung" leer; Punkte, Feinwert, faire Spanne, Abstand, top_bedingungen aller Aktien vorher/nachher gleich
+   (nach Rundung); meine.json und liste.json unverändert; Seite lokal 1440/390 px hell/dunkel: Liste, Suche, Filter, Sortieren, NEU, 🔥, Detailansicht,
+   Watchlist-Knopf, Überblick-Leiste gehen, 0 Konsolenfehler. Größe und Ladezeit vorher/nachher ins Protokoll.
+Erfolg: alle.json mindestens 30 % kleiner, alles sichtbar wie vorher. Muss die Seite geändert werden: vorher Kopie in dashboard/index.html (Regeln 2e).
 
-### 29.11.2026 (So) – Plan für die nächsten 1–2 Wochen
-Lage: 4547 Aktien im Programm (alle mit Kurs), 3833 bewertet, 713 ausgefallen (316 ohne Gewinn, 191 ohne Kursziel); Fehlercode 0, pruefung leer.
-Woche: +1045 Kürzel (3502 → 4547), +776 bewertet (3057 → 3833). Screener: noch 689 Kandidaten (~5 Abende), dann ist die Liste über 1 Mrd. € durch.
-Gut: Übernahmen/Delistings schnell gesperrt (UTZ, HWX.TO, REC.MI, BIPC u. a.), A13–A15 erledigt, Trefferquote im Dashboard täglich frisch.
-Schwach: Seite seit 25.11. gleich, A6/A5-Test weiter offen, keine Antwort von Levin zu A14 und Londoner Fonds.
-Trefferquote (echt, 1 Woche ab 20.11.): 7–10 Punkte +6,0 % (41 Aktien), alle +4,8 %; IC Punkte ≈ 0 (10 Tage) → noch ohne Aussage.
-Alle Aufgaben zuletzt SUCCEEDED. Nächste Zahlen von Levins Aktien: AVGO 09.12.
-1. A16 Hinweis extreme faire Mitte + Vorschlag Deckel (Zweig) – erledigt 29.11. (Zweig vorschlag/deckel wartet auf Levin).
-2. A18 Stichprobe neue Märkte – erledigt 01.12. (~29 geprüft, 3 Währungsfehler HK, kein sicheres Merkmal für eine Code-Lösung).
-3. A17 Überblick im Dashboard – erledigt 30.11. (Seite Version 40).
-4. Laufend: A15 (3:41), Screener-Aktien prüfen; nach Ende des Screeners kein Ersatz nötig.
-An Levin gefragt: (1) Deckel faire Mitte (nach A16-Zahlen), (2) A6 Aufgaben-Texte aufräumen (Chef darf nach Ja update_trigger).
-Frühere Pläne kurz: 22.11. (A11 Notizen, A12 Splits, A13 Trend-Rückblick, A14 Wachstum, A7) – alle erledigt; A14 als Zweig vorschlag/wachstum, wartet
-auf Levins Ja (+52 bewertet, keine bisherige Aktie ändert Punkte). 25.11.: A13 Rest + A15 erledigt. A13-Ergebnis: Trend-Punkte richtige Richtung,
-aber schwach (IC 1 Monat +0,031, t 1,32) → so lassen.
+### A22 (06.12.2026, vom Chef): Trefferquote als Wochen-Reihe
+Warum: Die Trefferquote zeigt nur „letzte Woche“ (rollend) und „1 Monat“ (rückwirkend). So sieht man nicht, ob die Punkte Woche für Woche helfen oder ob
+eine gute Woche Zufall war. Beispiel 27.11.–04.12.: 7–10 Punkte +3,9 % (72 Aktien) gegen alle +1,6 %, aber Top-Bedingungen ja +0,8 % gegen nein +1,8 %.
+Schritte (1 Lauf, ohne Agenten oder 1 Code-Agent):
+1. Im Programm, das data/trefferquote.json schreibt, ein neues Feld "wochen": je volle Kalenderwoche mit echten Schnappschüssen (ab 20.11., nicht rückwirkend)
+   Freitag-Schluss → Freitag-Schluss (fehlt ein Tag: nächster vorhandener Schnappschuss davor): mittel_pct und anzahl je Punkte-Gruppe (7–10, 5–6, 3–4, unter 3),
+   Top-Bedingungen ja/nein und alle. Splits wie in A20 bereinigen, Ausreißer wie bisher.
+2. Zusätzlich "wochen_zusammen": in wie vielen Wochen 7–10 Punkte besser als „alle“ war, und in wie vielen Top ja besser als Top nein.
+3. Bestehende Felder und data/trefferquote_zeilen.json nicht ändern (Dashboard bleibt gleich).
+Test: mit den echten Dateien in data/verlauf vorher/nachher alle alten Felder gleich; Wochenwerte für eine Woche von Hand mit Python nachgerechnet.
+Erfolg: Ab jetzt steht im Chef-Bericht jeden Sonntag „X von Y Wochen besser“ statt nur einer Woche.
+
+## Chef – Plan
+### 06.12.2026 (So) – Plan für die nächsten 1–2 Wochen
+Lage: 5151 Aktien im Programm (alle mit Kurs), 4213 bewertet, 937 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 1 (FII, Fonds). Woche: +604 Aktien
+(4547 → 5151), +380 bewertet (3833 → 4213), 21 Kürzel gesperrt (Übernahmen, Fonds, WZR.AX). Screener ist durch (nur noch einzelne Neue).
+Gut: Schnappschuss seit A19 (02.12.) pünktlich, Übernahmen schnell gesperrt, neue Prüfung klein_verdacht, alle Aufgaben zuletzt SUCCEEDED.
+Schwach: Schnappschüsse 30.11./01.12. fehlten (Aufpasser holte nach), Levin hat zu Deckel, A14 und A6 noch nicht geantwortet, Seite seit 30.11. gleich.
+Trefferquote echt (27.11.–04.12.): 7–10 Punkte +3,9 % (72), alle +1,6 %; Top ja +0,8 % / nein +1,8 %; IC Punkte 1 Tag +0,02 (15 Tage) → noch ohne Aussage.
+1. A21 Dashboard schlanker (alle.json 6,75 MB) – offen.
+2. A22 Trefferquote als Wochen-Reihe – offen.
+3. Laufend: AVGO-Zahlen 09.12. abends → Zahlen-Check Do 10.12. 3:41; NVDA 10-Q neue Frist 09.12. (News-Agenten beobachten); A15 (3:41); Gegenprüfung NVDA als Nächstes.
+An Levin gefragt: (1) Deckel faire Mitte (Zweig vorschlag/deckel), (2) A6 Aufgaben-Texte aufräumen. A14 (Zweig vorschlag/wachstum) wartet weiter.
+Frühere Pläne kurz: 22.11. A11–A14, A7 erledigt; 25.11. A13 Rest, A15; 29.11. A16 (Hinweis + Zweig Deckel), A17 (Überblick-Leiste, Seite v40), A18 (HK-Währung,
+~10 % Fehler, kein sicheres Merkmal) erledigt; 02.12. A19 (Schnappschuss-Reserve), A20 (Splits in Trefferquote) erledigt, A3/A5 aufgeräumt.
 
 ## Bekannte Grenzen und offene Ideen
 - Yahoo-Schätzungen sind oft „bereinigt“ (ohne Sonderkosten); andere Quellen nennen niedrigere Gewinne
