@@ -51,3 +51,4 @@ VAU.AX 03.12.2026 Übernahme durch Genesis Minerals, ASX-Delisting 27.11. (minin
 JWEL.TO 03.12.2026 Übernahme durch Kirin Holdings abgeschlossen, TSX-Delisting (bnnbloomberg.ca/business/company-news/2026/12/01/canadian-vitamin-maker-jamieson-wellness-acquired-by-tokyo-based-kirin/)
 BOW 04.12.2026 Übernahme durch American Family Insurance abgeschlossen (beinsure.com/news/american-family-insurance-completes-1-2bn-acquisition-of-bowhead/, insurancejournal.com/news/national/2026/12/01/894080.htm)
 WZR.AX 05.12.2026 Wisr Ltd: Börsenwert nur ca. 53 Mio. AUD (stockopedia.com/share-prices/wisr-ASX:WZR/, stockanalysis.com/quote/asx/WZR/market-cap/), Yahoo-Daten unstimmig (eps_forward 0,009 vs. +1y 0,90)
+FII 06.12.2026 Fonds: Yahoo-Name „REX FANG & Innovation Growth & Income ETF“, weder Börsenwert noch Schätzungen (kuerzel_verdacht); war nicht bewertet
