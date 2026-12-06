@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T02:44:07+00:00",
+ "stand": "2026-12-06T02:43:07+00:00",
  "indizes": {
   "S&P 500": {
    "gefunden": 503,
@@ -155,7 +155,7 @@
   },
   "FTSE 250": {
    "gefunden": 250,
-   "neu": 0,
+   "neu": 1,
    "beispiele": [
     "3IN.L",
     "FOUR.L",
@@ -437,7 +437,7 @@
    ]
   }
  },
- "neu_gueltig": 0,
+ "neu_gueltig": 2,
  "ungueltig": [
   "CMA",
   "ALTR",
@@ -574,7 +574,6 @@
   "DF",
   "WWAV",
   "CST",
-  "FII",
   "RRD",
   "CAB",
   "ANR",
@@ -619,6 +618,6 @@
   "QRVO",
   "RAMP"
  ],
- "vorher": 4398,
- "nachher": 4398
+ "vorher": 5147,
+ "nachher": 5149
 }
