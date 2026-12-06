@@ -104,6 +104,14 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 06.12.2026 (Nachtschicht 21:41, So, 2 Agenten: A21-Code, Prüf-Agent): **A22 erledigt** (834f402): trefferquote.json hat neu "wochen" (je volle Woche Fr→Fr, echte Schnappschüsse ab 20.11.;
+  Gruppen, Top ja/nein, alle; Splits wie A20, Ausreißer nicht gezählt) und "wochen_zusammen". Stand: 2 Wochen, 7–10 Punkte 2 von 2 besser als alle (20.→27.11.: +6,0 % / 41 Aktien vs. +4,8 %;
+  27.11.→04.12.: +3,9 % vs. +1,6 %), Top ja 0 von 2 besser als nein. Alte Felder und trefferquote_zeilen.json gleich, Woche 1 von Hand und vom Prüf-Agenten nachgerechnet.
+  **A21 Teil 1** (6a73951): alle.json 6,75 → 6,45 MB (−4,5 %; im Betrieb eher −3,3 %), Ladezeit 390 px/CPU 4× 993 → 906 ms. Weggelassen: bewertet, rang, hinweis_abstand, leeres haken/aufgenommen,
+  nachrichten_pkt 0; operative_marge_pct ganz, dividende_pct 1 Stelle (wie angezeigt). Test: Punkte/Feinwert/faire Spanne/Abstand/Top/warum/finanzen aller 4213 gleich, liste/meine gleich, Seite 1440/390 px pixelgleich, 0 Konsolenfehler.
+  30 % gehen nur mit Seitenänderung (Feldnamen 44 %, warum/finanzen 40 % der Datei) → Rest von A21 offen. **FII gesperrt** (Fonds, a91cb62). Prüf-Agent: keine Funde.
+  Prüfung: Fehlercode 0, "pruefung" leer, 4213 bewertet, 937 ausgefallen, split_verdacht 43, abstand_verdacht 212, klein_verdacht 6. Daten: 5151 alle mit Kurs (5150 Stand 04.12.), Grunddaten 06.12. 6:33 UTC.
+  Levins Aktien: ENR.DE 8, NVDA 5, AVGO 5, IFX.DE 5, SAP 4 Punkte, ANT nicht bewertet. Nächste Zahlen: AVGO 09.12. abends (fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9) → Check Do 10.12. 3:41.
 - 06.12.2026 (Nachtschicht 3:41, So, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 4211 bewertet,
   935 ausgefallen (414 Gewinn nicht positiv, 290 kein Kursziel, 41 ohne Schätzung), split_verdacht 43, abstand_verdacht 214, klein_verdacht 6 (WZR.AX weg). Daten: 5147 = tickers.txt, alle mit Kurs
   (5146 Stand 04.12., 1 Stand 03.12.; Wochenende), Grunddaten 05.12. 5:30 UTC. Kein Kurssprung > 30 %. Trefferquote Stand 04.12. schon hochgeladen (A15: nichts zu tun). universum.yml gestartet (Sonntag).
@@ -430,18 +438,9 @@ Schritte (Lauf 21:41, 1 Code-Agent mit eigener Arbeitskopie, 1 Prüf-Agent):
    (nach Rundung); meine.json und liste.json unverändert; Seite lokal 1440/390 px hell/dunkel: Liste, Suche, Filter, Sortieren, NEU, 🔥, Detailansicht,
    Watchlist-Knopf, Überblick-Leiste gehen, 0 Konsolenfehler. Größe und Ladezeit vorher/nachher ins Protokoll.
 Erfolg: alle.json mindestens 30 % kleiner, alles sichtbar wie vorher. Muss die Seite geändert werden: vorher Kopie in dashboard/index.html (Regeln 2e).
-
-### A22 (06.12.2026, vom Chef): Trefferquote als Wochen-Reihe
-Warum: Die Trefferquote zeigt nur „letzte Woche“ (rollend) und „1 Monat“ (rückwirkend). So sieht man nicht, ob die Punkte Woche für Woche helfen oder ob
-eine gute Woche Zufall war. Beispiel 27.11.–04.12.: 7–10 Punkte +3,9 % (72 Aktien) gegen alle +1,6 %, aber Top-Bedingungen ja +0,8 % gegen nein +1,8 %.
-Schritte (1 Lauf, ohne Agenten oder 1 Code-Agent):
-1. Im Programm, das data/trefferquote.json schreibt, ein neues Feld "wochen": je volle Kalenderwoche mit echten Schnappschüssen (ab 20.11., nicht rückwirkend)
-   Freitag-Schluss → Freitag-Schluss (fehlt ein Tag: nächster vorhandener Schnappschuss davor): mittel_pct und anzahl je Punkte-Gruppe (7–10, 5–6, 3–4, unter 3),
-   Top-Bedingungen ja/nein und alle. Splits wie in A20 bereinigen, Ausreißer wie bisher.
-2. Zusätzlich "wochen_zusammen": in wie vielen Wochen 7–10 Punkte besser als „alle“ war, und in wie vielen Top ja besser als Top nein.
-3. Bestehende Felder und data/trefferquote_zeilen.json nicht ändern (Dashboard bleibt gleich).
-Test: mit den echten Dateien in data/verlauf vorher/nachher alle alten Felder gleich; Wochenwerte für eine Woche von Hand mit Python nachgerechnet.
-Erfolg: Ab jetzt steht im Chef-Bericht jeden Sonntag „X von Y Wochen besser“ statt nur einer Woche.
+**Stand 06.12. 21:41:** Teil 1 auf main (6a73951, −4,5 %, ohne Seitenänderung). Mehr geht nur mit Seitenänderung. Nächster Schritt (1 Code-Agent + Seiten-Test):
+„warum“ und „finanzen“ in eigene Datei (z. B. alle_texte.json, eigener Datensatz) auslagern, die die Seite erst beim Öffnen der Detailansicht lädt (gut −40 %);
+prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/alle.json – dann dort behalten und nur den Dashboard-Datensatz trennen).
 
 ## Chef – Plan
 ### 06.12.2026 (So) – Plan für die nächsten 1–2 Wochen
@@ -450,8 +449,8 @@ Lage: 5151 Aktien im Programm (alle mit Kurs), 4213 bewertet, 937 ausgefallen; F
 Gut: Schnappschuss seit A19 (02.12.) pünktlich, Übernahmen schnell gesperrt, neue Prüfung klein_verdacht, alle Aufgaben zuletzt SUCCEEDED.
 Schwach: Schnappschüsse 30.11./01.12. fehlten (Aufpasser holte nach), Levin hat zu Deckel, A14 und A6 noch nicht geantwortet, Seite seit 30.11. gleich.
 Trefferquote echt (27.11.–04.12.): 7–10 Punkte +3,9 % (72), alle +1,6 %; Top ja +0,8 % / nein +1,8 %; IC Punkte 1 Tag +0,02 (15 Tage) → noch ohne Aussage.
-1. A21 Dashboard schlanker (alle.json 6,75 MB) – offen.
-2. A22 Trefferquote als Wochen-Reihe – offen.
+1. A21 Dashboard schlanker (alle.json 6,75 MB) – Teil 1 erledigt (−4,5 %), Rest braucht Seitenänderung (siehe A21).
+2. A22 Trefferquote als Wochen-Reihe – erledigt 06.12. 21:41 (834f402).
 3. Laufend: AVGO-Zahlen 09.12. abends → Zahlen-Check Do 10.12. 3:41; NVDA 10-Q neue Frist 09.12. (News-Agenten beobachten); A15 (3:41); Gegenprüfung NVDA als Nächstes.
 An Levin gefragt: (1) Deckel faire Mitte (Zweig vorschlag/deckel), (2) A6 Aufgaben-Texte aufräumen. A14 (Zweig vorschlag/wachstum) wartet weiter.
 Frühere Pläne kurz: 22.11. A11–A14, A7 erledigt; 25.11. A13 Rest, A15; 29.11. A16 (Hinweis + Zweig Deckel), A17 (Überblick-Leiste, Seite v40), A18 (HK-Währung,
