@@ -19,6 +19,7 @@ wenn die Yahoo-Datei älter ist. --keine-trades verbietet Depot-Käufe/-Verkäuf
 Nur Spielgeld-Simulation, keine Anlageberatung.
 """
 import argparse, datetime as dt, json, math, os, re, sys
+from decimal import Decimal, ROUND_HALF_UP
 from fractions import Fraction
 
 START_GELD = 10000.0
@@ -1105,10 +1106,21 @@ def main():
     for z in zeilen:
         z["top_bedingungen"] = bool(z["abstand_pct"] > 15 and z["trend"] in ("steigend", "seitwärts") and z["ticker"] not in ZYKLIKER)
         # leere Felder und Werte, die nur in den Texten stehen, weglassen: alle.json soll unter ~2 MB bleiben
+        # A21: auch "bewertet" (steht in meine.json), "rang" (Seite nutzt ihn nur aus meine.json), "hinweis_abstand"
+        # (nur für bericht.json), leeres "haken" und nachrichten_pkt 0 (Seite rechnet fehlend als 0) weglassen
         r = {k: v for k, v in z.items() if k not in ("id", "daten_stand", "status", "seit", "stand", "hoch_52w_eur",
                                                      "tief_52w_eur", "gewinnmarge_pct", "roe_pct", "fcf_eur",
-                                                     "veraenderung_6m_pct", "umsatz_wachstum_pct") and v is not None}
-        r["aufgenommen"] = alt_auf.get(z["ticker"]) if z["ticker"] in alt_auf else (heute_s if alt_alle is not None else None)
+                                                     "veraenderung_6m_pct", "umsatz_wachstum_pct", "bewertet",
+                                                     "rang", "hinweis_abstand")
+             and v not in (None, "", []) and not (k == "nachrichten_pkt" and v == 0)}
+        # nur so genau, wie die Seite es zeigt (Marge ganze %, Dividende 1 Stelle); halb aufwärts wie Intl auf der Seite
+        for k, nd in (("operative_marge_pct", 0), ("dividende_pct", 1)):
+            if k in r:
+                q = Decimal(repr(r[k])).quantize(Decimal(1).scaleb(-nd), rounding=ROUND_HALF_UP)
+                r[k] = int(q) if nd == 0 and not (q.is_zero() and q.is_signed()) else float(q)  # -0.0 bleibt (Seite zeigt „-0 %“)
+        auf = alt_auf.get(z["ticker"]) if z["ticker"] in alt_auf else (heute_s if alt_alle is not None else None)
+        if auf:
+            r["aufgenommen"] = auf
         r["in_meine"] = z["ticker"] in meine_set
         alle.append(r)
     if alle:
