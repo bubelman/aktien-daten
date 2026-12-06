@@ -97,6 +97,69 @@ def gruppe(p):
     return "7–10" if p >= 7 else "5–6" if p >= 5 else "3–4" if p >= 3 else "unter 3"
 
 
+WOCHEN_AB = dt.date(2026, 11, 20)  # erster Freitag mit echtem Schnappschuss (nicht rückwirkend)
+
+
+def wochen_reihe(dateien, stand, splits):
+    """A22 (06.12.2026, Chef): Trefferquote je volle Kalenderwoche, Freitag-Schluss → Freitag-Schluss, nur echte
+    Schnappschüsse ab 20.11. Fehlt der Freitag: nächster vorhandener Schnappschuss davor. Splits wie A20 bereinigt,
+    Ausreißer wie bisher nicht gezählt (nur Anzahl je Woche; die Liste "ausreisser" bleibt unverändert).
+    Gibt (wochen, wochen_zusammen) zurück. Ändert keine bestehenden Felder."""
+    echt = {}
+    for d in dateien:
+        tag = dt.date.fromisoformat(os.path.basename(d)[:10])
+        if tag < WOCHEN_AB or tag > stand:
+            continue
+        a = json.load(open(d))
+        if not a.get("rueckwirkend"):
+            echt[tag] = a
+    tage = sorted(echt)
+    davor = lambda f: max([t for t in tage if t <= f], default=None)  # Freitag oder nächster Schnappschuss davor
+    mittel = lambda xs: round(sum(xs) / len(xs) * 100, 1) if xs else None
+    wochen = {}
+    f = WOCHEN_AB + dt.timedelta(days=(4 - WOCHEN_AB.weekday()) % 7)  # erster Freitag ab WOCHEN_AB
+    while f + dt.timedelta(days=7) <= stand:
+        t0, t1 = davor(f), davor(f + dt.timedelta(days=7))
+        f_naechst = f + dt.timedelta(days=7)
+        if t0 is None or t1 is None or t1 <= t0:
+            f = f_naechst
+            continue
+        a, b = echt[t0]["aktien"], echt[t1]["aktien"]
+        grp, top, aus = {}, {"ja": [], "nein": []}, 0
+        for t, werte in a.items():
+            p, k0, tp = werte[0], werte[2], werte[4]
+            k1 = (b.get(t) or [None] * 5)[2]
+            if not k0 or not k1:
+                continue
+            k0 = kurs_vorher_bereinigt(k0, t, t0, t1, splits)
+            ret = k1 / k0 - 1
+            if ret > AUSREISSER_HOCH or ret < AUSREISSER_TIEF:
+                aus += 1
+                continue
+            grp.setdefault(gruppe(p), []).append(ret)
+            top["ja" if tp else "nein"].append(ret)
+        alle_r = [x for v in grp.values() for x in v]
+        wochen[f"{f.isoformat()} bis {f_naechst.isoformat()}"] = {
+            "von": t0.isoformat(), "bis": t1.isoformat(),
+            "nach_punkten": {g: {"anzahl": len(grp[g]), "mittel_pct": mittel(grp[g])} for g in GRUPPEN if g in grp},
+            "top_bedingungen": {k: {"anzahl": len(v), "mittel_pct": mittel(v)} for k, v in top.items()},
+            "alle": {"anzahl": len(alle_r), "mittel_pct": mittel(alle_r)},
+            "ausreisser": aus,
+        }
+        f = f_naechst
+    w = list(wochen.values())
+    besser = lambda x, y: x is not None and y is not None and x > y
+    m710 = [x for x in w if "7–10" in x["nach_punkten"]]
+    zusammen = {
+        "wochen": len(w),
+        "punkte_7_10_besser_als_alle": sum(besser(x["nach_punkten"]["7–10"]["mittel_pct"], x["alle"]["mittel_pct"]) for x in m710),
+        "wochen_mit_7_10": len(m710),
+        "top_ja_besser_als_nein": sum(besser(x["top_bedingungen"]["ja"]["mittel_pct"], x["top_bedingungen"]["nein"]["mittel_pct"]) for x in w),
+        "hinweis": "Wenige Wochen sagen wenig.",
+    }
+    return wochen, zusammen
+
+
 def trefferquote(ende):
     """Rechnet data/trefferquote.json und data/trefferquote_zeilen.json. ende = Schnappschuss mit den
     Schlusskursen (normal der von heute). Für jeden Zeitraum der jüngste Schnappschuss, der mindestens so alt ist."""
@@ -167,6 +230,11 @@ def trefferquote(ende):
         zeilen.append(dict(art="vorhersagekraft", zeitraum="Vorhersagekraft", gruppe=f'{v["faktor"]} {v["tage_vorne"]} T {v["teil"]}',
                            teil=v["teil"], faktor=v["faktor"], tage_vorne=v["tage_vorne"], ic_mittel=v["ic_mittel"] if isinstance(v["ic_mittel"], (int, float)) else None,
                            tage=v["tage"], anteil_positiv=v["anteil_positiv"], rueckwirkend=v["teil"] == "rueckwirkend"))
+    try:  # Wochen-Reihe (A22) – ein Fehler darf den Schnappschuss nicht abbrechen
+        ergebnis["wochen"], ergebnis["wochen_zusammen"] = wochen_reihe(dateien, stand, splits)
+    except Exception as e:
+        print("Wochen-Reihe fehlgeschlagen:", repr(e)[:200], file=sys.stderr)
+        ergebnis["wochen"], ergebnis["wochen_zusammen"] = {"fehler": repr(e)[:200]}, None
     if not zeilen:  # das Dashboard kann keine leere Datei lesen
         zeilen = [dict(zeitraum="", seit=None, gruppe="noch keine Daten", anzahl=0, schnitt_pct=None, rueckwirkend=False)]
     json.dump(ergebnis, open("data/trefferquote.json", "w"), ensure_ascii=False, indent=1)
