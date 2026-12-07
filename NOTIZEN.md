@@ -104,6 +104,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 07.12.2026 (Chat): Nachtschicht-Budget von 7 % auf 4 % pro Nacht (Levin: „dann mach das er weniger verbraucht“). Aufgabe „Nachtschicht Aktien“ neu und schlank geschrieben (2 Läufe, 1 Agent, Seite/Skills nur auf Auftrag). Erledigt A6 Teil 2 (0:41 gestrichen).
 - 07.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 30.11.–4.12. alle schon in tickers.txt). Gemeldet: 9858.HK, CEU.TO, 4203.T, AMRQ.L, SONO.
   Ausgelassen: RRL.AX, 9201.T, EZJ.L (Sondereffekt-Muster), KTB (wie 27.11.). Hype-Liste: 10 Aktien (neu FTNT, SMMT, DOCU, THEON.AS; erneuert S; Einträge 2./3.12. und CRWD, SAIL, MSTR, NVDA entfernt). ApeWisdom/AltIndex nicht abrufbar.
 - 07.12.2026 (Nachtschicht 3:41, Mo, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 4213 bewertet,
@@ -510,16 +511,14 @@ Frühere Pläne kurz: 22.11. A11–A14, A7 erledigt; 25.11. A13 Rest, A15; 29.11
 - Grenze (Levin, 15.11.2026): alle Aufgaben zusammen höchstens **75 % von Levins Wochenlimit** (neu jeden Mittwoch).
   Den Zähler sieht nur Levin (Einstellungen → Nutzung). Er schreibt die Zahl in den Chat, sie wird hier eingetragen.
   Ab 60 %: Sparmodus wie unten. Ab 75 %: Nachtschicht nur noch Schritt 1 (Prüfen), keine Agenten, bis Mittwoch.
-- **BUDGET NACHTSCHICHT (Levin, 18.11.2026: „mach es zu 7 % runter“; vorher 10 %): etwa 7 % von Levins Wochenlimit pro Nacht** (beide Läufe zusammen).
-  Gilt vor der Aufgabe und ersetzt dort „Hälfte der Wochen-Tokens“, „noch mehr Agenten“ und „keine feste Obergrenze“.
-  Zum Vergleich: die Nacht 15./16.11. (5 Agenten, Aufträge A2, A3, A4, neue Aktien und ETFs) kostete etwa 20 %. Darum:
-  • Lauf 21:41 macht die Arbeit: höchstens 2 Agenten, nur der wichtigste Auftrag bzw. 1–2 Verbesserungen, Rest bleibt für
-    die nächste Nacht. Ziel: nach etwa 30 Minuten fertig.
-  • Lauf 3:41 nur Schritt 1 (Prüfen) ohne Agenten, etwa 15 Minuten. Ausnahme: Zahlen-Check nach Zahlen von Levins
-    Aktien (bis 3 Agenten).
-  • Ein Prüf-Agent am Schluss statt zwei. Neue Aktien sucht seit 16.11. screener.py automatisch (ohne KI): keine
-    Recherche-Agenten mehr, nur prüfen, ob die neuen Kürzel Daten bekommen (sonst in tickers_gesperrt.txt).
-  • Levin schickt ab und zu seine Zahl; liegt eine Nacht klar über 7 %, weiter kürzen.
+- **BUDGET NACHTSCHICHT (Levin, 07.12.2026: „dann mach das er weniger verbraucht“; vorher 7 %, davor 10 %): etwa 4 % von Levins Wochenlimit pro Nacht** (beide Läufe zusammen).
+  Gilt vor allem anderen und ersetzt ältere Angaben („Hälfte der Wochen-Tokens“, „noch mehr Agenten“, „keine feste Obergrenze“, 7 %).
+  • Lauf 21:41 macht die Arbeit: höchstens 1 Agent, nur der wichtigste offene Auftrag ODER 1 Verbesserung. Rest bleibt für die nächste Nacht. Ziel: nach etwa 20 Minuten fertig.
+  • Lauf 3:41 nur Schritt 1 (Prüfen), ohne Agenten, etwa 10 Minuten. Ist alles in Ordnung: sofort aufhören, eine Zeile. Ausnahme: Zahlen-Check nach Zahlen von Levins Aktien (1 Agent).
+  • Dashboard-Seite nur ändern, wenn ein Auftrag es verlangt (nicht mehr jede Nacht). Skills nur auf Auftrag.
+  • Prüf-Agent am Schluss nur, wenn Code geändert wurde. Neue Aktien: nur prüfen, ob screener.py-Kürzel Daten bekommen.
+  • Große Dateien nur mit Python auswerten. NOTIZEN.md: altes Protokoll nicht komplett lesen, nur die letzten 2 Tage.
+  • Levin schickt ab und zu seine Zahl; liegt eine Nacht klar über 4 %, weiter kürzen.
 - Höchstens ein Skill pro Nacht (propose_skills, sonst skills/<name>/SKILL.md), nur wenn er wirklich hilft.
 
 ## Skills
