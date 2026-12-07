@@ -104,6 +104,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 07.12.2026 (Nachtschicht 21:41, Mo, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 4217 bewertet, 936 ausgefallen, split_verdacht 53, abstand_verdacht 217, klein_verdacht 6. Daten: 5153 von 5154 mit Kurs (Stand 20:25 UTC), Kurse Mo stündlich 5–20 UTC, Grunddaten 07.12. 4:59 UTC. Neue Screener-Kürzel AFG.OL, 2737.T, 2154.T, 0038.HK haben Daten (2737.T ohne Kursziel). A21 Teil 2 blockiert (neuer Datensatz braucht Text-Änderung an „Meine Aktien aktualisieren“ → Levin gefragt). Zahlen: AVGO 09.12.
 - 07.12.2026 (Chat): Nachtschicht-Budget von 7 % auf 4 % pro Nacht (Levin: „dann mach das er weniger verbraucht“). Aufgabe „Nachtschicht Aktien“ neu und schlank geschrieben (2 Läufe, 1 Agent, Seite/Skills nur auf Auftrag). Erledigt A6 Teil 2 (0:41 gestrichen).
 - 07.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 30.11.–4.12. alle schon in tickers.txt). Gemeldet: 9858.HK, CEU.TO, 4203.T, AMRQ.L, SONO.
   Ausgelassen: RRL.AX, 9201.T, EZJ.L (Sondereffekt-Muster), KTB (wie 27.11.). Hype-Liste: 10 Aktien (neu FTNT, SMMT, DOCU, THEON.AS; erneuert S; Einträge 2./3.12. und CRWD, SAIL, MSTR, NVDA entfernt). ApeWisdom/AltIndex nicht abrufbar.
@@ -452,6 +453,8 @@ Erfolg: alle.json mindestens 30 % kleiner, alles sichtbar wie vorher. Muss die S
 **Stand 06.12. 21:41:** Teil 1 auf main (6a73951, −4,5 %, ohne Seitenänderung). Mehr geht nur mit Seitenänderung. Nächster Schritt (1 Code-Agent + Seiten-Test):
 „warum“ und „finanzen“ in eigene Datei (z. B. alle_texte.json, eigener Datensatz) auslagern, die die Seite erst beim Öffnen der Detailansicht lädt (gut −40 %);
 prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/alle.json – dann dort behalten und nur den Dashboard-Datensatz trennen).
+**Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
+trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
 
 ## Chef – Plan
 ### 06.12.2026 (So) – Plan für die nächsten 1–2 Wochen
