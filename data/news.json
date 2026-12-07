@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07T06:54:54+01:00",
+  "stand": "2026-12-07T20:55:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -106,12 +106,12 @@
     },
     "YOU": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Meldungen",
-      "grund": "Vom 27.11. bis 4.12.2026 nichts Wesentliches gefunden. Zuletzt kamen Anfang November die Q3-Zahlen.",
+      "kurz": "Keine wichtigen Nachrichten seit 30.11.",
+      "grund": "In den letzten 7 Tagen (bis 07.12.2026) keine wesentlichen neuen Meldungen gefunden. Letzte große Nachricht waren die Zahlen zum 3. Quartal.",
       "quellen": [
         "https://finviz.com/news/415116/clear-announces-third-quarter-2026-financial-results"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "ANT": {
@@ -127,12 +127,12 @@
     },
     "PDD": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Q3-Zahlen kamen am 18./19.11.2026, also vorher. Seitdem keine wichtigen Nachrichten.",
+      "kurz": "Keine wichtigen Nachrichten seit 30.11.",
+      "grund": "In den letzten 7 Tagen (bis 07.12.2026) keine wesentlichen neuen Meldungen gefunden. Letzte große Nachricht waren die Zahlen zum 3. Quartal im November.",
       "quellen": [
-        "https://www.marketbeat.com/instant-alerts/transcript-pdd-q3-earnings-call-highlights-2026-11-19/"
+        "https://finviz.com/news/425032/pdd-holdings-announces-third-quarter-2026-unaudited-financial-results"
       ],
-      "datum": "2026-12-02",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "WGX.AX": {
