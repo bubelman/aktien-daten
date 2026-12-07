@@ -104,6 +104,8 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 07.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 30.11.–4.12. alle schon in tickers.txt). Gemeldet: 9858.HK, CEU.TO, 4203.T, AMRQ.L, SONO.
+  Ausgelassen: RRL.AX, 9201.T, EZJ.L (Sondereffekt-Muster), KTB (wie 27.11.). Hype-Liste: 10 Aktien (neu FTNT, SMMT, DOCU, THEON.AS; erneuert S; Einträge 2./3.12. und CRWD, SAIL, MSTR, NVDA entfernt). ApeWisdom/AltIndex nicht abrufbar.
 - 07.12.2026 (Nachtschicht 3:41, Mo, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 4213 bewertet,
   936 ausgefallen (415 Gewinn nicht positiv, 291 kein Kursziel, 40 ohne Schätzung), split_verdacht 43, abstand_verdacht 212, klein_verdacht 6. Daten: 5150 = tickers.txt, alle mit Kurs
   (5149 Stand 04.12., 1 Stand 03.12.; Wochenende), Grunddaten 06.12. 6:33 UTC. Trefferquote Stand 04.12. schon hochgeladen (A15: nichts zu tun).
