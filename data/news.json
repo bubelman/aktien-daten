@@ -1,99 +1,87 @@
 {
-  "stand": "2026-12-04T20:58:00+01:00",
+  "stand": "2026-12-07T06:54:54+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
-      "urteil": "negativ",
-      "kurz": "Kongress befragt Huang zwölf Stunden",
-      "grund": "Am 1.12.2026 wurde Nvidia-Chef Jensen Huang fast 12 Stunden unter Eid von zwei Ausschüssen des Repräsentantenhauses befragt; Abgeordnete warfen ihm Blindheit bei der nationalen Sicherheit vor. Weitere Anhörungen sind für Januar geplant; das Justizministerium ermittelt gegen die Firma Megaspeed, nicht gegen Nvidia.",
+      "urteil": "sehr negativ",
+      "kurz": "Quartalsbericht verspätet wegen Kontrollschwächen",
+      "grund": "Am 3.12.2026 erklärte Nvidia frühere Aussagen zur Wirksamkeit seiner Finanzkontrollen für nicht mehr verlässlich; am 4.12. meldete die Firma, dass der Quartalsbericht zu spät kommt, und nannte wesentliche Kontrollschwächen. Hintergrund ist eine laufende Untersuchung des Aufsichtsrats zu Chef Jensen Huang; die Aktie fiel am 4.12. um 7,8 Prozent.",
       "quellen": [
-        "https://www.kpbs.org/news/science-technology/2026/12/01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security",
-        "https://news.bgov.com/bloomberg-government-news/nvidias-jensen-huang-arrives-at-us-capitol-for-questioning-1"
+        "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026",
+        "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
+        "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "UCG.MI": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Meldungen",
-      "grund": "Vom 27.11. bis 4.12.2026 keine wesentliche neue Meldung gefunden.",
+      "kurz": "Commerzbank-Übernahme vor Abschluss",
+      "grund": "Seit 26.11.2026 hat UniCredit alle Genehmigungen für die Kontrolle über die Commerzbank; das Angebot soll bis 7.12. abgewickelt sein. Am 3.12. wählte The Banker UniCredit zur Bank des Jahres in Europa.",
       "quellen": [
-        "https://www.unicreditgroup.eu/en/press-media/press-releases/2026/july/unicredit-announces-final-results-of-tender-offer.html"
+        "https://live.euronext.com/en/financial-news/unicredit-seeks-seats-commerzbank-board-control-approval-process-ends",
+        "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/the-banker-unicredit-banca-dell-anno-in-europa-115_2026-12-03_TLB.html?lang=it"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "SAP": {
       "urteil": "neutral",
-      "kurz": "Bericht über möglichen Stellenabbau",
-      "grund": "Laut Bericht vom 26.11.2026 erwägt SAP wegen KI, rund 10 Prozent der Stellen zu streichen. SAP hat das nicht kommentiert, die Pläne sind nicht final.",
+      "kurz": "JPMorgan sieht positiven Katalysator",
+      "grund": "Am 1.12.2026 setzte JPMorgan SAP auf die Positive Catalyst Watch (Overweight, Ziel 275 Euro). Der Bericht über einen möglichen Abbau von rund 10.000 Stellen erschien schon am 28.11. und ist laut SAP noch nicht entschieden.",
       "quellen": [
-        "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Kreise-SAP-erwaegt-Abbau-wegen-KI-von-rund-10-Prozent-aller-Stellen-f343b6c1-22e8-4ce1-aa3d-4994989b1ac9",
-        "https://www.boersen-zeitung.de/personen/bei-sap-wackeln-10-000-stellen"
+        "https://live.deutsche-boerse.com/nachrichten/ANALYSE-FLASH-JPMorgan-setzt-SAP-auf-Positive-Catalyst-Watch---Overweight-f334a6b9-95d3-48f4-84b9-ddce6d2c3b3a",
+        "https://www.boerse-express.com/news/articles/sap-aktie-ki-umbau-trifft-belegschaft-967539"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "AVGO": {
       "urteil": "neutral",
-      "kurz": "Analystenlob vor Zahlen am 9.12.",
-      "grund": "Morgan Stanley nannte Broadcom am 30.11.2026 Top-Wert unter den Chipaktien, die Aktie stieg am 1.12. deutlich. Echte Hochstufungen waren es nicht, die Zahlen kommen am 9.12.2026.",
+      "kurz": "Kursrutsch vor Zahlen am 9.12.",
+      "grund": "Am 4.12.2026 fiel die Aktie zum Start um 6,5 Prozent. Gründe waren Vorsicht vor den Zahlen am 9.12. und eine Kurszielsenkung von Mizuho (475 statt 530 Dollar); neue Zahlen oder ein neuer Ausblick kamen nicht.",
       "quellen": [
-        "https://fool.com/investing/2026/12/01/why-broadcom-stock-rallied-today"
+        "https://www.tradingkey.com/news/market-movers/262335349-market-movers-avgo-20261204",
+        "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "IFX.DE": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Nachrichten",
-      "grund": "Vom 27.11. bis 4.12.2026 keine wesentliche Meldung gefunden. Jahreszahlen und Ausblick kamen am 10.11.2026.",
+      "kurz": "Schwankungen wegen KI-Zweifeln",
+      "grund": "Am 3.12.2026 stieg die Aktie um 4,7 Prozent, am 4.12. fiel sie um fast 3 Prozent wegen Zweifeln an KI-Rechenzentrums-Investitionen. Wichtige Firmennachrichten gab es nicht.",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/infineon-aktie-ki-strom-treibt-rebound-961433"
+        "https://www.boerse-express.com/news/articles/infineon-aktie-ezb-lobt-anleger-zweifeln-969301"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "ENR.DE": {
       "urteil": "positiv",
       "kurz": "1,4-Mrd-Rahmenvertrag in Saudi-Arabien",
-      "grund": "Am 30.11.2026 meldete Siemens Energy einen Rahmenvertrag über sieben Jahre mit erwartet 1,4 Mrd. Euro für Transformatoren in Saudi-Arabien. Dazu baut die Firma ihr Werk in Dammam für rund 140 Mio. Euro aus.",
+      "grund": "Am 1.12.2026 meldete Siemens Energy einen Rahmenvertrag über rund 1,4 Mrd. Euro und sieben Jahre mit dem saudischen Stromversorger für Transformatoren. Dazu baut die Firma ihr Werk in Dammam für rund 140 Mio. Euro aus.",
       "quellen": [
-        "https://www.boersen-zeitung.de/unternehmen-branchen/ein-letzter-milliarden-auftrag-fuer-siemens-energy-vor-der-umbenennung",
-        "https://stock3.com/news/siemens-energy-schliesst-milliarden-rahmenvertrag-in-saudi-arabien-17420885"
+        "https://aktiencheck.de/artikel/siemens-energy-aktie-saudi-auftrag-transformatoren-2026-12-01",
+        "https://www.boersen-zeitung.de/unternehmen-branchen/ein-letzter-milliarden-auftrag-fuer-siemens-energy-vor-der-umbenennung"
       ],
-      "datum": "2026-12-04",
-      "von": "News-Agenten"
-    },
-    "FSG.L": {
-      "urteil": "neutral",
-      "kurz": "Halbjahr solide Dividende plus elf Prozent",
-      "grund": "Am 26.11.2026 meldete Foresight für das Halbjahr 10 % mehr Umsatz und 11 % mehr Zwischendividende. Die Zahlen lagen im Rahmen der Erwartungen, ohne Prognoseanhebung.",
-      "quellen": [
-        "https://www.investing.com/news/company-news/foresight-group-h1-fy27-slides-revenue-up-10-dividend-raised-11-93CH-5052309",
-        "https://www.nasdaq.com/articles/foresight-h1-core-ebitda-pre-sbp-line-management-expectations"
-      ],
-      "datum": "2026-11-27",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "SEZL": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Meldungen",
-      "grund": "Vom 27.11. bis 4.12.2026 nichts Wesentliches gefunden. Zuletzt kamen Anfang November die Q3-Zahlen.",
-      "quellen": [
-        "https://finviz.com/news/415777/sezzle-reports-third-quarter-2026-results"
-      ],
-      "datum": "2026-12-04",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Die Zahlen zum dritten Quartal kamen Anfang November.",
+      "quellen": [],
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "QNST": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Meldungen",
-      "grund": "Vom 27.11. bis 4.12.2026 nichts Wesentliches gefunden. Zuletzt meldete QuinStreet am 4.11.2026 Rekordzahlen.",
-      "quellen": [
-        "https://www.morningstar.com/news/business-wire/20261104023267/quinstreet-reports-record-fiscal-first-quarter-2027-results"
-      ],
-      "datum": "2026-12-04",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Die letzten Zahlen kamen am 4.11.2026.",
+      "quellen": [],
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "JAZZ": {
@@ -116,16 +104,6 @@
       "datum": "2026-11-30",
       "von": "News-Agenten"
     },
-    "HTWS.L": {
-      "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Nachrichten",
-      "grund": "Seit dem 20.11.2026 gab es keine neue Unternehmensmeldung. Q3-Zahlen mit leicht angehobener Prognose und Rückkaufprogramm kamen Anfang November 2026.",
-      "quellen": [
-        "https://www.hl.co.uk/shares/stock-market-news/company--news/helios-towers-hails-record-tenancy-additions,-tightens-fy-guidance-upwards"
-      ],
-      "datum": "2026-11-27",
-      "von": "News-Agenten"
-    },
     "YOU": {
       "urteil": "neutral",
       "kurz": "Keine wesentlichen neuen Meldungen",
@@ -136,64 +114,15 @@
       "datum": "2026-12-04",
       "von": "News-Agenten"
     },
-    "EPAC": {
-      "urteil": "neutral",
-      "kurz": "Nur Konferenzteilnahme angekündigt",
-      "grund": "Zuletzt kündigte Enerpac nur einen Auftritt auf der Baird-Konferenz an (November 2026). Der Investor Day vom 04.11.2026 ist älter als 7 Tage.",
-      "quellen": [
-        "https://finviz.com/news/419007/enerpac-tool-group-to-present-at-the-baird-global-industrial-conference"
-      ],
-      "datum": "2026-11-27",
-      "von": "News-Agenten"
-    },
-    "SAGA.L": {
-      "urteil": "neutral",
-      "kurz": "Anleiheemission angekündigt",
-      "grund": "Am 16.11.2026 kündigte Saga eine Anleiheemission an (Pflichtmitteilung). Neuere wesentliche Meldungen wurden nicht gefunden.",
-      "quellen": [
-        "https://www.londonstockexchange.com/en/news/article/SAGA/saga-announces-proposed-bond-offering/30d6-16-ba-0e-ee-4de6bd"
-      ],
-      "datum": "2026-11-27",
-      "von": "News-Agenten"
-    },
-    "U": {
-      "urteil": "neutral",
-      "kurz": "Keine neuen wichtigen Nachrichten",
-      "grund": "Seit dem 20.11.2026 gab es keine wesentlichen Meldungen. Die starken Q3-Zahlen von Anfang November 2026 sind älter als 7 Tage.",
-      "quellen": [
-        "https://www.trefis.com/stock/u/articles/625296/why-is-unity-stock-going-up/2026-11-16"
-      ],
-      "datum": "2026-11-27",
-      "von": "News-Agenten"
-    },
     "ANT": {
       "urteil": "neutral",
-      "kurz": "Aktie wieder über Ausgabepreis",
-      "grund": "Am 27.11.2026 stieg die Aktie um knapp 11 Prozent auf 91,88 Dollar, über den Ausgabepreis von 83 Dollar. Wichtige Firmennachrichten gab es nicht.",
+      "kurz": "Gemischte Analystenstarts nach Börsengang",
+      "grund": "Anfang Dezember 2026 starteten Analysten die Bewertung: Yorkville und Baird mit Outperform, HSBC und CLSA mit Hold. Am 30.11. sagte Chef Amodei, das Training des nächsten Modells verschiebt sich bis Januar.",
       "quellen": [
-        "https://news.bgov.com/capital-markets/anthropic-shares-jump-after-volatile-first-week-since-ipo-1"
+        "https://www.tikr.com/blog/anthropic-soars-5-as-dan-ives-calls-it-the-first-pure-play-on-the-price-of-intelligence",
+        "https://stockstory.org/us/stocks/nasdaq/ant/news/why-up-down/anthropic-shares-skyrocket-what-you-need-to-know"
       ],
-      "datum": "2026-12-04",
-      "von": "News-Agenten"
-    },
-    "6655.HK": {
-      "urteil": "neutral",
-      "kurz": "CSN-Cimentos-Kauf bereits älter",
-      "grund": "Der Kauf von CSN Cimentos in Brasilien wurde um den 09.11.2026 gemeldet und ist älter als 7 Tage. Neuere wichtige Meldungen wurden nicht gefunden.",
-      "quellen": [
-        "https://chinaglobalsouth.com/2026/11/09/china-huaxin-brazil-csn-cement-acquisition/"
-      ],
-      "datum": "2026-11-27",
-      "von": "News-Agenten"
-    },
-    "NOBA.ST": {
-      "urteil": "neutral",
-      "kurz": "Routinemäßige Anleiheemission",
-      "grund": "Am 18.11.2026 platzierte NOBA vorrangige Anleihen, das ist Routinefinanzierung. Neuere wichtige Meldungen wurden nicht gefunden.",
-      "quellen": [
-        "https://mfn.se/a/noba/noba-bank-group-ab-publ-has-successfully-issued-senior-preferred-bonds-7"
-      ],
-      "datum": "2026-11-27",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "PDD": {
@@ -208,30 +137,22 @@
     },
     "WGX.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Meldungen",
-      "grund": "Vom 27.11. bis 4.12.2026 keine wesentliche Nachricht gefunden. Zuletzt kam der Bericht zum Septemberquartal Ende Oktober.",
+      "kurz": "Rücktritt einer Direktorin",
+      "grund": "Am 3.12.2026 trat Direktorin Shirley In't Veld regulär aus dem Board zurück.",
       "quellen": [
-        "https://www.newswire.ca/news-releases/september-2026-quarterly-results-887338993.html"
+        "https://www.miningstockeducation.com/2026/12/director-retirement/"
       ],
-      "datum": "2026-12-04",
-      "von": "News-Agenten"
-    },
-    "1980.T": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten gefunden",
-      "grund": "Für Dai-Dan wurden seit dem 20.11.2026 keine wesentlichen Meldungen in seriösen Quellen gefunden.",
-      "quellen": [],
-      "datum": "2026-11-27",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "BDT.TO": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Meldungen",
-      "grund": "Vom 27.11. bis 4.12.2026 kein neuer Großauftrag und keine Prognoseänderung gefunden.",
+      "kurz": "Keine neuen Meldungen seit 20.11.",
+      "grund": "Seit dem 20.11.2026 gab es keine neue Meldung. Damals schloss Bird eine Kapitalerhöhung über 253 Mio. CAD ab.",
       "quellen": [
         "https://www.bird.ca/news"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "TRE.MC": {
@@ -244,52 +165,28 @@
     },
     "VU.PA": {
       "urteil": "neutral",
-      "kurz": "KI-Projekt mit Auchan und Accenture",
-      "grund": "Am 30.11.2026 kündigten Vusion, Auchan und Accenture ein gemeinsames KI-Projekt für Filialen an. Sonst keine wichtigen neuen Meldungen.",
+      "kurz": "Kursrückgang ohne Nachricht",
+      "grund": "Bis 4.12.2026 fiel die Aktie in sieben Tagen um rund 13,7 Prozent ohne genannten Anlass. Exane BNP Paribas erhöhte am 2.12. das Kursziel auf 210 Euro.",
       "quellen": [
-        "https://www.vusion.com/newsroom"
+        "https://www.ideal-investisseur.fr/actions-b/laction-vusion-lache-135-sur-sept-jours-et-glisse-en-queue-du-sbf-120/31026.html"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "EMR.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Meldungen",
-      "grund": "Vom 27.11. bis 4.12.2026 keine wesentliche Börsenmitteilung gefunden. Zuletzt kam der Quartalsbericht im Oktober.",
-      "quellen": [
-        "https://announcements.asx.com.au/asxpdf/20261019/pdf/075htx77pvf57y.pdf"
-      ],
-      "datum": "2026-12-04",
-      "von": "News-Agenten"
-    },
-    "CHA": {
-      "urteil": "neutral",
-      "kurz": "Sonderdividende Stichtag 23.11.",
-      "grund": "Am 12.11.2026 kündigte Chagee eine Sonderdividende von rund 1,95 USD je ADS an (Stichtag 23.11., Zahlung um den 04.12.2026) und eine Dividendenpolitik ab 2027.",
-      "quellen": [
-        "https://finviz.com/news/421406/chagee-announces-declaration-of-special-cash-dividend-and-three-year-annual-dividend-policy"
-      ],
-      "datum": "2026-11-27",
-      "von": "News-Agenten"
-    },
-    "TAL": {
-      "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Nachrichten",
-      "grund": "In den letzten 7 Tagen (bis 27.11.2026) fand sich keine wesentliche Meldung. Die schwachen Quartalszahlen vom 29.10.2026 liegen außerhalb des Fensters.",
-      "quellen": [
-        "https://www.investing.com/news/stock-market-news/why-is-tal-education-stock-sliding-today-93CH-4982106"
-      ],
-      "datum": "2026-11-27",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine wichtige Börsenmitteilung gefunden.",
+      "quellen": [],
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "OBM.AX": {
       "urteil": "neutral",
-      "kurz": "Keine neuen Meldungen seit Hauptversammlung",
-      "grund": "Am 18.11.2026 fiel die Aktie am Tag der Hauptversammlung um rund 10 Prozent, die Prognose blieb gleich. Danach nichts Wesentliches gefunden.",
-      "quellen": [
-        "https://www.ibtimes.com.au/ora-banda-mining-shares-fall-gold-stocks-slide-1878821"
-      ],
-      "datum": "2026-12-04",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden.",
+      "quellen": [],
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "WAF.AX": {
@@ -304,32 +201,30 @@
     },
     "BTO.TO": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Meldungen",
-      "grund": "In den letzten 7 Tagen nichts Wesentliches gefunden. Zuletzt kamen am 4.11.2026 die Q3-Zahlen mit gesenkter Kostenprognose.",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Am 4.11.2026 senkte B2Gold die Kostenprognose und bestätigte die Produktionsprognose.",
       "quellen": [
         "https://finviz.com/news/416205/b2gold-reports-q3-2026-results-lowers-annual-all-in-sustaining-cost-guidance-and-remains-on-track-to-achieve-production-guidance"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "6490.T": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen neuen Meldungen",
-      "grund": "Vom 27.11. bis 4.12.2026 nichts Wesentliches gefunden. Zuletzt kamen die Halbjahreszahlen bis 30.9.2026.",
-      "quellen": [
-        "https://s.minkabu.jp/news/4669144"
-      ],
-      "datum": "2026-12-04",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Die Halbjahreszahlen kamen am 12.11.2026.",
+      "quellen": [],
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "ALK.AX": {
       "urteil": "neutral",
-      "kurz": "Keine neuen Meldungen seit 20.11.",
-      "grund": "Am 20.11.2026 meldete Alkane einen Fund am Projekt Rockley. Danach nichts Wesentliches gefunden.",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 gab es keine wichtige Firmenmeldung. Zuletzt kamen Bohrergebnisse und der Quartalsbericht vom Oktober 2026.",
       "quellen": [
-        "https://menafn.com/1111979332/Massive-Sulphide-Discovery-At-The-Rockley-Project"
+        "https://www.marketscreener.com/quote/stock/ALKANE-RESOURCES-LTD-6660657/news-press-releases/"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "RSG.AX": {
@@ -354,33 +249,36 @@
     },
     "WAWI.OL": {
       "urteil": "neutral",
-      "kurz": "Anleiherückkauf abgeschlossen",
-      "grund": "Am 30.11.2026 meldete die Firma das Ergebnis eines Anleiherückkaufs (angekündigt am 13.11.). Sonst nur Finanzkalender und Zinsfestsetzung.",
-      "quellen": [
-        "https://www.walleniuswilhelmsen.com/who-we-are/investors/stock-exchange-notices",
-        "https://www.marketscreener.com/news/wallenius-wilhelmsen-plans-buyback-of-nok930-million-sustainability-linked-bonds-ce785ed9da80fe20"
-      ],
-      "datum": "2026-12-03",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine neue Börsenmitteilung gefunden.",
+      "quellen": [],
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "1910.HK": {
       "urteil": "neutral",
-      "kurz": "Laufender Aktienrückkauf",
-      "grund": "Samsonite kauft täglich eigene Aktien zurück, zuletzt am 30.11.2026 rund 336.600 Stück. Keine wichtigen anderen Nachrichten gefunden.",
-      "quellen": [
-        "https://longbridge.com/en/news/307265587"
-      ],
-      "datum": "2026-12-03",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden.",
+      "quellen": [],
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     },
     "CMM.AX": {
       "urteil": "neutral",
-      "kurz": "Mt-Gibson-Ressource wächst auf 6,9 Mio Unzen",
-      "grund": "Am 2.12.2026 meldete Capricorn gute Bohrergebnisse und eine größere Goldressource bei Mt Gibson. Am 4.12. folgten Börsenhinweise zu neuen Aktien, ohne Details.",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden.",
+      "quellen": [],
+      "datum": "2026-12-07",
+      "von": "News-Agenten"
+    },
+    "RRL.AX": {
+      "urteil": "neutral",
+      "kurz": "Keine wesentlichen Nachrichten gefunden",
+      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Die letzte große Nachricht war ein Gerichtsurteil zu McPhillamys am 14.10.2026.",
       "quellen": [
-        "https://www.investsmart.com.au/security/asx/cmm/capricorn-metals-ltd/announcements"
+        "https://www.marketindex.com.au/asx/rrl/announcements/federal-court-rules-m-cphillamys-s10-declaration-invalid-6A1349139"
       ],
-      "datum": "2026-12-04",
+      "datum": "2026-12-07",
       "von": "News-Agenten"
     }
   }
