@@ -104,6 +104,12 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 07.12.2026 (Nachtschicht 3:41, Mo, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 4213 bewertet,
+  936 ausgefallen (415 Gewinn nicht positiv, 291 kein Kursziel, 40 ohne Schätzung), split_verdacht 43, abstand_verdacht 212, klein_verdacht 6. Daten: 5150 = tickers.txt, alle mit Kurs
+  (5149 Stand 04.12., 1 Stand 03.12.; Wochenende), Grunddaten 06.12. 6:33 UTC. Trefferquote Stand 04.12. schon hochgeladen (A15: nichts zu tun).
+  Gegenprüfung NVDA: Kursziel-Mittel 239,11 $ / Median 235 $ = stockanalysis.com (63 Analysten, Stand 04.12.), Gewinn nächstes Jahr 16,61 $ = Yahoo 16,61 $ (evtl. gleiche Datenbasis S&P).
+  Hinweis für alle Läufe: --meine braucht eine Datei mit einem Kürzel pro Zeile (JSON-Liste geht nicht: dann fällt SAP als „doppelt“ raus).
+  Levins Aktien: ENR.DE 8, NVDA 5, AVGO 5, IFX.DE 5, SAP 4 Punkte, ANT nicht bewertet (KGV 253). Keine Zahlen am Vorabend, heute keine Termine (AVGO und NVDA-10-Q-Frist 09.12. → Check Do 10.12. 3:41).
 - 06.12.2026 (Nachtschicht 21:41, So, 2 Agenten: A21-Code, Prüf-Agent): **A22 erledigt** (834f402): trefferquote.json hat neu "wochen" (je volle Woche Fr→Fr, echte Schnappschüsse ab 20.11.;
   Gruppen, Top ja/nein, alle; Splits wie A20, Ausreißer nicht gezählt) und "wochen_zusammen". Stand: 2 Wochen, 7–10 Punkte 2 von 2 besser als alle (20.→27.11.: +6,0 % / 41 Aktien vs. +4,8 %;
   27.11.→04.12.: +3,9 % vs. +1,6 %), Top ja 0 von 2 besser als nein. Alte Felder und trefferquote_zeilen.json gleich, Woche 1 von Hand und vom Prüf-Agenten nachgerechnet.
@@ -387,7 +393,9 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
 - AVGO: 04.12.2026 – Kursziel-Mittel Yahoo 519,17 $ (47 Analysten) / marketscreener 523,28 $ (50, Stand 27.11.; marketscreener.com/quote/stock/BROADCOM-INC-42668543/consensus/) → −0,8 %, passt.
   Gewinnschätzung zweite Quelle nicht abrufbar.
 - SAP: 06.12.2026 – Kursziel-Mittel Yahoo 285 $ (12 Analysten) = investing.com 285,00 $ (12, Stand 04.12.; ng.investing.com/equities/sap-ag-ads-exch-consensus-estimates) → passt (evtl. gleiche Datenbasis).
-- Als Nächstes: NVDA (Kursziel, zuletzt 20.11.), dann IFX.DE.
+- NVDA: 07.12.2026 – Kursziel-Mittel Yahoo 239,11 $ (58) = stockanalysis.com 239,11 $ (63, Stand 04.12.; stockanalysis.com/stocks/nvda/forecast/), Median 235 $ gleich,
+  Gewinn nächstes Jahr 16,61 $ gleich → passt (wohl gleiche Datenbasis).
+- Als Nächstes: IFX.DE (zuletzt 26.11.), dann ENR.DE.
 - A18 Nacht 1 (29.11.2026, 1 Hilfs-Agent; Quellen v. a. stockanalysis.com/quote/<börse>/<kürzel>/forecast/, investing.com, marketscreener):
   Währung der Gewinnschätzung bei allen 10 richtig (CNY bei 6655/6963/2400/9618/1508.HK, HKD 0293.HK, AUD, JPY; USD bei BTO.TO nicht ausdrücklich belegt).
   Kursziele alle innerhalb ±5 % (6655.HK nicht prüfbar). Passt: BTO.TO, OBM.AX, 9201.T, 6963.HK, 2400.HK, 1508.HK.
