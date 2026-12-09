@@ -463,6 +463,13 @@ prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/all
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
 
 ## Chef – Plan
+### 09.12.2026 (Mi) – heute Nacht, keine neuen Aufträge
+Lage: 5165 Aktien, alle mit Kurs (19:26 UTC), Grunddaten 09.12. 6:46 UTC, 4224 bewertet, Fehlercode 0, pruefung leer. Alle Aufgaben zuletzt SUCCEEDED, Dashboard-Daten 13:40,
+Trefferquote Stand 08.12. hochgeladen. Nachtschicht 3:41 nur 2 Min. (Budget 4 % hält). Scout-Ausschlüsse (RRL.AX, 9201.T, HRMY, EZJ.L, AF.PA) stehen alle in abstand_verdacht
+und haben schon den Haken „Sondereffekt möglich“ (32 von 303 Top-Kandidaten mit ≥ 5 Punkten) → Lösung bleibt der Deckel-Vorschlag (wartet auf Levin).
+1. Lauf 21:41: kein offener Auftrag machbar (A6, A21 warten auf Levin; A15 läuft 3:41). Darum nur Prüfen + Gegenprüfung IFX.DE (zuletzt 26.11.). Nichts erfinden.
+2. Lauf 3:41 (Do 10.12.): Zahlen-Check AVGO (Zahlen heute abends), 1 Agent erlaubt. NVDA 10-Q (Frist 09.12.): eingereicht oder nicht? Kurz nennen.
+Offen bei Levin (So gefragt, nicht wiederholen): Deckel faire Mitte, A6 Aufgaben-Texte, A21 Teil 2 (neuer Datensatz). A14 wartet.
 ### 06.12.2026 (So) – Plan für die nächsten 1–2 Wochen
 Lage: 5151 Aktien im Programm (alle mit Kurs), 4213 bewertet, 937 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 1 (FII, Fonds). Woche: +604 Aktien
 (4547 → 5151), +380 bewertet (3833 → 4213), 21 Kürzel gesperrt (Übernahmen, Fonds, WZR.AX). Screener ist durch (nur noch einzelne Neue).
