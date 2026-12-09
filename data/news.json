@@ -1,71 +1,64 @@
 {
-  "stand": "2026-12-07T20:55:00+01:00",
+  "stand": "2026-12-09T07:05:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
       "urteil": "sehr negativ",
-      "kurz": "Quartalsbericht verspätet wegen Kontrollschwächen",
-      "grund": "Am 3.12.2026 erklärte Nvidia frühere Aussagen zur Wirksamkeit seiner Finanzkontrollen für nicht mehr verlässlich; am 4.12. meldete die Firma, dass der Quartalsbericht zu spät kommt, und nannte wesentliche Kontrollschwächen. Hintergrund ist eine laufende Untersuchung des Aufsichtsrats zu Chef Jensen Huang; die Aktie fiel am 4.12. um 7,8 Prozent.",
+      "kurz": "Quartalsbericht verspätet Kontrollschwächen",
+      "grund": "Am 04.12.2026 bat NVIDIA die SEC um mehr Zeit für den Quartalsbericht. Grund sind schwere Mängel bei internen Kontrollen, etwa bei Interessenkonflikten der Führung; der Chef steht unter Druck.",
       "quellen": [
-        "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026",
-        "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
-        "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+        "https://news.bloombergtax.com/financial-accounting/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "UCG.MI": {
       "urteil": "neutral",
-      "kurz": "Commerzbank-Übernahme vor Abschluss",
-      "grund": "Seit 26.11.2026 hat UniCredit alle Genehmigungen für die Kontrolle über die Commerzbank; das Angebot soll bis 7.12. abgewickelt sein. Am 3.12. wählte The Banker UniCredit zur Bank des Jahres in Europa.",
+      "kurz": "Auszeichnung Bank des Jahres Europa",
+      "grund": "Am 03.12.2026 wählte The Banker UniCredit zur Bank des Jahres in Europa. Das hat keine direkte Wirkung auf Zahlen oder Ausblick.",
       "quellen": [
-        "https://live.euronext.com/en/financial-news/unicredit-seeks-seats-commerzbank-board-control-approval-process-ends",
         "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/the-banker-unicredit-banca-dell-anno-in-europa-115_2026-12-03_TLB.html?lang=it"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "SAP": {
       "urteil": "neutral",
-      "kurz": "JPMorgan sieht positiven Katalysator",
-      "grund": "Am 1.12.2026 setzte JPMorgan SAP auf die Positive Catalyst Watch (Overweight, Ziel 275 Euro). Der Bericht über einen möglichen Abbau von rund 10.000 Stellen erschien schon am 28.11. und ist laut SAP noch nicht entschieden.",
-      "quellen": [
-        "https://live.deutsche-boerse.com/nachrichten/ANALYSE-FLASH-JPMorgan-setzt-SAP-auf-Positive-Catalyst-Watch---Overweight-f334a6b9-95d3-48f4-84b9-ddce6d2c3b3a",
-        "https://www.boerse-express.com/news/articles/sap-aktie-ki-umbau-trifft-belegschaft-967539"
-      ],
-      "datum": "2026-12-07",
+      "kurz": "Keine wichtige neue Meldung",
+      "grund": "In den letzten 7 Tagen (bis 09.12.2026) wurde keine neue Meldung zu Ausblick, Zahlen oder Abstufungen gefunden.",
+      "quellen": [],
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "AVGO": {
       "urteil": "neutral",
-      "kurz": "Kursrutsch vor Zahlen am 9.12.",
-      "grund": "Am 4.12.2026 fiel die Aktie zum Start um 6,5 Prozent. Gründe waren Vorsicht vor den Zahlen am 9.12. und eine Kurszielsenkung von Mizuho (475 statt 530 Dollar); neue Zahlen oder ein neuer Ausblick kamen nicht.",
+      "kurz": "Quartalszahlen am 9.12. noch offen",
+      "grund": "Broadcom legt am 09.12.2026 nach US-Börsenschluss die Zahlen zum 4. Quartal vor. Sie lagen bei der Prüfung noch nicht vor.",
       "quellen": [
-        "https://www.tradingkey.com/news/market-movers/262335349-market-movers-avgo-20261204",
-        "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+        "https://investors.broadcom.com/node/64671/pdf"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "IFX.DE": {
       "urteil": "neutral",
-      "kurz": "Schwankungen wegen KI-Zweifeln",
-      "grund": "Am 3.12.2026 stieg die Aktie um 4,7 Prozent, am 4.12. fiel sie um fast 3 Prozent wegen Zweifeln an KI-Rechenzentrums-Investitionen. Wichtige Firmennachrichten gab es nicht.",
+      "kurz": "Ausblick bestätigt Autocall am 7.12.",
+      "grund": "Infineon erwartet für 2027 weiter über 20 % Umsatzwachstum (Bericht vom 03.12.2026). Am 07.12.2026 gab es eine Telefonkonferenz zum Autogeschäft, Ergebnisse wurden nicht gefunden.",
       "quellen": [
+        "https://aktiencheck.de/artikel/infineon-aktie-automotive-update-7-dezember",
         "https://www.boerse-express.com/news/articles/infineon-aktie-ezb-lobt-anleger-zweifeln-969301"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "ENR.DE": {
       "urteil": "positiv",
-      "kurz": "1,4-Mrd-Rahmenvertrag in Saudi-Arabien",
-      "grund": "Am 1.12.2026 meldete Siemens Energy einen Rahmenvertrag über rund 1,4 Mrd. Euro und sieben Jahre mit dem saudischen Stromversorger für Transformatoren. Dazu baut die Firma ihr Werk in Dammam für rund 140 Mio. Euro aus.",
+      "kurz": "Citi und Redburn stufen hoch",
+      "grund": "Citi stufte am 02.12.2026 auf Kaufen hoch, Rothschild & Co Redburn am 04.12.2026. Beide senkten aber ihr Kursziel (auf 162 und 165 Euro).",
       "quellen": [
-        "https://aktiencheck.de/artikel/siemens-energy-aktie-saudi-auftrag-transformatoren-2026-12-01",
-        "https://www.boersen-zeitung.de/unternehmen-branchen/ein-letzter-milliarden-auftrag-fuer-siemens-energy-vor-der-umbenennung"
+        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-redburn-dreht-auf-kaufen-969777"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "SEZL": {
@@ -94,65 +87,53 @@
       "datum": "2026-12-02",
       "von": "News-Agenten"
     },
-    "NBIX": {
-      "urteil": "neutral",
-      "kurz": "Nur Konferenzteilnahme angekündigt",
-      "grund": "Seit dem 23.11.2026 nur die Teilnahme an einer Jefferies-Konferenz angekündigt.",
-      "quellen": [
-        "https://finviz.com/news/420450/neurocrine-biosciences-to-present-at-the-2026-jefferies-global-healthcare-conference"
-      ],
-      "datum": "2026-11-30",
-      "von": "News-Agenten"
-    },
     "YOU": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 30.11.",
-      "grund": "In den letzten 7 Tagen (bis 07.12.2026) keine wesentlichen neuen Meldungen gefunden. Letzte große Nachricht waren die Zahlen zum 3. Quartal.",
-      "quellen": [
-        "https://finviz.com/news/415116/clear-announces-third-quarter-2026-financial-results"
-      ],
-      "datum": "2026-12-07",
+      "kurz": "Keine neue Nachricht gefunden",
+      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
+      "quellen": [],
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "ANT": {
       "urteil": "neutral",
-      "kurz": "Gemischte Analystenstarts nach Börsengang",
-      "grund": "Anfang Dezember 2026 starteten Analysten die Bewertung: Yorkville und Baird mit Outperform, HSBC und CLSA mit Hold. Am 30.11. sagte Chef Amodei, das Training des nächsten Modells verschiebt sich bis Januar.",
+      "kurz": "Rekordhoch ohne Firmenmeldung",
+      "grund": "Am 03.12.2026 stieg die Aktie um über 9 % auf ein Rekordhoch, Baird startete mit Outperform. Zahlen oder große Aufträge gab es nicht.",
       "quellen": [
-        "https://www.tikr.com/blog/anthropic-soars-5-as-dan-ives-calls-it-the-first-pure-play-on-the-price-of-intelligence",
-        "https://stockstory.org/us/stocks/nasdaq/ant/news/why-up-down/anthropic-shares-skyrocket-what-you-need-to-know"
+        "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "PDD": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 30.11.",
-      "grund": "In den letzten 7 Tagen (bis 07.12.2026) keine wesentlichen neuen Meldungen gefunden. Letzte große Nachricht waren die Zahlen zum 3. Quartal im November.",
+      "kurz": "Keine neue Firmenmeldung",
+      "grund": "In der Woche bis 04.12.2026 fiel die Aktie um gut 5 %, am 07.12.2026 stieg sie um 3,8 %. Eine Firmenmeldung gab es nicht.",
       "quellen": [
-        "https://finviz.com/news/425032/pdd-holdings-announces-third-quarter-2026-unaudited-financial-results"
+        "https://aktiencheck.de/artikel/pdd-aktie-nasdaq100-verlierer-der-woche-kw49-2026",
+        "https://www.tradingkey.com/news/market-movers/262338228-market-movers-pdd-20261207"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "WGX.AX": {
       "urteil": "neutral",
-      "kurz": "Rücktritt einer Direktorin",
-      "grund": "Am 3.12.2026 trat Direktorin Shirley In't Veld regulär aus dem Board zurück.",
+      "kurz": "Direktorin geht in Ruhestand",
+      "grund": "Am 03.12.2026 schied Direktorin Shirley In't Veld regulär aus dem Board aus. Sonst gab es keine wichtigen Meldungen.",
       "quellen": [
         "https://www.miningstockeducation.com/2026/12/director-retirement/"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "BDT.TO": {
       "urteil": "neutral",
       "kurz": "Keine neuen Meldungen seit 20.11.",
-      "grund": "Seit dem 20.11.2026 gab es keine neue Meldung. Damals schloss Bird eine Kapitalerhöhung über 253 Mio. CAD ab.",
+      "grund": "Die letzte Meldung ist vom 20.11.2026: Abschluss einer Aktienplatzierung über 253 Mio. CAD.",
       "quellen": [
         "https://www.bird.ca/news"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "TRE.MC": {
@@ -175,18 +156,18 @@
     },
     "EMR.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 wurde keine wichtige Börsenmitteilung gefunden.",
+      "kurz": "Keine neue Nachricht gefunden",
+      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
       "quellen": [],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "OBM.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden.",
+      "kurz": "Keine neue Nachricht gefunden",
+      "grund": "Für die letzten 7 Tage (bis 09.12.2026) wurde nichts Wichtiges gefunden.",
       "quellen": [],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "WAF.AX": {
@@ -201,30 +182,30 @@
     },
     "BTO.TO": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Am 4.11.2026 senkte B2Gold die Kostenprognose und bestätigte die Produktionsprognose.",
+      "kurz": "Geplante Wechsel im Management",
+      "grund": "Am 07.12.2026 meldete B2Gold geplante Ruhestände und Beförderungen im Management; der COO geht Ende März 2027. CEO Mike Cinnamond bleibt.",
       "quellen": [
-        "https://finviz.com/news/416205/b2gold-reports-q3-2026-results-lowers-annual-all-in-sustaining-cost-guidance-and-remains-on-track-to-achieve-production-guidance"
+        "https://www.bnnbloomberg.ca/press-releases/2026/12/07/b2gold-announces-key-executive-appointments-and-transitions/"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "6490.T": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Die Halbjahreszahlen kamen am 12.11.2026.",
+      "kurz": "Keine neue Nachricht gefunden",
+      "grund": "Für die letzten 7 Tage (bis 09.12.2026) wurde keine wichtige Meldung gefunden.",
       "quellen": [],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "ALK.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 gab es keine wichtige Firmenmeldung. Zuletzt kamen Bohrergebnisse und der Quartalsbericht vom Oktober 2026.",
+      "kurz": "Keine wichtige Nachricht gefunden",
+      "grund": "Für die letzten 7 Tage (bis 09.12.2026) wurde keine wichtige Meldung gefunden. Die letzte war ein Bohrfund vom 17.11.2026.",
       "quellen": [
-        "https://www.marketscreener.com/quote/stock/ALKANE-RESOURCES-LTD-6660657/news-press-releases/"
+        "https://menafn.com/1111979332/Massive-Sulphide-Discovery-At-The-Rockley-Project"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "RSG.AX": {
@@ -239,28 +220,26 @@
     },
     "TDW": {
       "urteil": "neutral",
-      "kurz": "keine wichtigen neuen Nachrichten",
-      "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Letzte Zahlen kamen am 09.11.2026 (Umsatz 360,4 Mio. USD).",
-      "quellen": [
-        "https://www.stocktitan.net/news/TDW/"
-      ],
-      "datum": "2026-12-03",
+      "kurz": "Keine neue Nachricht gefunden",
+      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
+      "quellen": [],
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "WAWI.OL": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 wurde keine neue Börsenmitteilung gefunden.",
+      "kurz": "Keine neue Nachricht gefunden",
+      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
       "quellen": [],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "1910.HK": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden.",
+      "kurz": "Keine neue Nachricht gefunden",
+      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
       "quellen": [],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "CMM.AX": {
@@ -273,12 +252,20 @@
     },
     "RRL.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Die letzte große Nachricht war ein Gerichtsurteil zu McPhillamys am 14.10.2026.",
+      "kurz": "Keine neue Nachricht gefunden",
+      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
+      "quellen": [],
+      "datum": "2026-12-09",
+      "von": "News-Agenten"
+    },
+    "6857.T": {
+      "urteil": "neutral",
+      "kurz": "Neues Testprodukt mit NVIDIA",
+      "grund": "Am 07.12.2026 stellte Advantest die Testlösung ACS Edge 4.0 auf Basis von NVIDIA Grace Blackwell vor. Ein Auftrag oder neuer Ausblick ist das nicht.",
       "quellen": [
-        "https://www.marketindex.com.au/asx/rrl/announcements/federal-court-rules-m-cphillamys-s10-declaration-invalid-6A1349139"
+        "https://www.advantest.com/en/news/2026/20261207_02.html"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     }
   }
