@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09T07:05:00+01:00",
+  "stand": "2026-12-09T20:58:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -146,12 +146,12 @@
     },
     "VU.PA": {
       "urteil": "neutral",
-      "kurz": "Kursrückgang ohne Nachricht",
-      "grund": "Bis 4.12.2026 fiel die Aktie in sieben Tagen um rund 13,7 Prozent ohne genannten Anlass. Exane BNP Paribas erhöhte am 2.12. das Kursziel auf 210 Euro.",
+      "kurz": "Aufnahme in CDP-Klimaliste A",
+      "grund": "Am 7.12.2026 meldete Vusion die Aufnahme in die Klima-Liste A von CDP. Sonst keine wichtige Meldung seit 30.11.2026.",
       "quellen": [
-        "https://www.ideal-investisseur.fr/actions-b/laction-vusion-lache-135-sur-sept-jours-et-glisse-en-queue-du-sbf-120/31026.html"
+        "https://www.abcbourse.com/marches/vusion-rejoint-la-liste-quotaquot-climat-du-cdp_707245"
       ],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "EMR.AX": {
@@ -245,9 +245,9 @@
     "CMM.AX": {
       "urteil": "neutral",
       "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden.",
+      "grund": "Vom 2. bis 9.12.2026 wurde keine wichtige Meldung gefunden.",
       "quellen": [],
-      "datum": "2026-12-07",
+      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "RRL.AX": {
