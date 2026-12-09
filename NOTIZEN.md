@@ -104,6 +104,8 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 09.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 8.12. alle schon in tickers.txt; Mersen MRN.PA fehlt, aber Börsenwert ca. 0,9 Mrd. € laut stockopedia). Gemeldet: PDD (9 statt 7 Punkte), NUE, 0340.HK, 2076.HK, 0999.HK.
+  Ausgelassen: RRL.AX, 9201.T, HRMY, EZJ.L (Sondereffekt-Muster), KTB (wie 27.11.). Hype-Liste: 10 Aktien (neu CHTR, OKTA, SAIL, PANW; DOCU entfernt). ApeWisdom/CNBC nicht abrufbar.
 - 08.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 30.11.–7.12. alle schon in tickers.txt). Gemeldet: 3939.HK, SDE.TO, PDI.AX, 4194.T, 8795.T.
   Ausgelassen: RRL.AX, 9201.T, HRMY, EZJ.L (Sondereffekt-Muster), KTB (wie 27.11.). Hype-Liste: 7 Aktien (neu MOD, SLS; Einträge 4.12. entfernt). ApeWisdom nicht abrufbar.
 - 09.12.2026 (Nachtschicht 3:41, Mi, ohne Agenten): nur Prüfung, keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, kuerzel_verdacht leer, 939 ausgefallen (keine neue unplausible Aktie seit Schnappschuss 08.12.), split_verdacht 55, abstand_verdacht 219, klein_verdacht 7. Daten: 5159 alle mit Kurs (Stand 08.12. 21:20 UTC), Grunddaten 08.12. 6:30 UTC. Screener-Neue 08.12. (CRTO, REF, BNZ.AX, 2595.HK, 0116.HK) haben Daten. A15: Trefferquote Stand 08.12. hochgeladen (/_blob/72258a3b…, datasets/trefferquote v13). Zahlen: AVGO heute 09.12. abends → Zahlen-Check 10.12. 3:41.
