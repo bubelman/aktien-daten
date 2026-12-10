@@ -1,214 +1,280 @@
 {
- "monate_von": "2023-12",
- "monate_bis": "2026-10",
- "signale": 27396,
+ "monate_von": "2024-01",
+ "monate_bis": "2026-11",
+ "signale": 27332,
  "aktien": 792,
  "ergebnis": {
   "1_monat": {
    "alle": {
-    "n": 26604,
+    "n": 26540,
     "rendite_mittel_pct": 1.58
    },
    "gruppen": {
     "lang": {
      "-1": {
-      "n": 8190,
-      "rendite_mittel_pct": 1.58,
-      "rendite_median_pct": 0.97,
-      "mehrrendite_mittel_pct": -0.32,
-      "besser_als_mittel_pct": 46.1
+      "n": 8290,
+      "rendite_mittel_pct": 1.55,
+      "rendite_median_pct": 0.98,
+      "mehrrendite_mittel_pct": -0.3,
+      "besser_als_mittel_pct": 46.2
      },
      "0": {
-      "n": 2880,
-      "rendite_mittel_pct": 1.35,
-      "rendite_median_pct": 0.93,
-      "mehrrendite_mittel_pct": -0.29,
-      "besser_als_mittel_pct": 45.4
+      "n": 2844,
+      "rendite_mittel_pct": 1.41,
+      "rendite_median_pct": 1.07,
+      "mehrrendite_mittel_pct": -0.24,
+      "besser_als_mittel_pct": 46.2
      },
      "1": {
-      "n": 15534,
+      "n": 15406,
       "rendite_mittel_pct": 1.62,
-      "rendite_median_pct": 0.96,
-      "mehrrendite_mittel_pct": 0.22,
+      "rendite_median_pct": 1.01,
+      "mehrrendite_mittel_pct": 0.21,
       "besser_als_mittel_pct": 47.1
      }
     },
     "kurz": {
      "-1": {
-      "n": 9538,
-      "rendite_mittel_pct": 1.87,
-      "rendite_median_pct": 1.19,
-      "mehrrendite_mittel_pct": -0.29,
-      "besser_als_mittel_pct": 45.2
+      "n": 9683,
+      "rendite_mittel_pct": 1.74,
+      "rendite_median_pct": 1.09,
+      "mehrrendite_mittel_pct": -0.37,
+      "besser_als_mittel_pct": 45.1
      },
      "0": {
-      "n": 3913,
-      "rendite_mittel_pct": 1.57,
-      "rendite_median_pct": 0.97,
-      "mehrrendite_mittel_pct": -0.2,
-      "besser_als_mittel_pct": 45.7
+      "n": 3945,
+      "rendite_mittel_pct": 1.56,
+      "rendite_median_pct": 1.0,
+      "mehrrendite_mittel_pct": -0.18,
+      "besser_als_mittel_pct": 45.9
      },
      "1": {
-      "n": 13153,
-      "rendite_mittel_pct": 1.37,
-      "rendite_median_pct": 0.8,
-      "mehrrendite_mittel_pct": 0.27,
-      "besser_als_mittel_pct": 47.9
+      "n": 12912,
+      "rendite_mittel_pct": 1.46,
+      "rendite_median_pct": 0.94,
+      "mehrrendite_mittel_pct": 0.33,
+      "besser_als_mittel_pct": 48.2
      }
     },
     "summe": {
      "-2": {
-      "n": 5126,
-      "rendite_mittel_pct": 1.55,
-      "rendite_median_pct": 0.87,
-      "mehrrendite_mittel_pct": -0.54,
-      "besser_als_mittel_pct": 44.9
+      "n": 5226,
+      "rendite_mittel_pct": 1.41,
+      "rendite_median_pct": 0.76,
+      "mehrrendite_mittel_pct": -0.6,
+      "besser_als_mittel_pct": 44.6
      },
      "-1": {
-      "n": 2476,
-      "rendite_mittel_pct": 1.63,
-      "rendite_median_pct": 1.11,
-      "mehrrendite_mittel_pct": -0.32,
-      "besser_als_mittel_pct": 45.5
+      "n": 2522,
+      "rendite_mittel_pct": 1.62,
+      "rendite_median_pct": 1.19,
+      "mehrrendite_mittel_pct": -0.25,
+      "besser_als_mittel_pct": 46.3
      },
      "0": {
-      "n": 5414,
-      "rendite_mittel_pct": 2.04,
+      "n": 5413,
+      "rendite_mittel_pct": 2.03,
       "rendite_median_pct": 1.44,
       "mehrrendite_mittel_pct": 0.08,
       "besser_als_mittel_pct": 46.9
      },
      "1": {
-      "n": 3489,
-      "rendite_mittel_pct": 1.63,
-      "rendite_median_pct": 1.09,
-      "mehrrendite_mittel_pct": 0.05,
-      "besser_als_mittel_pct": 46.2
+      "n": 3439,
+      "rendite_mittel_pct": 1.69,
+      "rendite_median_pct": 1.15,
+      "mehrrendite_mittel_pct": 0.08,
+      "besser_als_mittel_pct": 46.6
      },
      "2": {
-      "n": 10099,
-      "rendite_mittel_pct": 1.31,
-      "rendite_median_pct": 0.69,
-      "mehrrendite_mittel_pct": 0.29,
-      "besser_als_mittel_pct": 47.8
+      "n": 9940,
+      "rendite_mittel_pct": 1.37,
+      "rendite_median_pct": 0.78,
+      "mehrrendite_mittel_pct": 0.31,
+      "besser_als_mittel_pct": 47.9
      }
     }
    },
    "ic_trend_summe": {
     "monate": 34,
-    "mittel": 0.0309,
-    "t_wert": 1.32,
-    "anteil_positiv_pct": 55.9
+    "mittel": 0.0333,
+    "t_wert": 1.42,
+    "anteil_positiv_pct": 58.8
+   },
+   "ic_momentum_12_1": {
+    "monate": 34,
+    "mittel": 0.0216,
+    "t_wert": 0.68,
+    "anteil_positiv_pct": 58.8
+   },
+   "momentum_12_1_fuenftel": {
+    "1": {
+     "n": 5324,
+     "mehrrendite_mittel_pct": -0.2,
+     "besser_als_mittel_pct": 46.2
+    },
+    "2": {
+     "n": 5307,
+     "mehrrendite_mittel_pct": -0.32,
+     "besser_als_mittel_pct": 47.1
+    },
+    "3": {
+     "n": 5310,
+     "mehrrendite_mittel_pct": -0.27,
+     "besser_als_mittel_pct": 46.3
+    },
+    "4": {
+     "n": 5307,
+     "mehrrendite_mittel_pct": -0.07,
+     "besser_als_mittel_pct": 46.2
+    },
+    "5": {
+     "n": 5292,
+     "mehrrendite_mittel_pct": 0.85,
+     "besser_als_mittel_pct": 47.9
+    }
    }
   },
   "3_monate": {
    "alle": {
-    "n": 25020,
-    "rendite_mittel_pct": 5.1
+    "n": 24959,
+    "rendite_mittel_pct": 4.74
    },
    "gruppen": {
     "lang": {
      "-1": {
-      "n": 7646,
-      "rendite_mittel_pct": 5.21,
-      "rendite_median_pct": 2.35,
-      "mehrrendite_mittel_pct": -0.31,
-      "besser_als_mittel_pct": 42.6
+      "n": 7678,
+      "rendite_mittel_pct": 5.01,
+      "rendite_median_pct": 2.3,
+      "mehrrendite_mittel_pct": -0.2,
+      "besser_als_mittel_pct": 43.3
      },
      "0": {
-      "n": 2607,
-      "rendite_mittel_pct": 4.66,
-      "rendite_median_pct": 3.09,
-      "mehrrendite_mittel_pct": -0.63,
-      "besser_als_mittel_pct": 43.8
+      "n": 2608,
+      "rendite_mittel_pct": 4.28,
+      "rendite_median_pct": 2.88,
+      "mehrrendite_mittel_pct": -0.51,
+      "besser_als_mittel_pct": 44.6
      },
      "1": {
-      "n": 14767,
-      "rendite_mittel_pct": 5.11,
-      "rendite_median_pct": 2.75,
-      "mehrrendite_mittel_pct": 0.27,
-      "besser_als_mittel_pct": 44.4
+      "n": 14673,
+      "rendite_mittel_pct": 4.69,
+      "rendite_median_pct": 2.39,
+      "mehrrendite_mittel_pct": 0.2,
+      "besser_als_mittel_pct": 44.3
      }
     },
     "kurz": {
      "-1": {
-      "n": 8676,
-      "rendite_mittel_pct": 5.0,
-      "rendite_median_pct": 2.77,
-      "mehrrendite_mittel_pct": -0.52,
-      "besser_als_mittel_pct": 43.0
+      "n": 8876,
+      "rendite_mittel_pct": 4.76,
+      "rendite_median_pct": 2.66,
+      "mehrrendite_mittel_pct": -0.47,
+      "besser_als_mittel_pct": 43.4
      },
      "0": {
-      "n": 3700,
-      "rendite_mittel_pct": 5.84,
-      "rendite_median_pct": 2.69,
-      "mehrrendite_mittel_pct": 0.82,
-      "besser_als_mittel_pct": 43.8
+      "n": 3745,
+      "rendite_mittel_pct": 5.34,
+      "rendite_median_pct": 2.47,
+      "mehrrendite_mittel_pct": 0.62,
+      "besser_als_mittel_pct": 43.9
      },
      "1": {
-      "n": 12644,
-      "rendite_mittel_pct": 4.95,
-      "rendite_median_pct": 2.61,
-      "mehrrendite_mittel_pct": 0.12,
-      "besser_als_mittel_pct": 44.3
+      "n": 12338,
+      "rendite_mittel_pct": 4.54,
+      "rendite_median_pct": 2.28,
+      "mehrrendite_mittel_pct": 0.15,
+      "besser_als_mittel_pct": 44.5
      }
     },
     "summe": {
      "-2": {
-      "n": 4687,
-      "rendite_mittel_pct": 4.66,
-      "rendite_median_pct": 2.26,
-      "mehrrendite_mittel_pct": -1.16,
-      "besser_als_mittel_pct": 41.3
+      "n": 4770,
+      "rendite_mittel_pct": 4.52,
+      "rendite_median_pct": 2.29,
+      "mehrrendite_mittel_pct": -1.04,
+      "besser_als_mittel_pct": 42.1
      },
      "-1": {
-      "n": 2252,
-      "rendite_mittel_pct": 6.08,
-      "rendite_median_pct": 2.82,
-      "mehrrendite_mittel_pct": 0.96,
-      "besser_als_mittel_pct": 45.0
+      "n": 2292,
+      "rendite_mittel_pct": 5.85,
+      "rendite_median_pct": 2.7,
+      "mehrrendite_mittel_pct": 1.04,
+      "besser_als_mittel_pct": 45.6
      },
      "0": {
-      "n": 5076,
-      "rendite_mittel_pct": 5.35,
-      "rendite_median_pct": 3.06,
-      "mehrrendite_mittel_pct": 0.27,
-      "besser_als_mittel_pct": 44.4
+      "n": 5107,
+      "rendite_mittel_pct": 4.94,
+      "rendite_median_pct": 2.71,
+      "mehrrendite_mittel_pct": 0.24,
+      "besser_als_mittel_pct": 44.3
      },
      "1": {
-      "n": 3295,
-      "rendite_mittel_pct": 5.29,
-      "rendite_median_pct": 2.87,
-      "mehrrendite_mittel_pct": 0.04,
-      "besser_als_mittel_pct": 43.6
+      "n": 3291,
+      "rendite_mittel_pct": 4.76,
+      "rendite_median_pct": 2.56,
+      "mehrrendite_mittel_pct": -0.05,
+      "besser_als_mittel_pct": 44.1
      },
      "2": {
-      "n": 9710,
-      "rendite_mittel_pct": 4.88,
-      "rendite_median_pct": 2.56,
-      "mehrrendite_mittel_pct": 0.18,
+      "n": 9499,
+      "rendite_mittel_pct": 4.47,
+      "rendite_median_pct": 2.21,
+      "mehrrendite_mittel_pct": 0.16,
       "besser_als_mittel_pct": 44.4
      }
     }
    },
    "ic_trend_summe": {
     "monate": 32,
-    "mittel": 0.0279,
-    "t_wert": 1.17,
-    "anteil_positiv_pct": 59.4
+    "mittel": 0.0243,
+    "t_wert": 1.02,
+    "anteil_positiv_pct": 56.2
+   },
+   "ic_momentum_12_1": {
+    "monate": 32,
+    "mittel": 0.0319,
+    "t_wert": 1.27,
+    "anteil_positiv_pct": 65.6
+   },
+   "momentum_12_1_fuenftel": {
+    "1": {
+     "n": 5007,
+     "mehrrendite_mittel_pct": 0.83,
+     "besser_als_mittel_pct": 44.3
+    },
+    "2": {
+     "n": 4991,
+     "mehrrendite_mittel_pct": -1.69,
+     "besser_als_mittel_pct": 42.6
+    },
+    "3": {
+     "n": 4993,
+     "mehrrendite_mittel_pct": -1.0,
+     "besser_als_mittel_pct": 43.4
+    },
+    "4": {
+     "n": 4991,
+     "mehrrendite_mittel_pct": -0.76,
+     "besser_als_mittel_pct": 42.6
+    },
+    "5": {
+     "n": 4977,
+     "mehrrendite_mittel_pct": 2.63,
+     "besser_als_mittel_pct": 47.2
+    }
    }
   }
  },
- "stand": "2026-11-24T20:45:30+00:00",
+ "stand": "2026-12-10T18:49:05+00:00",
  "test_mit_zufallskursen": false,
  "stichprobe": {
   "gewollt": 800,
   "mit_kursen": 792,
   "ohne_kurse": 8,
   "ohne_kurse_liste": [
-   "KRN.DE",
    "OBCK.DE",
    "ACT.DE",
+   "TKCC.DE",
    "SKHY",
    "FDXF",
    "HONA",
@@ -223,7 +289,7 @@
   "Keine Handelskosten, keine Steuern, keine Dividenden außer über bereinigte Kurse (auto_adjust).",
   "Nur 3 Jahre und nur USA/Deutschland – ein einziger Marktverlauf, kein Beweis für die Zukunft.",
   "Renditen überlappen beim 3-Monats-Test (jeden Monat neu gemessen) – der t-Wert wirkt dadurch zu hoch.",
-  "Getestet sind nur die Trend-Punkte, nicht die übrigen Punkte (dafür fehlen alte Analystendaten).",
+  "Getestet sind nur die Trend-Punkte und Momentum 12-1 (nur Info, keine Punkte), nicht die übrigen Punkte (dafür fehlen alte Analystendaten).",
   "Keine Regeländerung: das Ergebnis ist nur eine Messung."
  ]
 }
