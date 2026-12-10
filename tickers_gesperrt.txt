@@ -54,3 +54,4 @@ WZR.AX 05.12.2026 Wisr Ltd: Börsenwert nur ca. 53 Mio. AUD (stockopedia.com/sha
 FII 06.12.2026 Fonds: Yahoo-Name „REX FANG & Innovation Growth & Income ETF“, weder Börsenwert noch Schätzungen (kuerzel_verdacht); war nicht bewertet
 AES 10.12.2026 Übernahme durch GIP/EQT-Konsortium abgeschlossen, kein Kurs seit 04.12. (pv-tech.org/blackrock-led-consortium-completes-us10-7-billion-aes-acquisition/)
 ATH.TO 10.12.2026 Übernahme durch Cenovus abgeschlossen 03.12., kein Kurs seit 04.12. (worldoil.com/news/2026/12/4/cenovus-completes-athabasca-oil-acquisition-with-c-4-3-billion-in-cash-31-7-million-shares/)
+NG.TO 10.12.2026 Novagold: TSX-Börsengang beendet (Donlin-Übernahme, Wechsel an NYSE American), kein Kurs seit 04.12.; NG bleibt (investingnews.com/novagold-announces-expected-completion-date-for-donlin-gold-acquisition-nyse-listing-and-tsx-delisting/)
