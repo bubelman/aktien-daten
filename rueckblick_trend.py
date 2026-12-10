@@ -48,14 +48,16 @@ def signale(datum, kurse):
         ende = ende[:-1]
     out = []
     for k, i in enumerate(ende):
-        if i < 199:
+        if i < 252:
             continue
         c = kurse[i]
         sma200 = sum(kurse[i - 199:i + 1]) / 200
         r6 = c / kurse[i - 126] - 1
         sma50 = sum(kurse[i - 49:i + 1]) / 50
         r1m = c / kurse[i - 21] - 1
-        s = dict(monat=datum[i][:7], lang=trend(c, sma200, r6), kurz=trend(c, sma50, r1m))
+        # Momentum 12-1 (Levin, 10.12.2026: „einfach besser machen“): Rendite von vor 12 bis vor 1 Monat – nur Messung
+        mom = kurse[i - 21] / kurse[i - 252] - 1 if kurse[i - 252] > 0 else None
+        s = dict(monat=datum[i][:7], lang=trend(c, sma200, r6), kurz=trend(c, sma50, r1m), mom=mom)
         for m, schritt in (("r1", 1), ("r3", 3)):
             j = ende[k + schritt] if k + schritt < len(ende) else None
             s[m] = kurse[j] / c - 1 if j is not None else None
@@ -85,6 +87,37 @@ def spearman(x, y):
     if sx == 0 or sy == 0:
         return None
     return sum((a - mx) * (b - my) for a, b in zip(rx, ry)) / (sx * sy)
+
+
+def ic_reihe(z, m, key):
+    """IC je Monat (Rangkorrelation Faktor ↔ Rendite), dann Mittel, t-Wert und Anteil positiver Monate."""
+    ics = []
+    for monat in sorted({s["monat"] for s in z}):
+        v = [s for s in z if s["monat"] == monat and key(s) is not None]
+        ic = spearman([key(s) for s in v], [s[m] for s in v])
+        if ic is not None:
+            ics.append(ic)
+    info = dict(monate=len(ics))
+    if len(ics) >= 2:
+        sd = statistics.stdev(ics)
+        info.update(mittel=round(statistics.fmean(ics), 4),
+                    t_wert=round(statistics.fmean(ics) / (sd / math.sqrt(len(ics))), 2) if sd else None,
+                    anteil_positiv_pct=round(sum(1 for x in ics if x > 0) / len(ics) * 100, 1))
+    return info
+
+
+def fuenftel(z, m, mittel, key):
+    """Je Monat in 5 gleich große Gruppen nach dem Faktor (1 = niedrigster, 5 = höchster), dann Mehrrendite je Gruppe."""
+    g = {}
+    for monat in sorted(mittel):
+        v = sorted([s for s in z if s["monat"] == monat and key(s) is not None], key=key)
+        n = len(v)
+        if n < 25:
+            continue
+        for i, s in enumerate(v):
+            g.setdefault(str(i * 5 // n + 1), []).append(s[m] - mittel[monat])
+    return {k: dict(n=len(v), mehrrendite_mittel_pct=round(statistics.fmean(v) * 100, 2),
+                    besser_als_mittel_pct=round(sum(1 for x in v if x > 0) / len(v) * 100, 1)) for k, v in sorted(g.items())}
 
 
 def auswerten(alle_signale):
@@ -130,7 +163,9 @@ def auswerten(alle_signale):
                            anteil_positiv_pct=round(sum(1 for x in ics if x > 0) / len(ics) * 100, 1))
         erg["1_monat" if m == "r1" else "3_monate"] = dict(
             alle=dict(n=len(z), rendite_mittel_pct=round(statistics.fmean(s[m] for s in z) * 100, 2) if z else None),
-            gruppen=gruppen, ic_trend_summe=ic_info)
+            gruppen=gruppen, ic_trend_summe=ic_info,
+            ic_momentum_12_1=ic_reihe(z, m, lambda s: s.get("mom")),
+            momentum_12_1_fuenftel=fuenftel(z, m, mittel, lambda s: s.get("mom")))
     monate = sorted({s["monat"] for s in zeilen})
     return dict(monate_von=monate[0] if monate else None, monate_bis=monate[-1] if monate else None,
                 signale=len(zeilen), aktien=len(alle_signale), ergebnis=erg)
@@ -215,7 +250,7 @@ def main():
             "Keine Handelskosten, keine Steuern, keine Dividenden außer über bereinigte Kurse (auto_adjust).",
             f"Nur {JAHRE} Jahre und nur USA/Deutschland – ein einziger Marktverlauf, kein Beweis für die Zukunft.",
             "Renditen überlappen beim 3-Monats-Test (jeden Monat neu gemessen) – der t-Wert wirkt dadurch zu hoch.",
-            "Getestet sind nur die Trend-Punkte, nicht die übrigen Punkte (dafür fehlen alte Analystendaten).",
+            "Getestet sind nur die Trend-Punkte und Momentum 12-1 (nur Info, keine Punkte), nicht die übrigen Punkte (dafür fehlen alte Analystendaten).",
             "Keine Regeländerung: das Ergebnis ist nur eine Messung.",
         ],
     )
@@ -223,6 +258,8 @@ def main():
         json.dump(erg, f, ensure_ascii=False, indent=1)
     print(json.dumps({k: erg[k] for k in ("aktien", "signale", "monate_von", "monate_bis")}, ensure_ascii=False))
     print(json.dumps(erg["ergebnis"]["1_monat"]["gruppen"]["summe"], ensure_ascii=False))
+    for k in ("1_monat", "3_monate"):
+        print(k, "Momentum 12-1:", json.dumps(erg["ergebnis"][k]["ic_momentum_12_1"]), json.dumps(erg["ergebnis"][k]["momentum_12_1_fuenftel"]))
     if not a.test and len(daten) < 0.5 * len(tickers):
         print("Zu wenige Kurse geladen – Ergebnis unsicher", file=sys.stderr)
         sys.exit(1)

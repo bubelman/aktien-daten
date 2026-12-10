@@ -3,6 +3,9 @@ name: Rückblick-Test Trend
 # Trend-Punkte in den letzten 3 Jahren zu besseren Renditen passten. Ergebnis: data/rueckblick_trend.json
 on:
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [rueckblick_trend.py]
 permissions:
   contents: write
 jobs:
@@ -26,7 +29,7 @@ jobs:
             cp "$RUNNER_TEMP/rt.json" data/rueckblick_trend.json
             git add data/rueckblick_trend.json
             git diff --cached --quiet && exit 0
-            git commit -q -m "Rückblick-Test Trend (A13)"
+            git commit -q -m "Rückblick-Test Trend + Momentum 12-1"
             git push -q && exit 0
             sleep 15
           done
