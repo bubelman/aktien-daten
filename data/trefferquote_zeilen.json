@@ -1,114 +1,114 @@
 [
  {
   "zeitraum": "1 Woche",
-  "seit": "2026-12-02",
+  "seit": "2026-12-03",
   "gruppe": "7–10 Punkte",
-  "anzahl": 103,
-  "schnitt_pct": 0.4,
+  "anzahl": 98,
+  "schnitt_pct": -0.3,
   "rueckwirkend": false
  },
  {
   "zeitraum": "1 Woche",
-  "seit": "2026-12-02",
+  "seit": "2026-12-03",
   "gruppe": "5–6 Punkte",
-  "anzahl": 784,
-  "schnitt_pct": -0.1,
+  "anzahl": 750,
+  "schnitt_pct": -1.7,
   "rueckwirkend": false
  },
  {
   "zeitraum": "1 Woche",
-  "seit": "2026-12-02",
+  "seit": "2026-12-03",
   "gruppe": "3–4 Punkte",
-  "anzahl": 1576,
-  "schnitt_pct": -0.5,
+  "anzahl": 1571,
+  "schnitt_pct": -2.0,
   "rueckwirkend": false
  },
  {
   "zeitraum": "1 Woche",
-  "seit": "2026-12-02",
+  "seit": "2026-12-03",
   "gruppe": "unter 3 Punkte",
-  "anzahl": 1640,
-  "schnitt_pct": -1.1,
+  "anzahl": 1683,
+  "schnitt_pct": -2.0,
   "rueckwirkend": false
  },
  {
   "zeitraum": "1 Woche",
-  "seit": "2026-12-02",
+  "seit": "2026-12-03",
   "gruppe": "alle Aktien",
-  "anzahl": 4103,
-  "schnitt_pct": -0.7,
+  "anzahl": 4102,
+  "schnitt_pct": -1.9,
   "rueckwirkend": false
  },
  {
   "zeitraum": "1 Woche",
-  "seit": "2026-12-02",
+  "seit": "2026-12-03",
   "gruppe": "Top-Bedingungen erfüllt",
-  "anzahl": 898,
-  "schnitt_pct": -0.4,
+  "anzahl": 861,
+  "schnitt_pct": -1.4,
   "rueckwirkend": false
  },
  {
   "zeitraum": "1 Woche",
-  "seit": "2026-12-02",
+  "seit": "2026-12-03",
   "gruppe": "Top-Bedingungen nicht erfüllt",
-  "anzahl": 3205,
-  "schnitt_pct": -0.7,
+  "anzahl": 3241,
+  "schnitt_pct": -2.0,
   "rueckwirkend": false
  },
  {
   "zeitraum": "1 Monat",
-  "seit": "2026-11-09",
+  "seit": "2026-11-10",
   "gruppe": "7–10 Punkte",
   "anzahl": 5,
-  "schnitt_pct": -3.5,
+  "schnitt_pct": -5.7,
   "rueckwirkend": true
  },
  {
   "zeitraum": "1 Monat",
-  "seit": "2026-11-09",
+  "seit": "2026-11-10",
   "gruppe": "5–6 Punkte",
-  "anzahl": 138,
-  "schnitt_pct": 1.3,
+  "anzahl": 135,
+  "schnitt_pct": -1.1,
   "rueckwirkend": true
  },
  {
   "zeitraum": "1 Monat",
-  "seit": "2026-11-09",
+  "seit": "2026-11-10",
   "gruppe": "3–4 Punkte",
-  "anzahl": 254,
-  "schnitt_pct": 1.3,
+  "anzahl": 259,
+  "schnitt_pct": -1.3,
   "rueckwirkend": true
  },
  {
   "zeitraum": "1 Monat",
-  "seit": "2026-11-09",
+  "seit": "2026-11-10",
   "gruppe": "unter 3 Punkte",
-  "anzahl": 181,
-  "schnitt_pct": 1.7,
+  "anzahl": 178,
+  "schnitt_pct": 0.1,
   "rueckwirkend": true
  },
  {
   "zeitraum": "1 Monat",
-  "seit": "2026-11-09",
+  "seit": "2026-11-10",
   "gruppe": "alle Aktien",
-  "anzahl": 578,
-  "schnitt_pct": 1.4,
+  "anzahl": 577,
+  "schnitt_pct": -0.8,
   "rueckwirkend": true
  },
  {
   "zeitraum": "1 Monat",
-  "seit": "2026-11-09",
+  "seit": "2026-11-10",
   "gruppe": "Top-Bedingungen erfüllt",
   "anzahl": 74,
-  "schnitt_pct": -2.4,
+  "schnitt_pct": -4.7,
   "rueckwirkend": true
  },
  {
   "zeitraum": "1 Monat",
-  "seit": "2026-11-09",
+  "seit": "2026-11-10",
   "gruppe": "Top-Bedingungen nicht erfüllt",
-  "anzahl": 504,
-  "schnitt_pct": 1.9,
+  "anzahl": 503,
+  "schnitt_pct": -0.3,
   "rueckwirkend": true
  },
  {
@@ -166,9 +166,9 @@
   "teil": "echt",
   "faktor": "punkte",
   "tage_vorne": 1,
-  "ic_mittel": 0.024,
-  "tage": 18,
-  "anteil_positiv": 0.78,
+  "ic_mittel": 0.021,
+  "tage": 19,
+  "anteil_positiv": 0.74,
   "rueckwirkend": false
  },
  {
@@ -178,9 +178,9 @@
   "teil": "echt",
   "faktor": "punkte",
   "tage_vorne": 5,
-  "ic_mittel": 0.04,
-  "tage": 14,
-  "anteil_positiv": 0.57,
+  "ic_mittel": 0.042,
+  "tage": 15,
+  "anteil_positiv": 0.6,
   "rueckwirkend": false
  },
  {
@@ -191,8 +191,8 @@
   "faktor": "feinwert",
   "tage_vorne": 1,
   "ic_mittel": -0.002,
-  "tage": 18,
-  "anteil_positiv": 0.39,
+  "tage": 19,
+  "anteil_positiv": 0.37,
   "rueckwirkend": false
  },
  {
@@ -202,9 +202,9 @@
   "teil": "echt",
   "faktor": "feinwert",
   "tage_vorne": 5,
-  "ic_mittel": -0.017,
-  "tage": 14,
-  "anteil_positiv": 0.57,
+  "ic_mittel": -0.016,
+  "tage": 15,
+  "anteil_positiv": 0.53,
   "rueckwirkend": false
  },
  {
@@ -215,7 +215,7 @@
   "faktor": "piotroski",
   "tage_vorne": 1,
   "ic_mittel": 0.038,
-  "tage": 10,
+  "tage": 11,
   "anteil_positiv": 1.0,
   "rueckwirkend": false
  },
@@ -226,8 +226,8 @@
   "teil": "echt",
   "faktor": "piotroski",
   "tage_vorne": 5,
-  "ic_mittel": 0.112,
-  "tage": 6,
+  "ic_mittel": 0.105,
+  "tage": 7,
   "anteil_positiv": 1.0,
   "rueckwirkend": false
  },
@@ -238,9 +238,9 @@
   "teil": "echt",
   "faktor": "revision_90t_pct",
   "tage_vorne": 1,
-  "ic_mittel": 0.057,
-  "tage": 10,
-  "anteil_positiv": 0.6,
+  "ic_mittel": 0.055,
+  "tage": 11,
+  "anteil_positiv": 0.64,
   "rueckwirkend": false
  },
  {
@@ -250,9 +250,9 @@
   "teil": "echt",
   "faktor": "revision_90t_pct",
   "tage_vorne": 5,
-  "ic_mittel": 0.133,
-  "tage": 6,
-  "anteil_positiv": 0.67,
+  "ic_mittel": 0.106,
+  "tage": 7,
+  "anteil_positiv": 0.57,
   "rueckwirkend": false
  }
 ]
