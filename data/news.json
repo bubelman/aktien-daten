@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09T20:58:00+01:00",
+  "stand": "2026-12-10T06:52:23+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -75,16 +75,6 @@
       "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Die letzten Zahlen kamen am 4.11.2026.",
       "quellen": [],
       "datum": "2026-12-07",
-      "von": "News-Agenten"
-    },
-    "JAZZ": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten seit 25.11.",
-      "grund": "Seit dem 25.11.2026 nichts Wichtiges. Q3-Zahlen kamen Anfang November.",
-      "quellen": [
-        "https://finviz.com/news/413488/jazz-pharmaceuticals-announces-third-quarter-2026-financial-results"
-      ],
-      "datum": "2026-12-02",
       "von": "News-Agenten"
     },
     "YOU": {
@@ -266,6 +256,14 @@
         "https://www.advantest.com/en/news/2026/20261207_02.html"
       ],
       "datum": "2026-12-09",
+      "von": "News-Agenten"
+    },
+    "9449.T": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtige Nachricht gefunden",
+      "grund": "In den letzten 7 Tagen (seit 3.12.2026) keine wichtige Firmenmeldung gefunden. Die letzten Quartalszahlen kamen am 12.11.2026.",
+      "quellen": [],
+      "datum": "2026-12-10",
       "von": "News-Agenten"
     }
   }
