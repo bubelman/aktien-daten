@@ -104,6 +104,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 10.12.2026 (Chat): Zweig **vorschlag/zykliker-und-mitte** (wartet auf Levins Ja): Fluglinien (Branche Airlines, 32 Aktien) als Zykliker; faire Mitte/Spanne höchstens 2× Kursziel. Test: 21 Aktien −2 Punkte (nur Fluglinien), 13 verlieren Top-Bedingungen, 131 Mitten gedeckelt, Levins Aktien unverändert.
 - 10.12.2026 (Chat): Rückblick-Test um **Momentum 12-1** erweitert (Levin: „einfach noch mal besser machen“): IC und Fünftel-Gruppen, 1 und 3 Monate, gleiche 800 Aktien. Nur Messung, keine Punkte. rueckblick.yml läuft jetzt auch bei Push auf rueckblick_trend.py. Ergebnis in data/rueckblick_trend.json.
 - 10.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 1.–9.12. alle schon in tickers.txt; KRT zu klein). Gemeldet: FRSH, UTDI.DE, ASIC, ADMA, SEI.
   Ausgelassen: RRL.AX, DNO.OL, 9201.T, EZJ.L (Sondereffekt-Muster). Hype-Liste: 10 Aktien (neu MBX, AVAV, CHWY, NAVN, RBLX, AKAM, NTSK; MOD erneuert: Samsung-Übernahme 267,35 $; Einträge 7.12. und OKTA, SAIL entfernt wegen Höchstzahl 10). Yahoo Trending/ApeWisdom nicht abrufbar.
