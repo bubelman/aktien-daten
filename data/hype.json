@@ -1,68 +1,7 @@
 {
- "stand": "2026-12-09T12:05:00+01:00",
+ "stand": "2026-12-10T12:10:00+01:00",
  "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
  "aktien": {
-  "S": {
-   "grund": "+20 % am 4.12. nach besseren Zahlen und höherem Ausblick; +36 % in einem Monat.",
-   "quellen": [
-    "https://raspberrytrades.com/stock-market-today",
-    "https://www.benzinga.com/trading-ideas/movers/26/12/63862626/why-sentinelone-shares-are-trading-higher-by-around-14-here-are-20-stocks-moving-premarket"
-   ],
-   "datum": "2026-12-07",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "FTNT": {
-   "grund": "+8,3 % am 4.12., weil Scotiabank auf Kaufen hochstuft (Ziel 240 $ statt 140 $); +38 % in einem Monat.",
-   "quellen": [
-    "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-meta-dexcom-fortinet-2026-12-04",
-    "https://raspberrytrades.com/stock-market-today"
-   ],
-   "staerke": 3,
-   "datum": "2026-12-07",
-   "von": "Aktien-Scout"
-  },
-  "SMMT": {
-   "grund": "+80 % in einem Monat, weil das Krebsmittel Ivonescimab in einer großen Studie (Phase 3) besser war als Keytruda.",
-   "quellen": [
-    "https://www.rttnews.com/3719169/summit-smmt-soars-over-80-on-phase-3-data-for-ivonescimab-in-nsclc-plans-marketing-applications.aspx",
-    "https://247wallst.com/investing/2026/12/01/summit-therapeutics-stock-nearly-doubled-after-its-drug-beat-keytruda/"
-   ],
-   "staerke": 3,
-   "datum": "2026-12-07",
-   "von": "Aktien-Scout"
-  },
-  "THEON.AS": {
-   "grund": "+65 % in einem Monat, weil Safran 70,1 % übernehmen und später alles kaufen will (ca. 47 € je Aktie).",
-   "quellen": [
-    "https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03",
-    "https://www.ideal-investisseur.fr/en/stock-news/safran-set-to-acquire-theon-at-eur47-per-share-a-62-premium/30868.html"
-   ],
-   "staerke": 2,
-   "datum": "2026-12-07",
-   "von": "Aktien-Scout"
-  },
-  "MOD": {
-   "grund": "+33 % am 7.12. und +107 % in einem Monat, nach Bloomberg-Bericht: Samsung will Modexus für rund 15 Mrd. $ in bar kaufen (noch nicht fest).",
-   "quellen": [
-    "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ",
-    "https://raspberrytrades.com/stock-market-today",
-    "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
-   ],
-   "datum": "2026-12-08",
-   "staerke": 3,
-   "von": "Aktien-Scout"
-  },
-  "SLS": {
-   "grund": "+119 % in einem Monat, nachdem die Phase-3-Studie REGAL zum Krebs-Impfstoff GPS am 17.11. ihr Hauptziel erreicht hat; auf Stocktwits viel diskutiert.",
-   "quellen": [
-    "https://www.rttnews.com/3715533/sellas-gets-a-regal-boost-as-immunotherapeutic-cancer-vaccine-trial-meets-primary-endpoint.aspx",
-    "https://stocktwits.com/news-articles/markets/equity/sls-stock-leukemia-vaccine-win-sellas-ceo-ring-nasdaq-bell-buyout-buzz/cNR4P9fR9nC"
-   ],
-   "datum": "2026-12-08",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
   "CHTR": {
    "grund": "+11,5 % am 8.12. und +51 % in einem Monat; Telekom-Werte stark gefragt.",
    "quellen": [
@@ -73,26 +12,6 @@
    "staerke": 3,
    "von": "Aktien-Scout"
   },
-  "OKTA": {
-   "grund": "+10 % am 8.12. in der Rally der Cybersecurity-Werte; +32 % in einem Monat.",
-   "quellen": [
-    "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/",
-    "https://fool.com/investing/2026/12/02/okta-s-record-deals-highlight-accelerating-growth"
-   ],
-   "datum": "2026-12-09",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "SAIL": {
-   "grund": "+11 % am 8.12. nach höherem Gewinnziel; +36 % in einem Monat.",
-   "quellen": [
-    "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/",
-    "https://finviz.com/news/428693/sailpoints-40-rally-puts-its-arr-story-on-trial-as-saas-shift-mutes-revenue"
-   ],
-   "datum": "2026-12-09",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
   "PANW": {
    "grund": "+5 % am 8.12. mit den Cybersecurity-Werten; +50 % in einem Monat.",
    "quellen": [
@@ -100,6 +19,83 @@
    ],
    "datum": "2026-12-09",
    "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "MBX": {
+   "grund": "+64 % am 9.12. nach guten ersten Studiendaten zum monatlichen Abnehmmittel MBX 4291 (bis 10,6 % weniger Gewicht nach 12 Wochen); +49 % in einem Monat.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+    "https://www.bioworld.com/articles/731031-mbx-highlights-early-data-for-monthly-obesity-drug-mbx-4291"
+   ],
+   "datum": "2026-12-10",
+   "staerke": 3,
+   "von": "Aktien-Scout"
+  },
+  "AVAV": {
+   "grund": "+34 % am 9.12. nach Rekordumsatz (+16 %) und höherem Ausblick für alle Kennzahlen; Drohnen und Rüstung gefragt.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+    "https://stocktwits.com/news-articles/markets/equity/avav-stock-rebounds-after-hours-on-record-sales-and-1-5-b-backlog-ceo-says-fy-27-off-to-a-strong-start/cZt7K4YRJCR"
+   ],
+   "datum": "2026-12-10",
+   "staerke": 3,
+   "von": "Aktien-Scout"
+  },
+  "CHWY": {
+   "grund": "+28 % am 9.12., weil der Umsatz im Quartal (+8,3 %) über der eigenen Prognose lag.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+   ],
+   "datum": "2026-12-10",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "NAVN": {
+   "grund": "+18 % am 9.12. nach 40 % mehr Umsatz und höherem Ausblick; +30 % in einem Monat.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+   ],
+   "datum": "2026-12-10",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "RBLX": {
+   "grund": "+8 % am 7.12. nach Hochstufung durch BofA auf Kaufen (Ziel 80 $ statt 48 $); +36 % in einem Monat.",
+   "quellen": [
+    "https://unusualwhales.com/news/roblox-stock-bofa-upgrade-buy-ai-game-tools-2026-12-07",
+    "https://www.tikr.com/blog/roblox-just-gained-35-in-a-month-while-the-nasdaq-fell-take-profits-or-buy-more"
+   ],
+   "datum": "2026-12-10",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "AKAM": {
+   "grund": "+20 % in der Woche bis 4.12. nach HSBC-Hochstufung auf Kaufen (Ziel 163 $) und Sorge um Verschlüsselung; +42 % in einem Monat.",
+   "quellen": [
+    "https://247wallst.com/investing/2026/12/05/akamai-stock-is-up-20-this-week-hsbc-says-it-can-go-50-higher/"
+   ],
+   "datum": "2026-12-10",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "NTSK": {
+   "grund": "+30 % am 3.12. nach besseren Zahlen (Umsatz +27 %) und höherem Ausblick; +53 % in einem Monat.",
+   "quellen": [
+    "https://www.tikr.com/blog/netskope-soars-30-on-beat-and-raise-quarter-ceo-says-its-right-at-the-epicenter"
+   ],
+   "datum": "2026-12-10",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "MOD": {
+   "grund": "+23 % am 9.12.: Samsung kauft Modexus für 267,35 $ je Aktie in bar; +136 % in einem Monat.",
+   "quellen": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+    "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ",
+    "https://raspberrytrades.com/stock-market-today"
+   ],
+   "datum": "2026-12-10",
+   "staerke": 3,
    "von": "Aktien-Scout"
   }
  }
