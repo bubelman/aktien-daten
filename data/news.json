@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-10T06:52:23+01:00",
+  "stand": "2026-12-10T20:58:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -263,6 +263,36 @@
       "kurz": "Keine wichtige Nachricht gefunden",
       "grund": "In den letzten 7 Tagen (seit 3.12.2026) keine wichtige Firmenmeldung gefunden. Die letzten Quartalszahlen kamen am 12.11.2026.",
       "quellen": [],
+      "datum": "2026-12-10",
+      "von": "News-Agenten"
+    },
+    "JAZZ": {
+      "urteil": "neutral",
+      "kurz": "Frühe Studiendaten bei Epilepsie",
+      "grund": "Am 04.12.2026 meldete Jazz frühe Daten einer kleinen Studie (11 Patienten) mit dem Mittel JZP6979 gegen eine seltene Epilepsie. Das ist noch keine Zulassung und kein neuer Ausblick.",
+      "quellen": [
+        "https://finviz.com/news/430271/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy"
+      ],
+      "datum": "2026-12-10",
+      "von": "News-Agenten"
+    },
+    "RMS.AX": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "In den letzten 7 Tagen (bis 10.12.2026) gab es nur Analysten-Meinungen und eine Aktienzuteilung an den Chef am 03.12.2026, keine Meldung zu Ausblick oder Förderung.",
+      "quellen": [
+        "https://fool.com.au/tickers/asx-rms"
+      ],
+      "datum": "2026-12-10",
+      "von": "News-Agenten"
+    },
+    "HTWS.L": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Die letzte große Meldung war die Anhebung des Ausblicks am 05.11.2026, also älter als 7 Tage. Neueres Wichtiges wurde nicht gefunden (Stand 10.12.2026).",
+      "quellen": [
+        "https://techafricanews.com/2026/11/05/helios-towers-raises-2026-guidance-after-record-tenancy-additions/"
+      ],
       "datum": "2026-12-10",
       "von": "News-Agenten"
     }
