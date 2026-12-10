@@ -354,7 +354,7 @@ def texte(z, x):
     if z["revision_pkt"] < 0:
         dagegen.append("Analysten senken Schätzungen")
     if x["zyk"]:
-        dagegen.append("Speicherchips: Gewinn vermutlich nahe der Spitze (2 Punkte Abzug)")
+        dagegen.append(("Fluglinie: Gewinne schwanken stark" if x.get("flug") else "Speicherchips: Gewinn vermutlich nahe der Spitze") + " (2 Punkte Abzug)")
     if z["analysten"] < 5:
         dagegen.append(f"nur {z['analysten']} Analysten")
     # ohne Abzug, erklärt aber fehlende Punkte
@@ -513,7 +513,9 @@ def bewerte(y, fx, alt_by, heute=None):
         return None, f"Wachstum {wachstum*100:.0f} % unplausibel"
     gp = wachstum * 100
     peg = kgv / gp if gp > 0 else 99.0
-    zyk = t in ZYKLIKER
+    # Vorschlag 10.12.2026: Fluglinien zählen auch als Zykliker (Gewinne schwanken stark, Cashflow mit Kundenanzahlungen)
+    flug = (y.get("branche") or "") == "Airlines"
+    zyk = t in ZYKLIKER or flug
     fair_kgv = 10 if zyk else max(12, min(25, gp))
     fair_peg = eps1_eur * fair_kgv
 
@@ -542,6 +544,10 @@ def bewerte(y, fx, alt_by, heute=None):
     else:
         lo, hi = werte[0], werte[-1]
         mitte = (lo + hi) / 2
+    # Vorschlag 10.12.2026 (Sondereffekt-Bremse): faire Mitte und Spanne höchstens doppelt so hoch wie das Kursziel
+    deckel = 2 * ziel_eur
+    if mitte > deckel:
+        mitte, hi, lo = deckel, min(hi, deckel), min(lo, deckel)
     abstand = mitte / kurs_eur - 1
     hoch = ziel_eur / kurs_eur - 1
 
@@ -572,7 +578,7 @@ def bewerte(y, fx, alt_by, heute=None):
     if sw and sw > 0.6:
         haken.append("schwankt sehr stark")
     if zyk:
-        haken.append("Speicherchips: Gewinn vermutlich nahe der Spitze, nie Top")
+        haken.append("Fluglinie: Gewinne schwanken stark, nie Top" if flug else "Speicherchips: Gewinn vermutlich nahe der Spitze, nie Top")
     if nde is not None and nde > 3:
         haken.append(f"hohe Schulden ({nde:.1f}× EBITDA)".replace(".", ","))
     if fcf is not None and fcf < 0.01:
@@ -601,7 +607,7 @@ def bewerte(y, fx, alt_by, heute=None):
         kurs_eur=r2(kurs_eur), kgv=round(kgv, 1), wachstum_pct=round(gp, 1), peg=r2(peg),
         fair_lo_eur=rf(lo), fair_hi_eur=rf(hi), fair_mitte_eur=rf(mitte), abstand_pct=round(abstand * 100),
         kursziel_eur=round(ziel_eur, 1), hinweis_abstand=hinweis_abstand, haken=", ".join(haken[:3]), seit=a.get("seit"), stand=None,
-        id=a.get("id"), daten_stand=None, sektor=branche(y), trend=trend, trend_pkt=trend_pkt, revision_pkt=rev_pkt,
+        id=a.get("id"), zyklisch=zyk, daten_stand=None, sektor=branche(y), trend=trend, trend_pkt=trend_pkt, revision_pkt=rev_pkt,
         unter_hoch_pct=None if unter_hoch is None else round(unter_hoch * 100),
         schwankung_pct=None if sw is None else round(sw * 100), zahlen_am=y.get("zahlen_am"),
         kurztrend=kurz, kurztrend_pkt=kurz_pkt, veraenderung_1m_pct=None if y.get("veraenderung_1m") is None else round(y["veraenderung_1m"] * 100, 1),
@@ -636,7 +642,7 @@ def bewerte(y, fx, alt_by, heute=None):
         hoch_52w_eur=None if not hoch52 else r2(hoch52 / q), tief_52w_eur=None if not tief52 else r2(tief52 / q),
         veraenderung_6m_pct=pct(y.get("veraenderung_6m")),
     )
-    zeile["warum"], zeile["finanzen"] = texte(zeile, dict(peg=peg, hoch=hoch, roe=roe, fcf=fcf, nde=nde, zyk=zyk,
+    zeile["warum"], zeile["finanzen"] = texte(zeile, dict(peg=peg, hoch=hoch, roe=roe, fcf=fcf, nde=nde, zyk=zyk, flug=flug,
                                                           news_kurz=(nw or {}).get("kurz"), heute=heute,
                                                           finanz=y.get("sektor") == "Financial Services"))
     # Rohwerte für die Feinwertung (werden vor dem Speichern entfernt)
@@ -899,7 +905,7 @@ def main():
         if z:
             m = dict(z)
             m["in_top50"] = t in drin
-            m["top_bedingungen"] = bool(z["abstand_pct"] > 15 and z["trend"] in ("steigend", "seitwärts") and t not in ZYKLIKER)
+            m["top_bedingungen"] = bool(z["abstand_pct"] > 15 and z["trend"] in ("steigend", "seitwärts") and t not in ZYKLIKER and not z.get("zyklisch"))
             m["grund"] = None
             m["stand"] = jetzt.isoformat()
             m["daten_stand"] = Y.get("stand", "")[:10]
@@ -1104,7 +1110,7 @@ def main():
     alt_auf = {r["ticker"]: r.get("aufgenommen") for r in (alt_alle or [])}
     alle = []
     for z in zeilen:
-        z["top_bedingungen"] = bool(z["abstand_pct"] > 15 and z["trend"] in ("steigend", "seitwärts") and z["ticker"] not in ZYKLIKER)
+        z["top_bedingungen"] = bool(z["abstand_pct"] > 15 and z["trend"] in ("steigend", "seitwärts") and z["ticker"] not in ZYKLIKER and not z.get("zyklisch"))
         # leere Felder und Werte, die nur in den Texten stehen, weglassen: alle.json soll unter ~2 MB bleiben
         # A21: auch "bewertet" (steht in meine.json), "rang" (Seite nutzt ihn nur aus meine.json), "hinweis_abstand"
         # (nur für bericht.json), leeres "haken" und nachrichten_pkt 0 (Seite rechnet fehlend als 0) weglassen
