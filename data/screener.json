@@ -1,16 +1,16 @@
 {
- "stand": "2026-12-10T09:58:57+00:00",
+ "stand": "2026-12-11T11:11:34+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2443,
+   "ueber_grenze": 2404,
    "ohne_wechselkurs": 0,
    "neu": 1
   },
   "de": {
-   "gefunden": 2382,
-   "ueber_grenze": 810,
+   "gefunden": 2385,
+   "ueber_grenze": 802,
    "ohne_wechselkurs": 0
   },
   "gb": {
@@ -19,8 +19,8 @@
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 997,
-   "ueber_grenze": 135,
+   "gefunden": 1004,
+   "ueber_grenze": 132,
    "ohne_wechselkurs": 0
   },
   "nl": {
@@ -29,35 +29,34 @@
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 197,
-   "ueber_grenze": 78,
+   "gefunden": 196,
+   "ueber_grenze": 77,
    "ohne_wechselkurs": 0
   },
   "it": {
    "gefunden": 3000,
-   "ueber_grenze": 84,
+   "ueber_grenze": 81,
    "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 543,
-   "ueber_grenze": 171,
+   "gefunden": 551,
+   "ueber_grenze": 167,
    "ohne_wechselkurs": 0
   },
   "se": {
-   "gefunden": 2778,
-   "ueber_grenze": 174,
+   "gefunden": 2729,
+   "ueber_grenze": 169,
    "ohne_wechselkurs": 1
   },
   "dk": {
-   "gefunden": 586,
-   "ueber_grenze": 46,
+   "gefunden": 590,
+   "ueber_grenze": 43,
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 614,
-   "ueber_grenze": 68,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "gefunden": 609,
+   "ueber_grenze": 63,
+   "ohne_wechselkurs": 0
   },
   "fi": {
    "gefunden": 200,
@@ -65,81 +64,69 @@
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 193,
-   "ueber_grenze": 43,
+   "gefunden": 191,
+   "ueber_grenze": 41,
    "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 880,
+   "ueber_grenze": 876,
    "ohne_wechselkurs": 0
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 697,
+   "ueber_grenze": 690,
    "ohne_wechselkurs": 0,
    "neu": 1
   },
   "ca": {
-   "gefunden": 2791,
-   "ueber_grenze": 272,
+   "gefunden": 2691,
+   "ueber_grenze": 262,
    "ohne_wechselkurs": 0
   },
   "au": {
-   "gefunden": 1920,
-   "ueber_grenze": 205,
+   "gefunden": 1907,
+   "ueber_grenze": 194,
    "ohne_wechselkurs": 0
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 553,
+   "ueber_grenze": 556,
    "ohne_wechselkurs": 1,
-   "neu": 3
+   "neu": 2
   }
  },
  "neu": [
-  "8279.HK",
-  "2145.HK",
-  "GLIBK",
-  "COSH.OL",
-  "3046.T",
-  "2128.HK"
+  "SMDS",
+  "1377.T",
+  "9690.HK",
+  "7666.HK"
  ],
  "financedatabase": 93899,
  "zweitlistings_aussortiert": 2,
- "kandidaten_gesamt": 6,
+ "kandidaten_gesamt": 4,
  "beispiele": [
   [
-   "8279.HK",
-   "AGTech Holdings Limited",
-   1.3
+   "SMDS",
+   "DS Smith plc",
+   2.2
   ],
   [
-   "2145.HK",
-   "Shanghai Chicmax Cosmetic Co., Ltd.",
-   1.1
-  ],
-  [
-   "GLIBK",
-   "Liberty Capital Corporation",
+   "1377.T",
+   "Sakata Seed Corporation",
    1.0
   ],
   [
-   "COSH.OL",
-   "Constellation Oil Services Holding S.A.",
+   "9690.HK",
+   "TUHU Car Inc.",
    1.0
   ],
   [
-   "3046.T",
-   "JINS HOLDINGS Inc.",
-   1.0
-  ],
-  [
-   "2128.HK",
-   "China Lesso Group Holdings Limited",
+   "7666.HK",
+   "Metis TechBio Co., Ltd.",
    1.0
   ]
  ],
- "vorher": 5163,
- "nachher": 5169
+ "vorher": 5168,
+ "nachher": 5172
 }
