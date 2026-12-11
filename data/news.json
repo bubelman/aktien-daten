@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-11T06:54:52+01:00",
+  "stand": "2026-12-11T20:51:56+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -233,10 +233,12 @@
     },
     "CMM.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Vom 2. bis 9.12.2026 wurde keine wichtige Meldung gefunden.",
-      "quellen": [],
-      "datum": "2026-12-09",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "In den letzten 7 Tagen keine wichtige Börsenmitteilung von Capricorn Metals gefunden (Stand 11.12.2026).",
+      "quellen": [
+        "https://www.investsmart.com.au/security/asx/cmm/capricorn-metals-ltd/announcements"
+      ],
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "RRL.AX": {
@@ -278,21 +280,51 @@
     "RMS.AX": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "In den letzten 7 Tagen (bis 10.12.2026) gab es nur Analysten-Meinungen und eine Aktienzuteilung an den Chef am 03.12.2026, keine Meldung zu Ausblick oder Förderung.",
+      "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Zuletzt bestätigte Ramelius am 26.10.2026 die Produktionsprognose für FY27.",
       "quellen": [
-        "https://fool.com.au/tickers/asx-rms"
+        "https://www.investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-rms/2594779"
       ],
-      "datum": "2026-12-10",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "HTWS.L": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Die letzte große Meldung war die Anhebung des Ausblicks am 05.11.2026, also älter als 7 Tage. Neueres Wichtiges wurde nicht gefunden (Stand 10.12.2026).",
+      "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Zuletzt hob Helios Towers am 5.11.2026 die Prognose für 2026 an.",
       "quellen": [
         "https://techafricanews.com/2026/11/05/helios-towers-raises-2026-guidance-after-record-tenancy-additions/"
       ],
-      "datum": "2026-12-10",
+      "datum": "2026-12-11",
+      "von": "News-Agenten"
+    },
+    "TAL": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "In den letzten 7 Tagen keine wichtige Firmenmeldung gefunden. Zuletzt meldete TAL am 3.12.2026, dass Think Academy über 30.000 Schüler in 10 Ländern betreut hat.",
+      "quellen": [
+        "https://finviz.com/news/429500/think-academy-has-served-more-than-30000-students-across-10-countries-and-regions"
+      ],
+      "datum": "2026-12-11",
+      "von": "News-Agenten"
+    },
+    "TRE.MC": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "In den letzten 7 Tagen keine wichtige Meldung zu Técnicas Reunidas gefunden (Stand 11.12.2026).",
+      "quellen": [
+        "https://www.estrategiasdeinversion.com/especial/noticias-de-tecnicas-reunidas"
+      ],
+      "datum": "2026-12-11",
+      "von": "News-Agenten"
+    },
+    "9858.HK": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "In den letzten 7 Tagen keine wichtige Meldung zu China Youran Dairy gefunden (Stand 11.12.2026).",
+      "quellen": [
+        "https://www.morningstar.com.au/investments/security/HKSE/09858/summary"
+      ],
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     }
   }
