@@ -1,15 +1,16 @@
 {
-  "stand": "2026-12-10T20:58:00+01:00",
+  "stand": "2026-12-11T06:54:52+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
       "urteil": "sehr negativ",
-      "kurz": "Quartalsbericht verspätet Kontrollschwächen",
-      "grund": "Am 04.12.2026 bat NVIDIA die SEC um mehr Zeit für den Quartalsbericht. Grund sind schwere Mängel bei internen Kontrollen, etwa bei Interessenkonflikten der Führung; der Chef steht unter Druck.",
+      "kurz": "Behörden ermitteln Kontrollschwächen bleiben",
+      "grund": "NVIDIA reichte den verspäteten Quartalsbericht am 09.12.2026 ein, die internen Kontrollen gelten weiter als unwirksam. Laut Bericht ermitteln SEC, Justiz- und Handelsministerium sowie mehrere Bundesstaaten, u. a. wegen Exportkontrollen und Offenlegungen.",
       "quellen": [
+        "https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/",
         "https://news.bloombergtax.com/financial-accounting/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "UCG.MI": {
@@ -24,41 +25,45 @@
     },
     "SAP": {
       "urteil": "neutral",
-      "kurz": "Keine wichtige neue Meldung",
-      "grund": "In den letzten 7 Tagen (bis 09.12.2026) wurde keine neue Meldung zu Ausblick, Zahlen oder Abstufungen gefunden.",
-      "quellen": [],
-      "datum": "2026-12-09",
+      "kurz": "Software-Ausverkauf drückt Kurs",
+      "grund": "In der Woche bis 04.12.2026 fiel SAP um 2,3 %, weil der Ausblick von Salesforce die Softwarebranche belastete; am 10.12. folgte ein weiterer Rückgang. Jefferies hob am 02.12. das Ziel auf 260 € (Buy), eine Häufung von Hochstufungen gab es nicht.",
+      "quellen": [
+        "https://live.deutsche-boerse.com/nachrichten/ANALYSE-FLASH-Jefferies-hebt-Ziel-fuer-SAP-auf-260-Euro---Buy-f130c958-3b80-487b-9c51-303ac22f9606",
+        "https://aktiencheck.de/artikel/sap-aktie-tecdax-verlierer-der-woche-kw49-2026"
+      ],
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "AVGO": {
-      "urteil": "neutral",
-      "kurz": "Quartalszahlen am 9.12. noch offen",
-      "grund": "Broadcom legt am 09.12.2026 nach US-Börsenschluss die Zahlen zum 4. Quartal vor. Sie lagen bei der Prüfung noch nicht vor.",
+      "urteil": "positiv",
+      "kurz": "Zahlen und Ausblick über Erwartung",
+      "grund": "Am 09.12.2026 meldete Broadcom für Q4 35,4 Mrd. $ Umsatz (erwartet 34,9 Mrd. $) und 3,91 $ bereinigten Gewinn je Aktie (erwartet 3,81 $). Für Q1 erwartet Broadcom 38,7 Mrd. $ Umsatz, Analysten 37,2 Mrd. $; die Dividende steigt um 11 %.",
       "quellen": [
-        "https://investors.broadcom.com/node/64671/pdf"
+        "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+        "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "IFX.DE": {
       "urteil": "neutral",
-      "kurz": "Ausblick bestätigt Autocall am 7.12.",
-      "grund": "Infineon erwartet für 2027 weiter über 20 % Umsatzwachstum (Bericht vom 03.12.2026). Am 07.12.2026 gab es eine Telefonkonferenz zum Autogeschäft, Ergebnisse wurden nicht gefunden.",
+      "kurz": "KI-Zweifel und schwaches Autogeschäft",
+      "grund": "Am 04.12.2026 verlor Infineon fast 3 %, weil ein Bericht über OpenAI Zweifel an KI-Investitionen weckte. Neue Zahlen oder eine Prognoseänderung gab es nicht.",
       "quellen": [
-        "https://aktiencheck.de/artikel/infineon-aktie-automotive-update-7-dezember",
         "https://www.boerse-express.com/news/articles/infineon-aktie-ezb-lobt-anleger-zweifeln-969301"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "ENR.DE": {
-      "urteil": "positiv",
-      "kurz": "Citi und Redburn stufen hoch",
-      "grund": "Citi stufte am 02.12.2026 auf Kaufen hoch, Rothschild & Co Redburn am 04.12.2026. Beide senkten aber ihr Kursziel (auf 162 und 165 Euro).",
+      "urteil": "neutral",
+      "kurz": "Saudi-Rahmenvertrag über 1,4 Mrd. Euro",
+      "grund": "Am 08.12.2026 schloss Siemens Energy einen siebenjährigen Rahmenvertrag über 1,4 Mrd. € für Transformatoren in Saudi-Arabien. Redburn stufte auf Kaufen hoch, senkte aber das Kursziel; am 10.12. fiel die Aktie um 4,4 %.",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-redburn-dreht-auf-kaufen-969777"
+        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-tolle-prognose-969968",
+        "https://goldesel.de/aktien/news/siemens-energy-aktie-redburn-stuft-auf-kaufen-hoch-senkt-kursziel-auf-165-euro"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "SEZL": {
@@ -79,85 +84,79 @@
     },
     "YOU": {
       "urteil": "neutral",
-      "kurz": "Keine neue Nachricht gefunden",
-      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
-      "quellen": [],
-      "datum": "2026-12-09",
+      "kurz": "FedRAMP-Zertifizierung für CLEAR1 erhalten",
+      "grund": "Am 09.12.2026 meldete Clear die FedRAMP-Zertifizierung für CLEAR1. Das öffnet den Verkauf an US-Bundesbehörden, ist aber kein konkreter Großauftrag.",
+      "quellen": [
+        "https://ir.clearme.com/news-events/press-releases"
+      ],
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "ANT": {
       "urteil": "neutral",
       "kurz": "Rekordhoch ohne Firmenmeldung",
-      "grund": "Am 03.12.2026 stieg die Aktie um über 9 % auf ein Rekordhoch, Baird startete mit Outperform. Zahlen oder große Aufträge gab es nicht.",
+      "grund": "Am 03./04.12.2026 erreichte die Aktie ein Rekordhoch, rund 47 % über dem Ausgabepreis; Baird startete mit Outperform. Zahlen oder eine Prognose gab es nicht.",
       "quellen": [
-        "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS"
+        "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS",
+        "https://www.thestar.com.my/tech/tech-news/2026/12/04/anthropic-hits-record-high-as-post-ipo-slump-fades"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "PDD": {
       "urteil": "neutral",
-      "kurz": "Keine neue Firmenmeldung",
-      "grund": "In der Woche bis 04.12.2026 fiel die Aktie um gut 5 %, am 07.12.2026 stieg sie um 3,8 %. Eine Firmenmeldung gab es nicht.",
+      "kurz": "Kursplus durch Stimmung bei China-Werten",
+      "grund": "Am 08.12.2026 stieg die Aktie um 3,5 % wegen besserer Stimmung bei chinesischen Online-Händlern. Neue Zahlen oder Hoch- und Abstufungen gab es nicht.",
       "quellen": [
-        "https://aktiencheck.de/artikel/pdd-aktie-nasdaq100-verlierer-der-woche-kw49-2026",
-        "https://www.tradingkey.com/news/market-movers/262338228-market-movers-pdd-20261207"
+        "https://www.tradingkey.com/news/market-movers/262340164-market-movers-pdd-20261208"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "WGX.AX": {
       "urteil": "neutral",
-      "kurz": "Direktorin geht in Ruhestand",
-      "grund": "Am 03.12.2026 schied Direktorin Shirley In't Veld regulär aus dem Board aus. Sonst gab es keine wichtigen Meldungen.",
+      "kurz": "Aufsichtsrätin tritt planmäßig zurück",
+      "grund": "Am 03./04.12.2026 trat die Direktorin Shirley In't Veld aus dem Board zurück. Andere wichtige Meldungen wurden nicht gefunden.",
       "quellen": [
         "https://www.miningstockeducation.com/2026/12/director-retirement/"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "BDT.TO": {
       "urteil": "neutral",
-      "kurz": "Keine neuen Meldungen seit 20.11.",
-      "grund": "Die letzte Meldung ist vom 20.11.2026: Abschluss einer Aktienplatzierung über 253 Mio. CAD.",
+      "kurz": "Keine wichtigen Meldungen gefunden",
+      "grund": "Für den 04.–11.12.2026 wurden keine neuen Aufträge, Zahlen oder Analystenmeldungen gefunden.",
       "quellen": [
         "https://www.bird.ca/news"
       ],
-      "datum": "2026-12-09",
-      "von": "News-Agenten"
-    },
-    "TRE.MC": {
-      "urteil": "neutral",
-      "kurz": "Keine sicher datierten neuen Nachrichten",
-      "grund": "Für die letzten 7 Tage (bis 03.12.2026) keine sicher datierte wichtige Nachricht gefunden.",
-      "quellen": [],
-      "datum": "2026-12-03",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "VU.PA": {
       "urteil": "neutral",
-      "kurz": "Aufnahme in CDP-Klimaliste A",
-      "grund": "Am 7.12.2026 meldete Vusion die Aufnahme in die Klima-Liste A von CDP. Sonst keine wichtige Meldung seit 30.11.2026.",
+      "kurz": "Aufnahme in CDP-Klima-A-Liste",
+      "grund": "Am 07.12.2026 meldete Vusion die Aufnahme in die Klima-A-Liste von CDP. Für den Kurs ist das kaum wichtig.",
       "quellen": [
-        "https://www.abcbourse.com/marches/vusion-rejoint-la-liste-quotaquot-climat-du-cdp_707245"
+        "https://www.finanznachrichten.de/nachrichten-2026-12/70324268-vusion-achieves-cdp-climate-a-list-650.htm"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "EMR.AX": {
       "urteil": "neutral",
-      "kurz": "Keine neue Nachricht gefunden",
-      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
+      "kurz": "Keine wichtigen Meldungen gefunden",
+      "grund": "Für den 04.–11.12.2026 wurden keine wichtigen Meldungen gefunden.",
       "quellen": [],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "OBM.AX": {
       "urteil": "neutral",
-      "kurz": "Keine neue Nachricht gefunden",
-      "grund": "Für die letzten 7 Tage (bis 09.12.2026) wurde nichts Wichtiges gefunden.",
+      "kurz": "Keine wichtigen Meldungen gefunden",
+      "grund": "Für den 04.–11.12.2026 wurden in seriösen Quellen keine wichtigen Meldungen gefunden.",
       "quellen": [],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "WAF.AX": {
@@ -182,20 +181,20 @@
     },
     "6490.T": {
       "urteil": "neutral",
-      "kurz": "Keine neue Nachricht gefunden",
-      "grund": "Für die letzten 7 Tage (bis 09.12.2026) wurde keine wichtige Meldung gefunden.",
+      "kurz": "Keine wichtigen Meldungen gefunden",
+      "grund": "Für den 04.–11.12.2026 wurden keine Meldungen gefunden; die letzten Pflichtmitteilungen sind vom 12.11.2026.",
       "quellen": [],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "ALK.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wichtige Nachricht gefunden",
-      "grund": "Für die letzten 7 Tage (bis 09.12.2026) wurde keine wichtige Meldung gefunden. Die letzte war ein Bohrfund vom 17.11.2026.",
+      "kurz": "Aktie steigt CEO verkauft Aktien",
+      "grund": "Am 08.12.2026 stieg die Aktie um 2,7 % auf 1,91 A$. Erwähnt wird ein kürzlicher Aktienverkauf des Chefs über 3,9 Mio. A$; neue Zahlen oder Ausblick gab es nicht.",
       "quellen": [
-        "https://menafn.com/1111979332/Massive-Sulphide-Discovery-At-The-Rockley-Project"
+        "https://www.ibtimes.com.au/alkane-resources-shares-gold-antimony-investors-1880043"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "RSG.AX": {
@@ -218,18 +217,18 @@
     },
     "WAWI.OL": {
       "urteil": "neutral",
-      "kurz": "Keine neue Nachricht gefunden",
-      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
+      "kurz": "Keine wichtigen Meldungen gefunden",
+      "grund": "Für den 04.–11.12.2026 wurden keine neuen Mitteilungen gefunden. Der Jahresausblick kam im Vorjahr Mitte Dezember.",
       "quellen": [],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "1910.HK": {
       "urteil": "neutral",
-      "kurz": "Keine neue Nachricht gefunden",
-      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
+      "kurz": "Keine wichtigen Meldungen gefunden",
+      "grund": "Für den 04.–11.12.2026 wurden keine wichtigen Meldungen gefunden.",
       "quellen": [],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "CMM.AX": {
@@ -242,10 +241,10 @@
     },
     "RRL.AX": {
       "urteil": "neutral",
-      "kurz": "Keine neue Nachricht gefunden",
-      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
+      "kurz": "Keine wichtigen Meldungen gefunden",
+      "grund": "Für den 04.–11.12.2026 wurden keine wichtigen Meldungen gefunden.",
       "quellen": [],
-      "datum": "2026-12-09",
+      "datum": "2026-12-11",
       "von": "News-Agenten"
     },
     "6857.T": {
