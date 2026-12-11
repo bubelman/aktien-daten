@@ -19,6 +19,7 @@ wenn die Yahoo-Datei älter ist. --keine-trades verbietet Depot-Käufe/-Verkäuf
 Nur Spielgeld-Simulation, keine Anlageberatung.
 """
 import argparse, datetime as dt, json, math, os, re, sys
+import statistics
 from decimal import Decimal, ROUND_HALF_UP
 from fractions import Fraction
 
@@ -467,6 +468,14 @@ def split_verdacht(ydata):
     return v
 
 
+def insider_netto(y):
+    """Insider-Käufe minus -Verkäufe der letzten 6 Monate in % aller Aktien (nur wenn Yahoo es liefert, meist USA)."""
+    ins, n = y.get("insider_6m"), y.get("anzahl_aktien")
+    if not isinstance(ins, dict) or ins.get("netto") is None or not n:
+        return None
+    return dict(netto_pct=round(ins["netto"] / n * 100, 3), gekauft=ins.get("gekauft"), verkauft=ins.get("verkauft"))
+
+
 def bewerte(y, fx, alt_by, heute=None):
     """Rechnet eine Aktie aus den Yahoo-Daten. Gibt (zeile, fehlergrund) zurück."""
     t = y["ticker"]
@@ -635,6 +644,15 @@ def bewerte(y, fx, alt_by, heute=None):
         dividende_pct=None if dv is None or not (0 <= dv < 0.3) else round(dv * 100, 2),
         hoch_52w_eur=None if not hoch52 else r2(hoch52 / q), tief_52w_eur=None if not tief52 else r2(tief52 / q),
         veraenderung_6m_pct=pct(y.get("veraenderung_6m")),
+        # Levin, 11.12.2026 („dann mach das alles“): Zusatz-Infos wie in anderen Aktien-Apps – nur Info, keine Punkte
+        dividende_5j_pct=None if y.get("dividende_5j_pct") is None or not (0 <= y["dividende_5j_pct"] < 30) else round(y["dividende_5j_pct"], 1),
+        ausschuettung_pct=None if y.get("ausschuettung") is None or not (0 <= y["ausschuettung"] < 5) else round(y["ausschuettung"] * 100),
+        ex_dividende=y.get("ex_dividende"),
+        leerverkauf_pct=pct(y.get("leerverkauf_anteil")) if y.get("leerverkauf_anteil") is not None and 0 <= y["leerverkauf_anteil"] < 1 else None,
+        insider_pct=pct(y.get("insider_anteil")) if y.get("insider_anteil") is not None and 0 <= y["insider_anteil"] <= 1 else None,
+        institutionen_pct=pct(y.get("institutionen_anteil"), 0) if y.get("institutionen_anteil") is not None and 0 <= y["institutionen_anteil"] <= 1.5 else None,
+        insider_netto_6m=insider_netto(y),
+        wochen=y.get("wochen") if isinstance(y.get("wochen"), list) and len(y["wochen"]) >= 5 else None,
     )
     zeile["warum"], zeile["finanzen"] = texte(zeile, dict(peg=peg, hoch=hoch, roe=roe, fcf=fcf, nde=nde, zyk=zyk,
                                                           news_kurz=(nw or {}).get("kurz"), heute=heute,
@@ -892,6 +910,15 @@ def main():
             if t and t not in meine_t:
                 meine_t.append(t)
     alle_z = {r["ticker"]: r for r in zeilen}
+    # Branchen-Vergleich (nur Info): Median-KGV aller bewerteten Aktien derselben Branche (ab 5 Aktien)
+    kgv_b = {}
+    for z in zeilen:
+        if z.get("kgv") and z.get("sektor"):
+            kgv_b.setdefault(z["sektor"], []).append(z["kgv"])
+    for z in zeilen:
+        v = kgv_b.get(z.get("sektor")) or []
+        if len(v) >= 5:
+            z["kgv_branche"], z["branche_n"] = round(statistics.median(v), 1), len(v)
     meine_alt = {r.get("ticker"): r for r in lade(os.path.join(a.alt, "meine.json"), [])}
     meine = []
     for t in meine_t:

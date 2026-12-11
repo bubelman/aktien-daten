@@ -62,6 +62,9 @@ def fcf_aus_cashflow(t):
 PIO_MAX = 300        # so viele Piotroski-Werte höchstens je Lauf neu rechnen (3 Abrufe je Aktie); Rest rollt nach
 PIO_TAGE = 7         # Piotroski-Wert hält eine Woche (Jahresabschlüsse ändern sich selten)
 _pio_zaehler = [0]
+INS_MAX = 600        # so viele Insider-Abrufe (nur USA) höchstens je Lauf; Rest rollt nach
+INS_TAGE = 7
+_ins_zaehler = [0]
 
 
 def _zeile(df, *namen):
@@ -131,6 +134,37 @@ def dividende_anteil(dy, trailing):
     return dy / 100 if dy > 0.2 else dy
 
 
+def ex_datum(v):
+    """Yahoo gibt exDividendDate als Unix-Sekunden; als JJJJ-MM-TT zurück."""
+    v = num(v)
+    if not v or v <= 0:
+        return None
+    try:
+        return dt.datetime.fromtimestamp(v, dt.timezone.utc).date().isoformat()
+    except Exception:
+        return None
+
+
+def insider_6m(t):
+    """Insider-Käufe und -Verkäufe der letzten 6 Monate (Yahoo „Insider Purchases“, meist nur USA).
+    Gibt (gekauft, verkauft, netto) in Aktien zurück oder None."""
+    df = t.insider_purchases
+    if df is None or not len(df):
+        return None
+    lab = df.columns[0]
+    werte = {}
+    for _, r in df.iterrows():
+        name = str(r[lab]).lower()
+        sh = num(r.get("Shares"))
+        if name.startswith("purchases"):
+            werte["gekauft"] = sh
+        elif name.startswith("sales"):
+            werte["verkauft"] = sh
+        elif name.startswith("net shares"):
+            werte["netto"] = sh
+    return werte or None
+
+
 def split_aus_info(info, heute=None, tage=60):
     """Letzter Aktiensplit aus Yahoos info (lastSplitFactor "3:1", lastSplitDate in Sekunden) – kostet keinen
     zusätzlichen Abruf (Auftrag A12, 23.11.2026). Nur Splits der letzten `tage` Tage mit Faktor ≠ 1.
@@ -179,6 +213,13 @@ def grunddaten(sym, alt_r=None):
         umsatz=num(g("totalRevenue")), umsatz_wachstum=num(g("revenueGrowth")), gewinnmarge=num(g("profitMargins")),
         bruttomarge=num(g("grossMargins")), kgv_trailing=num(g("trailingPE")),
         dividende=dividende_anteil(g("dividendYield"), g("trailingAnnualDividendYield")),
+        # Levin, 11.12.2026 („dann mach das alles“): mehr Infos wie in anderen Aktien-Apps – nur Info, keine Punkte
+        dividende_5j_pct=num(g("fiveYearAvgDividendYield")),  # Yahoo: schon in Prozent
+        ausschuettung=num(g("payoutRatio")),
+        ex_dividende=ex_datum(g("exDividendDate")),
+        leerverkauf_anteil=num(g("shortPercentOfFloat")),
+        insider_anteil=num(g("heldPercentInsiders")),
+        institutionen_anteil=num(g("heldPercentInstitutions")),
     )
     # Aktiensplit der letzten 60 Tage (bewertung.py lässt die Aktie aus, bis Yahoo Kursziel/Schätzungen anpasst)
     out["split_datum"], out["split_faktor"] = split_aus_info(info)
@@ -258,6 +299,19 @@ def grunddaten(sym, alt_r=None):
             time.sleep(1.0)  # drei Abrufe mehr: Yahoo nicht überlasten
         except Exception as e:
             out["fehler_piotroski"] = str(e)[:120]
+    # Insider (nur USA, 1-mal pro Woche, höchstens INS_MAX Abrufe pro Lauf)
+    alt_ins = str(alt_r.get("insider_stand") or "")
+    ins_frisch = alt_ins and (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(alt_ins)).days < INS_TAGE
+    if "." in sym or ins_frisch or _ins_zaehler[0] >= INS_MAX:
+        for k in ("insider_6m", "insider_stand"):
+            if k in alt_r:
+                out[k] = alt_r[k]
+    else:
+        _ins_zaehler[0] += 1
+        try:
+            out["insider_6m"], out["insider_stand"] = insider_6m(t), jetzt()
+        except Exception as e:
+            out["fehler_insider"] = str(e)[:120]
     out["grunddaten_stand"] = jetzt()
     return out
 
@@ -287,7 +341,7 @@ def grunddaten_sicher(sym, alt_r):
 
 
 KURS_FELDER = ("kurs", "hoch_52w", "tief_52w", "kurs_stand", "sma200", "veraenderung_6m", "schwankung", "trend",
-               "sma50", "veraenderung_1m", "kurztrend", "momentum_12m")
+               "sma50", "veraenderung_1m", "kurztrend", "momentum_12m", "wochen")
 
 
 def kurse_und_trends(rows, alt_by=None):
@@ -331,6 +385,10 @@ def kurse_und_trends(rows, alt_by=None):
             c = float(h.iloc[-1])  # auch bei kurzer Historie (z. B. Neuling an der Börse) den Kurs aktualisieren
             j = h.iloc[-252:]
             r.update(kurs=c, hoch_52w=float(j.max()), tief_52w=float(j.min()), kurs_stand=str(h.index[-1])[:10])
+            # Kurs-Chart für das Dashboard (Levin, 11.12.2026): 1 Jahr, jeder 5. Handelstag bis heute, in Promille vom
+            # aktuellen Kurs (klein und ohne Währung); die Seite rechnet Kurs × Wert / 1000
+            if c > 0:
+                r["wochen"] = [round(float(x) / c * 1000) for x in j.iloc[::-1][::5][::-1]]
             frisch.add(s)
             for k in ("sma200", "veraenderung_6m", "schwankung", "trend", "sma50", "veraenderung_1m", "kurztrend", "momentum_12m"):
                 r.pop(k, None)
