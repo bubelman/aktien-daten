@@ -104,6 +104,12 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 11.12.2026 (Chat, Levin: „dann mach das alles“): Funktionen wie andere Aktien-Apps – alles nur Info, keine Punkte:
+  • fetch.py: Feld „wochen“ (1 Jahr, jeder 5. Handelstag, Promille vom aktuellen Kurs) für den Kurs-Chart; dividende_5j_pct, ausschuettung, ex_dividende, leerverkauf_anteil, insider_anteil, institutionen_anteil; insider_6m (nur USA, 1×/Woche, max. 600 Abrufe je Lauf).
+  • bewertung.py: reicht die Felder durch (wochen, dividende_5j_pct, ausschuettung_pct, ex_dividende, leerverkauf_pct, insider_pct, institutionen_pct, insider_netto_6m) und rechnet kgv_branche (Median-KGV der Branche, ab 5 Aktien). Test: alle alten Felder unverändert.
+  • Dashboard (files/index.html v59): Detailansicht mit Kurs-Chart (Tooltip, faire Mitte gestrichelt) und Abschnitt „Mehr Zahlen“; Watchlist mit Kaufkurs/Stück → „Mein Gewinn“ und Kurs-Alarm (unter/über €), Formular unter der Tabelle; Titel jetzt als Drawing (behebt stray_write bei al-titel). check: passed.
+  • Aufpasser prüft seit 11.12. die Kurs-Alarme (Schritt 1b) und meldet sie.
+  • dashboard/index.html im Repo ist älter als die Live-Seite – nächste Nachtschicht bitte Kopie erneuern.
 - 11.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 10.12. alle schon in tickers.txt; GMEXICOB.MX nicht an großer Börse, LAR zu klein/ohne Gewinn). Gemeldet: 2698.HK, 1681.HK, 2096.HK, 1316.HK, JOYY.
   Ausgelassen: 9201.T, CPA (Fluglinien-/Sondereffekt-Muster, Gewinn-Wert 439 € bei Kurs 136 €), SPM.MI (Fusion mit Subsea7 zu Saipem7 steht an, Zahlen im Umbruch). Hype-Liste: 10 Aktien (neu ANT, AVGO, NVDA über AltIndex/Reddit, Benzinga, StockTitan; CHTR, PANW, AKAM entfernt wegen Höchstzahl 10). CNBC nicht abrufbar.
 - 11.12.2026 (Nachtschicht 3:41, Fr, ohne Agenten): keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, 944 ausgefallen, split_verdacht 58, abstand_verdacht 222, klein_verdacht 7, kuerzel_verdacht 1 (BNT.TO: kein Kurs seit 03.12., 5 Börsentage – Lauf 21:41 klären). Daten: 5168 alle mit Kurs (21:24 UTC), Grunddaten 10.12. 5:03 UTC, Kurse stündlich ohne Lücke. Keine Zahlen von Levins Aktien am Vorabend (AVGO war 09.12.).
