@@ -1,16 +1,16 @@
 {
- "stand": "2026-12-11T11:11:34+00:00",
+ "stand": "2026-12-12T11:32:32+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2404,
+   "ueber_grenze": 2426,
    "ohne_wechselkurs": 0,
-   "neu": 1
+   "neu": 5
   },
   "de": {
-   "gefunden": 2385,
-   "ueber_grenze": 802,
+   "gefunden": 2389,
+   "ueber_grenze": 811,
    "ohne_wechselkurs": 0
   },
   "gb": {
@@ -19,43 +19,44 @@
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 1004,
-   "ueber_grenze": 132,
+   "gefunden": 988,
+   "ueber_grenze": 136,
    "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 374,
+   "gefunden": 371,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 196,
-   "ueber_grenze": 77,
+   "gefunden": 195,
+   "ueber_grenze": 78,
    "ohne_wechselkurs": 0
   },
   "it": {
    "gefunden": 3000,
-   "ueber_grenze": 81,
+   "ueber_grenze": 83,
    "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 551,
+   "gefunden": 549,
    "ueber_grenze": 167,
    "ohne_wechselkurs": 0
   },
   "se": {
-   "gefunden": 2729,
-   "ueber_grenze": 169,
-   "ohne_wechselkurs": 1
+   "gefunden": 2568,
+   "ueber_grenze": 172,
+   "ohne_wechselkurs": 1,
+   "neu": 1
   },
   "dk": {
-   "gefunden": 590,
-   "ueber_grenze": 43,
+   "gefunden": 588,
+   "ueber_grenze": 46,
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 609,
-   "ueber_grenze": 63,
+   "gefunden": 598,
+   "ueber_grenze": 66,
    "ohne_wechselkurs": 0
   },
   "fi": {
@@ -64,69 +65,79 @@
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 191,
-   "ueber_grenze": 41,
+   "gefunden": 193,
+   "ueber_grenze": 43,
    "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 876,
+   "ueber_grenze": 881,
    "ohne_wechselkurs": 0
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 690,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ueber_grenze": 692,
+   "ohne_wechselkurs": 0
   },
   "ca": {
-   "gefunden": 2691,
-   "ueber_grenze": 262,
+   "gefunden": 2531,
+   "ueber_grenze": 267,
    "ohne_wechselkurs": 0
   },
   "au": {
-   "gefunden": 1907,
-   "ueber_grenze": 194,
+   "gefunden": 1888,
+   "ueber_grenze": 203,
    "ohne_wechselkurs": 0
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 556,
-   "ohne_wechselkurs": 1,
-   "neu": 2
+   "ueber_grenze": 557,
+   "ohne_wechselkurs": 1
   }
  },
  "neu": [
-  "SMDS",
-  "1377.T",
-  "9690.HK",
-  "7666.HK"
+  "TRLN",
+  "SYSR.ST",
+  "BBNX",
+  "FRNM",
+  "SWIM",
+  "INN"
  ],
  "financedatabase": 93899,
  "zweitlistings_aussortiert": 2,
- "kandidaten_gesamt": 4,
+ "kandidaten_gesamt": 6,
  "beispiele": [
   [
-   "SMDS",
-   "DS Smith plc",
-   2.2
+   "TRLN",
+   "Treeline Biosciences, Inc.",
+   1.9
   ],
   [
-   "1377.T",
-   "Sakata Seed Corporation",
+   "SYSR.ST",
+   "Systemair AB (publ)",
+   1.5
+  ],
+  [
+   "BBNX",
+   "Beta Bionics, Inc.",
    1.0
   ],
   [
-   "9690.HK",
-   "TUHU Car Inc.",
+   "FRNM",
+   "Freenome, Inc.",
    1.0
   ],
   [
-   "7666.HK",
-   "Metis TechBio Co., Ltd.",
+   "SWIM",
+   "Latham Group, Inc.",
+   1.0
+  ],
+  [
+   "INN",
+   "Summit Hotel Properties, Inc.",
    1.0
   ]
  ],
- "vorher": 5168,
- "nachher": 5172
+ "vorher": 5170,
+ "nachher": 5176
 }
