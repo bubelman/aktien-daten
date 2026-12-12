@@ -55,3 +55,5 @@ FII 06.12.2026 Fonds: Yahoo-Name „REX FANG & Innovation Growth & Income ETF“
 AES 10.12.2026 Übernahme durch GIP/EQT-Konsortium abgeschlossen, kein Kurs seit 04.12. (pv-tech.org/blackrock-led-consortium-completes-us10-7-billion-aes-acquisition/)
 ATH.TO 10.12.2026 Übernahme durch Cenovus abgeschlossen 03.12., kein Kurs seit 04.12. (worldoil.com/news/2026/12/4/cenovus-completes-athabasca-oil-acquisition-with-c-4-3-billion-in-cash-31-7-million-shares/)
 NG.TO 10.12.2026 Novagold: TSX-Börsengang beendet (Donlin-Übernahme, Wechsel an NYSE American), kein Kurs seit 04.12.; NG bleibt (investingnews.com/novagold-announces-expected-completion-date-for-donlin-gold-acquisition-nyse-listing-and-tsx-delisting/)
+SMDS 12.12.2026 DS Smith: Übernahme durch International Paper schon am 31.01.2025 abgeschlossen; Screener-Neuer ohne Umsatz, Schätzung, Kursziel (nasdaq.com/press-release/international-paper-completes-acquisition-ds-smith-2025-01-31)
+SPI.L 12.12.2026 Spire Healthcare: Übernahme (rund 1 Mrd. £) wird abgewickelt, Kurs fest bei 250p, kein neuer Kurs seit 07.12. (rttnews.com/3721046/settlement-process-for-spire-acquisition-begins.aspx)
