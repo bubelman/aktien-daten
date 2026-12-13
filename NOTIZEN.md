@@ -104,6 +104,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 13.12.2026 (Nachtschicht 21:41, So, ohne Agenten): A23 erledigt (31eb9bf): dashboard/index.html = Live-Seite v59 (102864 Zeichen, gleicher Hash; Chart, „Mehr Zahlen“, Kurs-Alarm drin). Keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, 950 ausgefallen, split_verdacht 57, abstand_verdacht 227, klein_verdacht 7, kuerzel_verdacht 0. Daten: 5175 alle mit Kurs (12.12. 20:49 UTC), Grunddaten 12.12. 4:31 UTC; Wochenende, keine Lücke. Screener 13.12.: 0 neue. Zahlen von Levins Aktien: keine bis 28.01. (SAP).
 - 12.12.2026 (Nachtschicht 21:41, Sa, ohne Agenten): keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, 951 ausgefallen, split_verdacht 57, abstand_verdacht 227, klein_verdacht 7, kuerzel_verdacht 1 (BNT.TO). Daten: 5176 alle mit Kurs (12.12. 11:42 UTC), Grunddaten 12.12. 4:31 UTC; Fr 11.12. Kurse stündlich ohne Lücke. Gesperrt: BNT.TO (Brookfield Wealth Solutions, Umbau mit Brookfield Corp., Handel ausgesetzt 03.12., NYSE-Delisting 14.12. laut Form 25; BN.TO hat weiter Kurse). Screener-Neue 12.12. (TRLN, SYSR.ST, BBNX, FRNM, SWIM, INN) haben Kurse; TRLN ohne Kursziel, BBNX/FRNM/INN Gewinn nicht positiv. Levins Aktien: keine Zahlen bis 19.12. (SAP 28.01., IFX 03.02., ENR 11.02., NVDA 24.02., AVGO 03.03.; ANT ohne Termin). A6, A21 warten auf Levin.
 - 12.12.2026 (Nachtschicht 3:41, Sa, ohne Agenten): keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, 949 ausgefallen, split_verdacht 59, abstand_verdacht 228, klein_verdacht 7. Daten: 5172 alle mit Kurs (11.12. 21:20 UTC), Grunddaten 11.12. 6:17 UTC, Kurse stündlich ohne Lücke. Gesperrt: SMDS (DS Smith, Übernahme durch International Paper schon 31.01.2025 – Screener-Neuer vom 11.12. ohne Umsatz/Schätzung), SPI.L (Spire Healthcare, Übernahme wird abgewickelt, Kurs fest 250p). BNT.TO weiter ohne Kurs seit 03.12. (Brookfield-Umbau, Delisting nicht belegt) – Lauf 21:41 klären. A15: Trefferquote Stand 11.12. hochgeladen (/_blob/90fc5035…, datasets/trefferquote v15). Lauf 21:41 am 11.12. hat keinen Eintrag hinterlassen. Keine Zahlen von Levins Aktien am Vorabend.
 - 11.12.2026 (Chat, Levin: „dann mach das alles“): Funktionen wie andere Aktien-Apps – alles nur Info, keine Punkte:
@@ -478,13 +479,6 @@ Erfolg: alle.json mindestens 30 % kleiner, alles sichtbar wie vorher. Muss die S
 prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/alle.json – dann dort behalten und nur den Dashboard-Datensatz trennen).
 **Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
-
-### A23 (13.12.2026, vom Chef): Kopie der Live-Seite sichern (Lauf 21:41, ohne Agent)
-Warum: Am 11.12. kam Seite v59 (Chart, „Mehr Zahlen“, Watchlist mit Kurs-Alarm). dashboard/index.html im Repo ist zuletzt vom 10.12. – bei „zurück“ von Levin
-oder einem kaputten Seiten-Update gäbe es keine passende Vorlage (Regeln für die Nachtschicht: Kopie vor Seitenänderung).
-Schritte: ArtifactData get collection "files", doc_id "index.html" (url Dashboard) mit out_dir lesen; Inhalt (Feld html bzw. Datei) unverändert als dashboard/index.html speichern;
-kurz prüfen, dass Chart/„Mehr Zahlen“/Watchlist-Formular darin vorkommen (grep); Commit „A23: Kopie Live-Seite v<Nr>“; pushen. Seite selbst nicht ändern.
-Erfolg: dashboard/index.html = Live-Seite (gleiche Länge, gleicher Hash).
 
 ### A24 (13.12.2026, vom Chef): Neue Felder vom 11.12. und IFX.DE gegenprüfen (Lauf 21:41, höchstens 1 Agent)
 Warum: Seit 11.12. zeigt die Detailansicht Dividende 5 J., Ausschüttungsquote, Ex-Tag, Leerverkäufe, Insider-/Institutionen-Anteil, Insider 6 Monate und Branchen-KGV –
