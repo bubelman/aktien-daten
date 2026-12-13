@@ -76,6 +76,14 @@
   .al-top-kurs { font-size: var(--cds-font-size-heading); }
   .al-top-ab { font-size: var(--cds-font-size-heading); font-weight: 600; }
   .al-top-meta { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: flex; flex-wrap: wrap; gap: 2px var(--cds-gap-sm); }
+  .wl-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-sm); align-items: end; margin-top: var(--cds-gap-sm); }
+  .wl-form label { display: grid; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .wl-form input { font: inherit; padding: var(--cds-pad-xs) var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: 8px; background: var(--color-bg); color: var(--color-fg); min-width: 0; }
+  .al-chart { width: 100%; height: auto; display: block; touch-action: pan-y; }
+  .al-chart text { font-size: 10px; fill: var(--color-fg-muted); }
+  .mz-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--cds-gap-xs) var(--cds-gap-md); font-size: var(--cds-font-size-body); }
+  .mz-grid > span:nth-child(odd) { color: var(--color-fg-muted); }
+  .mz-grid > span:nth-child(even) { text-align: right; font-variant-numeric: tabular-nums; }
   .wl-knopf { font: inherit; font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-sm); padding: var(--cds-pad-xs) var(--cds-pad-md); border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-bg); color: var(--color-fg); cursor: pointer; }
   .wl-knopf[aria-pressed="true"] { border-color: var(--color-ok); color: var(--color-ok); }
   .wl-knopf:disabled { opacity: .6; cursor: wait; }
@@ -84,6 +92,8 @@
   .wl-tab th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); }
   .wl-tab th:first-child, .wl-tab td:first-child { text-align: left; white-space: normal; }
   .wl-wrap { overflow-x: auto; }
+  .wl-sort { font: inherit; font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); background: none; border: 0; padding: 0; color: inherit; cursor: pointer; white-space: nowrap; }
+  .wl-sort:hover { color: var(--color-fg); }
   .wl-weg { font: inherit; font-size: var(--cds-font-size-caption); background: none; border: 0; color: var(--color-fg-muted); cursor: pointer; text-decoration: underline; }
   .al-chip { font-size: var(--cds-font-size-caption); padding: 1px var(--cds-pad-sm); border-radius: 999px; background: var(--color-bg); border: 1px solid var(--color-border-line); white-space: nowrap; }
   .al-range { display: block; width: 100%; height: 28px; }
@@ -203,7 +213,7 @@
 
 <div class="al">
   <header class="al-hero" id="kopf">
-    <h1 id="al-titel">Meine Aktien</h1>
+    <h1 id="al-titel" data-draw="titel">—</h1>
     <span class="al-stand">Stand <span class="al-ph" data-draw="stand" data-source="meine_ueberblick"></span></span>
   </header>
 
@@ -451,6 +461,18 @@
     <section class="al-card" id="watchlist-liste">
       <div data-draw="watchlist" data-source="watchlist alle"></div>
     </section>
+    <section class="al-card" id="watchlist-depot">
+      <h4>Kaufkurs und Kurs-Alarm eintragen</h4>
+      <p class="al-note">Wähle eine Aktie von deiner Watchlist. Mit Kaufkurs und Stückzahl siehst du oben deinen Gewinn oder Verlust. Beim Alarm schreibt dir der Aufpasser (um 9:13 und 23:13 Uhr), wenn der Kurs unter oder über deine Grenze geht. Leeres Feld = nichts eingetragen.</p>
+      <form class="wl-form" id="wl-form">
+        <label>Aktie <select class="dash-select" data-draw="wl-wahl" data-source="watchlist" aria-label="Aktie von der Watchlist"></select></label>
+        <label>Kaufkurs (€) <input type="number" step="any" min="0" name="kauf" inputmode="decimal"></label>
+        <label>Stück <input type="number" step="any" min="0" name="stueck" inputmode="decimal"></label>
+        <label>Alarm unter (€) <input type="number" step="any" min="0" name="unter" inputmode="decimal"></label>
+        <label>Alarm über (€) <input type="number" step="any" min="0" name="ueber" inputmode="decimal"></label>
+        <button type="submit" class="wl-knopf">Speichern</button>
+      </form>
+    </section>
   </section>
 
   <!-- ========== So wird gerechnet ========== -->
@@ -616,6 +638,72 @@
   };
 
   // ---------- Detailansicht (eine Spalte, nichts doppelt) ----------
+  // ---------- Kurs-Chart und „Mehr Zahlen“ (Levin, 11.12.2026) ----------
+  const kursChart = (r) => {
+    const s = el('section', 'al-d-sek');
+    const k = num(r.kurs_eur);
+    const v = r.wochen.map((x) => k * num(x) / 1000).filter((x) => !isNaN(x) && x > 0);
+    const ver = v.length ? (v[v.length - 1] / v[0] - 1) * 100 : NaN;
+    s.appendChild(el('h4', '', 'Kurs im letzten Jahr (' + fmtPct(ver) + ')'));
+    const W = 320, H = 120, unten = H - 16;
+    const farbe = ver >= 0 ? 'var(--color-ok)' : 'var(--color-bad)';
+    const x = d3.scaleLinear().domain([0, v.length - 1]).range([4, W - 4]);
+    const fm = num(r.fair_mitte_eur);
+    const ext = d3.extent(v);
+    const y = d3.scaleLinear().domain(ext).nice().range([unten, 8]);
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('class', 'al-chart').attr('role', 'img')
+      .attr('aria-label', 'Kursverlauf im letzten Jahr');
+    svg.append('path').attr('d', d3.area().x((_, i) => x(i)).y0(unten).y1((p) => y(p))(v)).attr('fill', farbe).attr('opacity', 0.12);
+    svg.append('path').attr('d', d3.line().x((_, i) => x(i)).y((p) => y(p))(v)).attr('fill', 'none').attr('stroke', farbe).attr('stroke-width', 1.6);
+    if (fm > 0 && fm >= y.domain()[0] && fm <= y.domain()[1]) {
+      svg.append('line').attr('x1', 4).attr('x2', W - 4).attr('y1', y(fm)).attr('y2', y(fm)).attr('stroke', 'var(--color-fg-muted)').attr('stroke-dasharray', '3 3');
+      svg.append('text').attr('x', 6).attr('y', y(fm) - 3).text('faire Mitte');
+    }
+    svg.append('text').attr('x', 4).attr('y', H - 3).text('vor 1 Jahr');
+    svg.append('text').attr('x', W - 4).attr('y', H - 3).attr('text-anchor', 'end').text('heute');
+    const punkt = svg.append('circle').attr('r', 3).attr('fill', farbe).attr('opacity', 0);
+    const tip = svg.append('text').attr('y', 12).attr('opacity', 0);
+    svg.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', unten).attr('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [mx] = d3.pointer(ev);
+        const i = Math.max(0, Math.min(v.length - 1, Math.round(x.invert(mx))));
+        const wo = v.length - 1 - i;
+        punkt.attr('cx', x(i)).attr('cy', y(v[i])).attr('opacity', 1);
+        tip.attr('x', Math.min(W - 4, Math.max(4, x(i)))).attr('text-anchor', x(i) > W / 2 ? 'end' : 'start').attr('opacity', 1)
+          .text(fmtKurs(v[i]) + (wo ? ' · vor ' + wo + ' Wo.' : ' · heute'));
+      })
+      .on('pointerleave', () => { punkt.attr('opacity', 0); tip.attr('opacity', 0); });
+    const box = svg.node();
+    box.dataset.field = 'wochen';
+    box.dataset.where = `ticker=${encodeURIComponent(r.ticker)}`;
+    s.appendChild(box);
+    s.appendChild(el('p', 'al-note', 'Wochenkurse in Euro (heutiger Wechselkurs). Gestrichelt: faire Mitte heute.'));
+    return s;
+  };
+  const mehrZahlen = (r, mark) => {
+    const z = [];
+    const n1 = (v, d = 1) => fmtNum(num(v), d);
+    if (num(r.kgv) > 0) z.push(['KGV · Branche im Schnitt', n1(r.kgv) + (num(r.kgv_branche) > 0 ? ' · ' + n1(r.kgv_branche) : ''), 'kgv']);
+    if (r.dividende_pct != null) z.push(['Dividende', n1(r.dividende_pct) + ' %' + (r.dividende_5j_pct != null ? ' (5 J.: ' + n1(r.dividende_5j_pct) + ' %)' : ''), 'dividende_pct']);
+    if (r.ausschuettung_pct != null) z.push(['Ausgeschüttet vom Gewinn', n1(r.ausschuettung_pct, 0) + ' %', 'ausschuettung_pct']);
+    if (r.ex_dividende) z.push(['Letzter/nächster Ex-Tag', fmtDatum(r.ex_dividende), 'ex_dividende']);
+    const ins = r.insider_netto_6m;
+    if (ins && ins.netto_pct != null) {
+      const np = num(ins.netto_pct);
+      z.push(['Insider 6 Monate (netto)', (np > 0 ? 'gekauft ' : np < 0 ? 'verkauft ' : '') + fmtNum(Math.abs(np), 2) + ' % der Aktien', 'insider_netto_6m']);
+    }
+    if (r.insider_pct != null) z.push(['Insider halten', n1(r.insider_pct) + ' %', 'insider_pct']);
+    if (r.institutionen_pct != null) z.push(['Fonds und Banken halten', n1(r.institutionen_pct, 0) + ' %', 'institutionen_pct']);
+    if (r.leerverkauf_pct != null) z.push(['Leerverkäufe (Wetten auf fallende Kurse)', n1(r.leerverkauf_pct) + ' % der freien Aktien', 'leerverkauf_pct']);
+    if (!z.length) return null;
+    const s = el('section', 'al-d-sek');
+    s.appendChild(el('h4', '', 'Mehr Zahlen (nur Info, keine Punkte)'));
+    const g = el('div', 'mz-grid');
+    for (const [a, b, f] of z) g.append(el('span', '', a), mark(el('span', '', b), f));
+    s.appendChild(g);
+    return s;
+  };
+
   const zeigeDetail = (box, r) => {
     const w = `ticker=${encodeURIComponent(r.ticker)}`;
     const mark = (e, f) => { e.dataset.field = f; e.dataset.where = w; return e; };
@@ -645,6 +733,11 @@
     lbl.append(mark(el('span', '', 'fair ab ' + fmtKurs(num(r.fair_lo_eur))), 'fair_lo_eur'), mark(el('span', '', 'Mitte ' + fmtKurs(num(r.fair_mitte_eur))), 'fair_mitte_eur'), mark(el('span', '', 'bis ' + fmtKurs(num(r.fair_hi_eur))), 'fair_hi_eur'));
     kz.append(kurs, sp, lbl, el('p', 'al-note', 'Faire Spanne (grün), Strich = faire Mitte, Punkt = Kurs.'));
     d.appendChild(kz);
+
+    // 3b. Kurs-Chart (1 Jahr) und mehr Zahlen – Levin, 11.12.2026, nur Info, keine Punkte
+    if (Array.isArray(r.wochen) && r.wochen.length >= 5 && num(r.kurs_eur) > 0) d.appendChild(kursChart(r));
+    const mz = mehrZahlen(r, mark);
+    if (mz) d.appendChild(mz);
 
     // 4./5. Texte
     for (const [titel, f] of [['Warum diese Bewertung', 'warum'], ['Finanzielle Lage', 'finanzen']]) {
@@ -763,12 +856,15 @@
 
   // ---------- Reiter ----------
   const TITEL = {meine: 'Meine Aktien', alle: 'Alle Aktien', watchlist: 'Watchlist', methode: 'So wird gerechnet'};
+  let aktiverReiter = 'meine';
   const zeigeReiter = (name, link) => {
     document.querySelectorAll('.al-tabs [data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === name)));
     document.querySelectorAll('[data-panel]').forEach((p) => { if (p.dataset.panel === name) p.removeAttribute('hidden'); else p.setAttribute('hidden', ''); });
-    const t = document.getElementById('al-titel'); if (t) t.textContent = TITEL[name] || 'Aktien-Liste';
+    aktiverReiter = name;
+    dash.draw('titel');
     if (link) dash.setLink(name);
   };
+  dash.draw('titel', (h) => { h.textContent = TITEL[aktiverReiter] || 'Aktien-Liste'; });
   document.querySelectorAll('.al-tabs [data-tab]').forEach((b) => b.addEventListener('click', () => zeigeReiter(b.dataset.tab, true)));
   {
     const h = location.hash.slice(1);
@@ -1075,12 +1171,46 @@
     if (r) zeigeDetail(box, r);
   });
 
+  // ---------- Kaufkurs und Kurs-Alarm (Levin, 11.12.2026) ----------
+  let wlWahl = '';
+  const wlFeld = (n) => { const f = document.querySelector('#wl-form'); return f ? f.elements[n] : null; };
+  const wlFormFuellen = (t) => {
+    const f = document.querySelector('#wl-form');
+    if (!f || f.contains(document.activeElement) && document.activeElement.tagName === 'INPUT') return;
+    const w = wlRows().find((x) => x.ticker === t) || {};
+    for (const [n, k] of [['kauf', 'kaufkurs_eur'], ['stueck', 'stueck'], ['unter', 'alarm_unter_eur'], ['ueber', 'alarm_ueber_eur']]) {
+      const e = wlFeld(n); if (e) e.value = w[k] == null ? '' : String(w[k]);
+    }
+  };
+  dash.draw('wl-wahl', (sel) => {
+    const rows = wlRows();
+    const vorher = wlWahl || sel.value;
+    sel.replaceChildren(new Option(rows.length ? 'Aktie wählen' : 'Erst eine Aktie merken', ''), ...rows.map((w) => new Option((w.aktie || w.ticker) + ' (' + w.ticker + ')', w.ticker)));
+    sel.value = rows.some((w) => w.ticker === vorher) ? vorher : '';
+    sel.onchange = () => { wlWahl = sel.value; wlFormFuellen(sel.value); };
+  });
+  document.querySelectorAll('#wl-form').forEach((f) => f.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const sel = f.querySelector('select');
+    const t = sel ? sel.value : '';
+    const w = wlRows().find((x) => x.ticker === t);
+    if (!w) return;
+    const z = (n) => { const e = f.elements[n]; const v = e ? String(e.value).trim().replace(',', '.') : ''; const x = v === '' ? null : wlZahl(v); return x != null && x > 0 ? x : null; };
+    const row = Object.assign({}, w, {kaufkurs_eur: z('kauf'), stueck: z('stueck'), alarm_unter_eur: z('unter'), alarm_ueber_eur: z('ueber'), alarm_gemeldet: null});
+    delete row.id;
+    const b = f.querySelector('button[type="submit"]');
+    if (b) b.disabled = true;
+    await wlSchreiben(t, row);
+    if (b) b.disabled = false;
+  }));
+
   // ---------- Watchlist-Reiter ----------
+  const wlSort = {key: 'gemerkt', dir: -1};
   dash.draw('watchlist', (box) => {
     box.replaceChildren();
     const g = daten('watchlist');
     if (g.status !== 'ok') { box.appendChild(el('p', 'al-note', g.status === 'loading' ? 'Lade …' : 'Die Watchlist ist gerade nicht erreichbar.')); return; }
-    const rows = wlRows().sort((a, b) => String(b.gemerkt_am || '').localeCompare(String(a.gemerkt_am || '')));
+    const rows = wlRows();
     if (!rows.length) { box.appendChild(el('p', 'al-note', 'Noch keine Aktie gemerkt. Öffne bei „Meine Aktien“ oder „Alle Aktien“ die Details einer Aktie und drück „👁 Auf die Watchlist“.')); return; }
     const a = daten('alle');
     const jetzt = new Map((a.status === 'ok' && Array.isArray(a.data) ? a.data : []).map((x) => [x.ticker, x]));
@@ -1090,14 +1220,38 @@
     const t = el('table', 'wl-tab');
     t.dataset.source = 'watchlist';
     t.dataset.rowKey = 'ticker';
-    const kopf = el('tr');
-    ['Aktie', 'Gemerkt am', 'Kurs damals', 'Kurs jetzt', 'Veränderung', 'Punkte', 'Feinwert', ''].forEach((h) => kopf.appendChild(el('th', '', h)));
-    const th = el('thead'); th.appendChild(kopf); t.appendChild(th);
-    const tb = el('tbody');
-    for (const w of rows) {
+    const liste = rows.map((w) => {
       const n = jetzt.get(w.ticker);
       const kAlt = num(w.kurs_eur), kNeu = n ? num(n.kurs_eur) : NaN;
       const veraend = !isNaN(kAlt) && kAlt > 0 && !isNaN(kNeu) ? (kNeu / kAlt - 1) * 100 : NaN;
+      const kauf = num(w.kaufkurs_eur), st = num(w.stueck);
+      const gw = kauf > 0 && !isNaN(kNeu) ? (kNeu / kauf - 1) * 100 : NaN;
+      return {w, n, kAlt, kNeu, veraend, kauf, st, gw, sk: {aktie: String(w.aktie || w.ticker), gemerkt: String(w.gemerkt_am || ''), kurs_alt: kAlt, kurs_neu: kNeu, veraend, punkte: n ? num(n.punkte) : NaN, feinwert: n ? num(n.feinwert) : NaN, gewinn: gw}};
+    });
+    liste.sort((x, y) => {
+      const a = x.sk[wlSort.key], b = y.sk[wlSort.key];
+      if (typeof a === 'string') return wlSort.dir * a.localeCompare(b, 'de');
+      if (isNaN(a) && isNaN(b)) return 0;
+      if (isNaN(a)) return 1;
+      if (isNaN(b)) return -1;
+      return wlSort.dir * (a - b);
+    });
+    const kopf = el('tr');
+    [['Aktie', 'aktie'], ['Gemerkt am', 'gemerkt'], ['Kurs damals', 'kurs_alt'], ['Kurs jetzt', 'kurs_neu'], ['Veränderung', 'veraend'], ['Punkte', 'punkte'], ['Feinwert', 'feinwert'], ['Mein Gewinn', 'gewinn'], ['Alarm', ''], ['', '']].forEach(([h, k]) => {
+      const c = el('th');
+      if (k) {
+        const aktiv = wlSort.key === k;
+        const b = el('button', 'wl-sort', h + (aktiv ? (wlSort.dir > 0 ? ' ▲' : ' ▼') : ''));
+        b.type = 'button';
+        c.setAttribute('aria-sort', aktiv ? (wlSort.dir > 0 ? 'ascending' : 'descending') : 'none');
+        b.addEventListener('click', () => { if (wlSort.key === k) wlSort.dir = -wlSort.dir; else { wlSort.key = k; wlSort.dir = k === 'aktie' ? 1 : -1; } dash.draw('watchlist'); });
+        c.appendChild(b);
+      }
+      kopf.appendChild(c);
+    });
+    const th = el('thead'); th.appendChild(kopf); t.appendChild(th);
+    const tb = el('tbody');
+    for (const {w, n, kAlt, kNeu, veraend, kauf, st, gw} of liste) {
       const tr = el('tr'); tr.dataset.key = w.ticker;
       const c1 = el('td'); c1.append(el('b', '', w.aktie || w.ticker), el('div', 'al-top-sub', w.ticker)); tr.appendChild(c1);
       tr.appendChild(el('td', '', datum(w.gemerkt_am)));
@@ -1106,13 +1260,20 @@
       tr.appendChild(el('td', cls(veraend), fmtPct1(veraend)));
       tr.appendChild(el('td', '', pfeil(num(w.punkte), n ? num(n.punkte) : NaN, 0)));
       tr.appendChild(el('td', '', pfeil(num(w.feinwert), n ? num(n.feinwert) : NaN, 1)));
+      const gt = el('td', cls(gw));
+      if (isNaN(gw)) gt.textContent = '–';
+      else { gt.append(el('div', '', fmtPct1(gw))); if (st > 0) gt.append(el('div', 'al-top-sub', (kNeu - kauf >= 0 ? '+' : '−') + fmtKurs(Math.abs((kNeu - kauf) * st)))); }
+      tr.appendChild(gt);
+      const au = num(w.alarm_unter_eur), ao = num(w.alarm_ueber_eur);
+      const at = [au > 0 ? 'unter ' + fmtKurs(au) : '', ao > 0 ? 'über ' + fmtKurs(ao) : ''].filter(Boolean).join(' · ');
+      tr.appendChild(el('td', '', at ? '🔔 ' + at : '–'));
       const c8 = el('td'); const weg = el('button', 'wl-weg', 'entfernen'); weg.type = 'button';
       weg.addEventListener('click', async () => { weg.disabled = true; weg.textContent = '…'; const ok = await wlSchreiben(w.ticker, null); if (!ok) { weg.disabled = false; weg.textContent = 'entfernen'; } });
       c8.appendChild(weg); tr.appendChild(c8);
       tb.appendChild(tr);
     }
     t.appendChild(tb); wrap.appendChild(t); box.appendChild(wrap);
-    box.appendChild(el('p', 'al-note', 'Veränderung = Kurs jetzt im Vergleich zum Kurs beim Merken. Alle Zahlen aus dem Bewertungsprogramm. Keine Kauf- oder Verkaufsempfehlung.'));
+    box.appendChild(el('p', 'al-note', 'Klick auf eine Spaltenüberschrift sortiert, nochmal klicken dreht die Reihenfolge um. Veränderung = Kurs jetzt im Vergleich zum Kurs beim Merken. Alle Zahlen aus dem Bewertungsprogramm. Keine Kauf- oder Verkaufsempfehlung.'));
   });
 
   // ---------- Trefferquote ----------
