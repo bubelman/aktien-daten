@@ -479,14 +479,37 @@ prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/all
 **Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
 
+### A23 (13.12.2026, vom Chef): Kopie der Live-Seite sichern (Lauf 21:41, ohne Agent)
+Warum: Am 11.12. kam Seite v59 (Chart, „Mehr Zahlen“, Watchlist mit Kurs-Alarm). dashboard/index.html im Repo ist zuletzt vom 10.12. – bei „zurück“ von Levin
+oder einem kaputten Seiten-Update gäbe es keine passende Vorlage (Regeln für die Nachtschicht: Kopie vor Seitenänderung).
+Schritte: ArtifactData get collection "files", doc_id "index.html" (url Dashboard) mit out_dir lesen; Inhalt (Feld html bzw. Datei) unverändert als dashboard/index.html speichern;
+kurz prüfen, dass Chart/„Mehr Zahlen“/Watchlist-Formular darin vorkommen (grep); Commit „A23: Kopie Live-Seite v<Nr>“; pushen. Seite selbst nicht ändern.
+Erfolg: dashboard/index.html = Live-Seite (gleiche Länge, gleicher Hash).
+
+### A24 (13.12.2026, vom Chef): Neue Felder vom 11.12. und IFX.DE gegenprüfen (Lauf 21:41, höchstens 1 Agent)
+Warum: Seit 11.12. zeigt die Detailansicht Dividende 5 J., Ausschüttungsquote, Ex-Tag, Leerverkäufe, Insider-/Institutionen-Anteil, Insider 6 Monate und Branchen-KGV –
+noch nie mit einer zweiten Quelle geprüft (Levin: „nicht halluzinieren“). Gegenprüfung IFX.DE ist seit 26.11. offen.
+Schritte: 1. Mit Python für Levins 6 Aktien (config/meine) und 4 zufällige bewertete US-Aktien die Felder aus neu/alle.json holen.
+2. Je Aktie 2–3 Felder mit einer zweiten Quelle vergleichen (stockanalysis.com, marketscreener, finanzen.net; Insider USA: secform4/openinsider oder Twelve Data), mit Link.
+3. Plausibilität für alle: leerverkauf_pct 0–60, ausschuettung_pct −50–500, insider/institutionen 0–100, kgv_branche > 0; Ausreißer zählen und nennen.
+4. IFX.DE: Kursziel-Mittel und Gewinn +1y gegen marketscreener (wie 26.11.) → Abschnitt „Gegenprüfung“.
+5. Ergebnis in „Gegenprüfung“ eintragen. Echte Fehler im Abruf (z. B. falsche Einheit, Bruch statt %) mit Test beheben (alle alten Felder/Punkte gleich) – keine Punkte-Regeln ändern.
+Erfolg: je Feld „passt“/„weicht ab um X %“ mit Quelle; Fehler behoben oder als Grenze notiert.
+
 ## Chef – Plan
-### 09.12.2026 (Mi) – heute Nacht, keine neuen Aufträge
-Lage: 5165 Aktien, alle mit Kurs (19:26 UTC), Grunddaten 09.12. 6:46 UTC, 4224 bewertet, Fehlercode 0, pruefung leer. Alle Aufgaben zuletzt SUCCEEDED, Dashboard-Daten 13:40,
-Trefferquote Stand 08.12. hochgeladen. Nachtschicht 3:41 nur 2 Min. (Budget 4 % hält). Scout-Ausschlüsse (RRL.AX, 9201.T, HRMY, EZJ.L, AF.PA) stehen alle in abstand_verdacht
-und haben schon den Haken „Sondereffekt möglich“ (32 von 303 Top-Kandidaten mit ≥ 5 Punkten) → Lösung bleibt der Deckel-Vorschlag (wartet auf Levin).
-1. Lauf 21:41: kein offener Auftrag machbar (A6, A21 warten auf Levin; A15 läuft 3:41). Darum nur Prüfen + Gegenprüfung IFX.DE (zuletzt 26.11.). Nichts erfinden.
-2. Lauf 3:41 (Do 10.12.): Zahlen-Check AVGO (Zahlen heute abends), 1 Agent erlaubt. NVDA 10-Q (Frist 09.12.): eingereicht oder nicht? Kurz nennen.
-Offen bei Levin (So gefragt, nicht wiederholen): Deckel faire Mitte, A6 Aufgaben-Texte, A21 Teil 2 (neuer Datensatz). A14 wartet.
+### 13.12.2026 (So) – Plan für die nächsten 1–2 Wochen
+Lage: 5175 Aktien im Programm (alle mit Kurs, Stand 12.12. 20:49 UTC), 4224 bewertet, 950 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 0.
+Woche: +30 Kürzel (Screener), 6 gesperrt (AES, ATH.TO, NG.TO, SPI.L, BNT.TO, FII; dazu SMDS), +11 bewertet. Alle Aufgaben zuletzt SUCCEEDED, Dashboard-Daten 11.12. 21:34 (Wochenende ok).
+Gut: Übernahmen/Delistings schnell gesperrt, Trefferquote täglich hochgeladen (A15), neue App-Funktionen 11.12. (Chart, Dividende, Insider usw.) laufen: wochen bei 4218, insider_netto_6m erst 557 von 1862 US (600 je Woche, füllt sich).
+Schwach: alle.json wuchs durch die Chart-Daten von 6,45 auf 8,16 MB (+26 %, A21 Teil 2 wartet auf Levin); Kopie dashboard/index.html ist älter als Live-Seite v59;
+Gegenprüfung IFX.DE seit 26.11. offen (Plan 09.12. nicht erledigt).
+Trefferquote (3 echte Wochen): 7–10 Punkte 3 von 3 besser als alle (+6,0/+4,8; +3,9/+1,6; −1,4/−2,1 %), Top ja 0 von 3 besser als nein → noch ohne Aussage.
+1. A23 Kopie der Live-Seite sichern (Lauf Mo 14.12. 21:41).
+2. A24 Neue Felder vom 11.12. gegenprüfen + IFX.DE (Lauf Di 15.12. 21:41).
+3. Laufend: BNT.TO-Delisting 14.12. (gesperrt), A15 (3:41). Keine Zahlen von Levins Aktien bis 28.01. (SAP).
+An Levin gefragt (13.12.): (1) A21 Teil 2 jetzt inkl. Chart-Daten auslagern (braucht Text-Änderung „Meine Aktien aktualisieren“), (2) Zweig vorschlag/zykliker-und-mitte übernehmen.
+Stand früherer Chef-Aufträge: A21 Teil 1 erledigt, Teil 2 blockiert; A22 erledigt; A6/A14 warten auf Levin.
+### 09.12.2026 (Mi): keine neuen Aufträge; Nacht: Prüfen, Gegenprüfung IFX.DE (nicht erledigt), AVGO-Zahlen-Check 10.12. 3:41 (erledigt).
 ### 06.12.2026 (So) – Plan für die nächsten 1–2 Wochen
 Lage: 5151 Aktien im Programm (alle mit Kurs), 4213 bewertet, 937 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 1 (FII, Fonds). Woche: +604 Aktien
 (4547 → 5151), +380 bewertet (3833 → 4213), 21 Kürzel gesperrt (Übernahmen, Fonds, WZR.AX). Screener ist durch (nur noch einzelne Neue).
