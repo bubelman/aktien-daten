@@ -104,6 +104,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 14.12.2026 (Nachtschicht 21:41, Mo, 1 Hilfs-Agent): A24 erledigt (Gegenprüfung neue Felder + IFX.DE, siehe „Gegenprüfung“): keine Einheitenfehler; Grenze Insider „gekauft“ = Zuteilungen. Keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, 955 ausgefallen, split_verdacht 57, abstand_verdacht 223, klein_verdacht 7, kuerzel_verdacht 0. Daten: 5180 alle mit Kurs (14.12. 20:19 UTC), Grunddaten 14.12. 6:56 UTC, Kurse stündlich ohne Lücke. Screener-Neue 14.12. (2866.HK, 0977.HK, 8956.T, 7476.T, 0600.HK) haben Kurse; 7476.T bewertet, andere ohne Kursziel/Schätzung. Zahlen von Levins Aktien: keine bis 28.01. (SAP).
 - 14.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 7.–11.12. alle schon in tickers.txt; VLRS zu klein, ca. 0,9 Mrd. €, ohne Gewinn). Gemeldet: 2276.HK, BGL.AX, 2142.HK, 6814.T, 2507.HK.
   Ausgelassen: 9201.T (Fluglinien-Muster), 1801.HK (2. Gesundheit nach Sektor-Grenze). Hype-Liste: 6 Aktien (neu VKTX, UAL, SPCX; erneuert ANT, AVGO, NVDA; Einträge 10.12. entfernt). Markt: S&P 500 −3,2 % in der Woche.
 - 13.12.2026 (Nachtschicht 21:41, So, ohne Agenten): A23 erledigt (31eb9bf): dashboard/index.html = Live-Seite v59 (102864 Zeichen, gleicher Hash; Chart, „Mehr Zahlen“, Kurs-Alarm drin). Keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, 950 ausgefallen, split_verdacht 57, abstand_verdacht 227, klein_verdacht 7, kuerzel_verdacht 0. Daten: 5175 alle mit Kurs (12.12. 20:49 UTC), Grunddaten 12.12. 4:31 UTC; Wochenende, keine Lücke. Screener 13.12.: 0 neue. Zahlen von Levins Aktien: keine bis 28.01. (SAP).
@@ -439,6 +440,17 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   0525.HK (marketscreener.com/quote/stock/GUANGSHEN-RAILWAY-COMPANY-6499376/), 9911.HK (Yahoo meldet USD als Berichtswährung; uk.marketscreener.com/quote/stock/NEWBORN-TOWN-INC-103501720/).
   WGX.AX: Yahoo eps_0y/+1y (0,448/0,547 AUD) wohl noch nicht ins nächste GJ weitergerollt (forwardEps 0,778 ≈ stockanalysis FY28 0,80) → Programm rechnet vorsichtig; RRL.AX ähnlich.
   SDE.TO: +1y 1,49 vs 1,04 CAD (nur 2 Analysten, andere Auswahl).
+- A24 (14.12.2026, Nachtschicht, 1 Hilfs-Agent): neue Felder vom 11.12. gegen 2. Quelle. **Passt:** Dividende (AVGO 0,8/0,82 %, KKR 0,9/0,90 %, SAP 1,5/1,51 % GJ-Tabelle),
+  Ausschüttungsquote (AVGO 32/30,9 %, NVDA 6/6,6 %, SAP 36/36 %, SBRA 444/459 % – echt so hoch), Ex-Tag (AVGO 21.12., NVDA 02.12., KKR 19.11., SAP 05.05. – alle gleich),
+  Leerverkauf (AVGO 1,3/1,28 %, KKR 1,9/1,89 %, NVDA 1,4/1,30 %), Insider-Anteil KKR 23,2/23,1 %, NVDA 4,1/3,9 %, Institutionen NVDA 72/70,7 %, Insider-Verkäufe 6 M NVDA 5,21/5,26 Mio, KKR 10 000/10 000.
+  Quellen: stockanalysis.com/stocks/{avgo,NVDA,KKR,sbra}/statistics/, simplywall.st/stocks/us/software/nyse-sap/sap/dividend, marketchameleon.com/Overview/NVDA/Dividends/,
+  earningswhispers.com/whales/NVDA/insiders?days=180, massive.com/quote/kkr/insider-trading.md. Keine Einheitenfehler, kein falsches Jahr.
+  **Weicht ab:** AVGO Insider-Anteil 2,0 / 1,09 % (Quellen zählen Insider anders). SBRA Leerverkauf 12,0 / 7,71 % (Quelle vom Sept., nicht entscheidbar).
+  **Grenze:** Insider „gekauft“ 6 M (NVDA 2,64 Mio, KKR 993 415) sind laut Quellen keine Börsenkäufe (0 Käufe), sondern Zuteilungen/Ausübungen – Yahoo zählt sie mit; Verkäufe stimmen.
+  Institutionen über 100 %: 648 Aktien (max 137 %); stockanalysis zeigt bei SBRA auch 103,9 % → Doppelzählung bei den Quellen, kein Abruffehler. Plausibilität sonst: leerverkauf über 60 % nur VG (71,4 %); ausschuettung, insider, kgv_branche ohne Ausreißer.
+- IFX.DE: 14.12.2026 – Kursziel-Mittel 79,48 € = marketscreener 79,48 € (25 Analysten, 50–124) → passt genau
+  (marketscreener.com/quote/stock/INFINEON-TECHNOLOGIES-AG-436299/consensus/). Gewinn +1y (GJ 2028) Yahoo 3,89 € / marketscreener 3,31 € (Kopie 02.10.), GJ 2027 2,86 / 2,42 €:
+  beide Jahre +18 %, also gleiche Periode, aber Yahoo „bereinigt“ höher (bekannte Grenze, siehe oben). Kein Abruffehler.
 
 ## Offene Aufträge von Levin (die Nachtschicht erledigt sie zuerst, danach ins Protokoll verschieben)
 
@@ -481,16 +493,6 @@ Erfolg: alle.json mindestens 30 % kleiner, alles sichtbar wie vorher. Muss die S
 prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/alle.json – dann dort behalten und nur den Dashboard-Datensatz trennen).
 **Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
-
-### A24 (13.12.2026, vom Chef): Neue Felder vom 11.12. und IFX.DE gegenprüfen (Lauf 21:41, höchstens 1 Agent)
-Warum: Seit 11.12. zeigt die Detailansicht Dividende 5 J., Ausschüttungsquote, Ex-Tag, Leerverkäufe, Insider-/Institutionen-Anteil, Insider 6 Monate und Branchen-KGV –
-noch nie mit einer zweiten Quelle geprüft (Levin: „nicht halluzinieren“). Gegenprüfung IFX.DE ist seit 26.11. offen.
-Schritte: 1. Mit Python für Levins 6 Aktien (config/meine) und 4 zufällige bewertete US-Aktien die Felder aus neu/alle.json holen.
-2. Je Aktie 2–3 Felder mit einer zweiten Quelle vergleichen (stockanalysis.com, marketscreener, finanzen.net; Insider USA: secform4/openinsider oder Twelve Data), mit Link.
-3. Plausibilität für alle: leerverkauf_pct 0–60, ausschuettung_pct −50–500, insider/institutionen 0–100, kgv_branche > 0; Ausreißer zählen und nennen.
-4. IFX.DE: Kursziel-Mittel und Gewinn +1y gegen marketscreener (wie 26.11.) → Abschnitt „Gegenprüfung“.
-5. Ergebnis in „Gegenprüfung“ eintragen. Echte Fehler im Abruf (z. B. falsche Einheit, Bruch statt %) mit Test beheben (alle alten Felder/Punkte gleich) – keine Punkte-Regeln ändern.
-Erfolg: je Feld „passt“/„weicht ab um X %“ mit Quelle; Fehler behoben oder als Grenze notiert.
 
 ## Chef – Plan
 ### 13.12.2026 (So) – Plan für die nächsten 1–2 Wochen
@@ -538,6 +540,7 @@ Frühere Pläne kurz: 22.11. A11–A14, A7 erledigt; 25.11. A13 Rest, A15; 29.11
   zweites Merkmal (z. B. finanz_waehrung CNY bei H-Aktien und Firmen mit Sitz in China). Nacht 3 (01.12.): Merkmal „forwardEps = Schätzung +1y“ taugt NICHT
   (meist Kurswährung, auch bei .TO mit USD-Bericht). Fehlerquote ~10 % (3 von ~29), Fehler macht die Bewertung eher zu schlecht, nicht zu gut. Ohne neue Idee so lassen.
 - Noch „Währung unklar“: SHC.L, ABB.ST, EQT.ST, HEXA-B.ST (forwardEps passt zu keiner Umrechnung, Abweichung 25–60 %).
+- Insider „gekauft“ 6 Monate (Yahoo) enthält Zuteilungen und Optionsausübungen, keine reinen Börsenkäufe (A24, 14.12.). Institutionen-Anteil kann über 100 % liegen (Doppelzählung).
 - Ideen: Rückblick-Test der Trend-Regeln mit Kursdaten; Kurs-Gegenprüfung mit Twelve Data; Hinweis, wenn
   Analystenschätzung deutlich über dem Firmenausblick liegt.
 
