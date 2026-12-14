@@ -1,103 +1,66 @@
 {
- "stand": "2026-12-11T12:20:00+01:00",
+ "stand": "2026-12-14T12:10:00+01:00",
  "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
  "aktien": {
-  "MBX": {
-   "grund": "+64 % am 9.12. nach guten ersten Studiendaten zum monatlichen Abnehmmittel MBX 4291 (bis 10,6 % weniger Gewicht nach 12 Wochen); +49 % in einem Monat.",
+  "VKTX": {
+   "grund": "+16 % am 10.12. und rund +31 % in zwei Tagen, weil über eine Übernahme durch AbbVie spekuliert wird (nicht bestätigt); Abnehmmittel VK2735.",
    "quellen": [
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
-    "https://www.bioworld.com/articles/731031-mbx-highlights-early-data-for-monthly-obesity-drug-mbx-4291"
-   ],
-   "datum": "2026-12-10",
-   "staerke": 3,
-   "von": "Aktien-Scout"
-  },
-  "AVAV": {
-   "grund": "+34 % am 9.12. nach Rekordumsatz (+16 %) und höherem Ausblick für alle Kennzahlen; Drohnen und Rüstung gefragt.",
-   "quellen": [
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
-    "https://stocktwits.com/news-articles/markets/equity/avav-stock-rebounds-after-hours-on-record-sales-and-1-5-b-backlog-ceo-says-fy-27-off-to-a-strong-start/cZt7K4YRJCR"
-   ],
-   "datum": "2026-12-10",
-   "staerke": 3,
-   "von": "Aktien-Scout"
-  },
-  "CHWY": {
-   "grund": "+28 % am 9.12., weil der Umsatz im Quartal (+8,3 %) über der eigenen Prognose lag.",
-   "quellen": [
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
-   ],
-   "datum": "2026-12-10",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "NAVN": {
-   "grund": "+18 % am 9.12. nach 40 % mehr Umsatz und höherem Ausblick; +30 % in einem Monat.",
-   "quellen": [
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
-   ],
-   "datum": "2026-12-10",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "RBLX": {
-   "grund": "+8 % am 7.12. nach Hochstufung durch BofA auf Kaufen (Ziel 80 $ statt 48 $); +36 % in einem Monat.",
-   "quellen": [
-    "https://unusualwhales.com/news/roblox-stock-bofa-upgrade-buy-ai-game-tools-2026-12-07",
-    "https://www.tikr.com/blog/roblox-just-gained-35-in-a-month-while-the-nasdaq-fell-take-profits-or-buy-more"
-   ],
-   "datum": "2026-12-10",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "NTSK": {
-   "grund": "+30 % am 3.12. nach besseren Zahlen (Umsatz +27 %) und höherem Ausblick; +53 % in einem Monat.",
-   "quellen": [
-    "https://www.tikr.com/blog/netskope-soars-30-on-beat-and-raise-quarter-ceo-says-its-right-at-the-epicenter"
-   ],
-   "datum": "2026-12-10",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "MOD": {
-   "grund": "+23 % am 9.12.: Samsung kauft Modexus für 267,35 $ je Aktie in bar; +136 % in einem Monat.",
-   "quellen": [
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
-    "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ",
-    "https://raspberrytrades.com/stock-market-today"
-   ],
-   "datum": "2026-12-10",
-   "staerke": 3,
-   "von": "Aktien-Scout"
-  },
-  "ANT": {
-   "grund": "Auf Reddit (r/wallstreetbets) am zweithäufigsten erwähnt: 647 Erwähnungen in 24 Stunden (+61 %); laut Benzinga +46 % in fünf Handelstagen Anfang Dezember.",
-   "quellen": [
-    "https://altindex.com/wallstreetbets",
-    "https://www.benzinga.com/markets/equities/26/12/63900476/nvidia-anthropic-salesforce-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week"
+    "https://stocktwits.com/news-articles/markets/equity/vktx-stock-abbvie-buyout-buzz-rally-bulls-brush-off-director-3m-sale-plan/cN5FsU9R9UQ",
+    "https://www.trefis.com/stock/vktx/articles/634191/why-is-viking-therapeutics-stock-going-up/2026-12-11"
    ],
    "staerke": 3,
-   "datum": "2026-12-11",
+   "datum": "2026-12-14",
+   "von": "Aktien-Scout"
+  },
+  "UAL": {
+   "grund": "+11 % am 11.12., stärkster Wert im S&P 500, weil der Ölpreis um rund 6 % fiel; Fluglinien insgesamt gefragt.",
+   "quellen": [
+    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
+   ],
+   "staerke": 2,
+   "datum": "2026-12-14",
    "von": "Aktien-Scout"
   },
   "AVGO": {
-   "grund": "Quartalsumsatz +97 % auf 35,4 Mrd. $, KI-Umsatz +245 %, Ausblick 38,7 Mrd. $; auf Reddit 117 Erwähnungen in 24 Stunden (+63 %).",
+   "grund": "+9 % am 11.12., führt die Erholung der Chip-Aktien nach dem Einbruch am 10.12. an.",
    "quellen": [
-    "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
-    "https://altindex.com/wallstreetbets"
+    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html",
+    "https://www.trefis.com/stock/spy/articles/633954/sp-500-movers-winners-skyd-cprt-azo-losers-cien-uri-amat/2026-12-11"
    ],
    "staerke": 2,
-   "datum": "2026-12-11",
+   "datum": "2026-12-14",
+   "von": "Aktien-Scout"
+  },
+  "ANT": {
+   "grund": "+37 % in der Woche bis 6.12. vor der Aufnahme in den Nasdaq-100 am 21.12., am 11.12. noch einmal fast +5 %; BTG Pactual startet mit Kaufen.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9",
+    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html",
+    "https://dailytradealert.com/2026/12/11/analyst-upgrades-and-downgrades-for-friday-12-11/"
+   ],
+   "staerke": 3,
+   "datum": "2026-12-14",
    "von": "Aktien-Scout"
   },
   "NVDA": {
-   "grund": "Meisterwähnte Aktie auf Reddit (2.010 Erwähnungen in 24 Stunden), obwohl der Kurs in einem Monat rund 25 % fiel; Benzinga zählt sie zu den meistdiskutierten Aktien der Woche.",
+   "grund": "Eine der meistbeachteten Aktien bei Privatanlegern: verspäteter Quartalsbericht und Anhörungen von Jensen Huang; am 10.12. über −5 %, am 11.12. +1,5 %.",
    "quellen": [
-    "https://altindex.com/wallstreetbets",
-    "https://www.benzinga.com/markets/equities/26/12/63900476/nvidia-anthropic-salesforce-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week"
+    "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9",
+    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
    ],
    "staerke": 2,
-   "datum": "2026-12-11",
+   "datum": "2026-12-14",
+   "von": "Aktien-Scout"
+  },
+  "SPCX": {
+   "grund": "Oft diskutiert bei Privatanlegern (Rechenzentrum im All mit Nvidia); CFRA stuft am 9.12. auf Kaufen hoch (Ziel 175 $), am 11.12. +4 %.",
+   "quellen": [
+    "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9",
+    "https://price-target.com/weekly/2026-12-07/",
+    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
+   ],
+   "staerke": 2,
+   "datum": "2026-12-14",
    "von": "Aktien-Scout"
   }
  }
