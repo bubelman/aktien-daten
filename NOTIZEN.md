@@ -104,6 +104,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 14.12.2026 (Aufpasser 23:13): Schnappschuss vom Fr 12.12. fehlt (data/verlauf: 11.12., dann 14.12.; Lauf Fr 22:37 UTC und Reserve Sa 0:07 UTC kamen nicht). Nicht nachholbar ("stand" schon 14.12.). schnappschuss.yml für Mo 14.12. vorsorglich von Hand gestartet → data/verlauf/2026-12-14.json da. Auftrag A25 für die Nachtschicht. Sonst alles ok (Aufgaben SUCCEEDED, Kurse/Grunddaten/News von heute, 5179/5180 mit Kurs, Dashboard 21:35, bewertung.py ok, keine Kurs-Alarme gesetzt).
 - 14.12.2026 (Nachtschicht 21:41, Mo, 1 Hilfs-Agent): A24 erledigt (Gegenprüfung neue Felder + IFX.DE, siehe „Gegenprüfung“): keine Einheitenfehler; Grenze Insider „gekauft“ = Zuteilungen. Keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, 955 ausgefallen, split_verdacht 57, abstand_verdacht 223, klein_verdacht 7, kuerzel_verdacht 0. Daten: 5180 alle mit Kurs (14.12. 20:19 UTC), Grunddaten 14.12. 6:56 UTC, Kurse stündlich ohne Lücke. Screener-Neue 14.12. (2866.HK, 0977.HK, 8956.T, 7476.T, 0600.HK) haben Kurse; 7476.T bewertet, andere ohne Kursziel/Schätzung. Zahlen von Levins Aktien: keine bis 28.01. (SAP).
 - 14.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 7.–11.12. alle schon in tickers.txt; VLRS zu klein, ca. 0,9 Mrd. €, ohne Gewinn). Gemeldet: 2276.HK, BGL.AX, 2142.HK, 6814.T, 2507.HK.
   Ausgelassen: 9201.T (Fluglinien-Muster), 1801.HK (2. Gesundheit nach Sektor-Grenze). Hype-Liste: 6 Aktien (neu VKTX, UAL, SPCX; erneuert ANT, AVGO, NVDA; Einträge 10.12. entfernt). Markt: S&P 500 −3,2 % in der Woche.
@@ -453,6 +454,14 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   beide Jahre +18 %, also gleiche Periode, aber Yahoo „bereinigt“ höher (bekannte Grenze, siehe oben). Kein Abruffehler.
 
 ## Offene Aufträge von Levin (die Nachtschicht erledigt sie zuerst, danach ins Protokoll verschieben)
+
+### A25 (14.12.2026, vom Aufpasser): Schnappschuss-Lücke Fr 12.12.
+Fund: data/verlauf hat 2026-12-11.json und 2026-12-14.json, aber kein 2026-12-12.json. Beleg: gh run list – kein Schnappschuss-Lauf
+zwischen 12.12. 14:40 UTC und 14.12. 22:16 UTC (cron 22:37 Fr und Reserve 0:07 Sa nicht gestartet; Auslöser aus kurse-schleife.yml griff
+offenbar auch nicht – seit 13.12. läuft wieder „Kurse-Schleife“ statt „Kurse-Wecker“, prüfen, ob dort der Schnappschuss-Start fehlt).
+Schritte: (1) Ursache prüfen und, wenn nötig, den Start nach dem letzten Abruf in der Kurse-Schleife sicher machen. (2) Prüfen, ob
+trefferquote/wochen_reihe mit der fehlenden Freitags-Datei sauber umgeht (Woche 12.12. sonst ohne Freitag). Nichts erfinden, keine Datei
+rückwirkend aus falschen Kursen bauen. Test: bewertung.py und schnappschuss.py ohne Fehler, Trefferquote vorher/nachher vergleichen.
 
 ### A6 (15.11.2026, Nachtschicht): Aufgaben-Texte ändern – braucht Levins Freigabe im Chat
 Die geplante Nachtschicht darf update_trigger nicht ausführen („Permission denied … Scheduled Task Write“). Darum offen:
