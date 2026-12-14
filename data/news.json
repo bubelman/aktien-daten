@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-14T06:54:21+01:00",
+  "stand": "2026-12-14T20:52:18+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -77,10 +77,10 @@
     },
     "QNST": {
       "urteil": "neutral",
-      "kurz": "Keine wesentlichen Nachrichten gefunden",
-      "grund": "Seit 30.11.2026 wurde keine wichtige Meldung gefunden. Die letzten Zahlen kamen am 4.11.2026.",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "In den letzten 7 Tagen keine wichtige Firmenmeldung gefunden. Letzte Zahlen kamen am 04.11.2026.",
       "quellen": [],
-      "datum": "2026-12-07",
+      "datum": "2026-12-14",
       "von": "News-Agenten"
     },
     "YOU": {
@@ -251,12 +251,10 @@
     },
     "JAZZ": {
       "urteil": "neutral",
-      "kurz": "Frühe Studiendaten bei Epilepsie",
-      "grund": "Am 04.12.2026 meldete Jazz frühe Daten einer kleinen Studie (11 Patienten) mit dem Mittel JZP6979 gegen eine seltene Epilepsie. Das ist noch keine Zulassung und kein neuer Ausblick.",
-      "quellen": [
-        "https://finviz.com/news/430271/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy"
-      ],
-      "datum": "2026-12-10",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "In den letzten 7 Tagen keine wichtige Firmenmeldung gefunden. Die frühen Epilepsie-Studiendaten sind vom 04.12.2026.",
+      "quellen": [],
+      "datum": "2026-12-14",
       "von": "News-Agenten"
     },
     "RMS.AX": {
@@ -280,11 +278,9 @@
     "TAL": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "In den letzten 7 Tagen keine wichtige Firmenmeldung gefunden. Zuletzt meldete TAL am 3.12.2026, dass Think Academy über 30.000 Schüler in 10 Ländern betreut hat.",
-      "quellen": [
-        "https://finviz.com/news/429500/think-academy-has-served-more-than-30000-students-across-10-countries-and-regions"
-      ],
-      "datum": "2026-12-11",
+      "grund": "In den letzten 7 Tagen keine wichtige Firmenmeldung gefunden. Letzte Meldung am 03.12.2026 zu Think Academy.",
+      "quellen": [],
+      "datum": "2026-12-14",
       "von": "News-Agenten"
     },
     "TRE.MC": {
@@ -310,6 +306,26 @@
       "kurz": "Keine wichtigen Nachrichten gefunden",
       "grund": "Vom 07. bis 14.12.2026 keine kursrelevanten Meldungen gefunden.",
       "quellen": [],
+      "datum": "2026-12-14",
+      "von": "News-Agenten"
+    },
+    "2076.HK": {
+      "urteil": "neutral",
+      "kurz": "Direktorin wechselt in Aufsichtsrolle",
+      "grund": "Am 11.12.2026 wurde Xiehua Wang von der geschäftsführenden zur nicht geschäftsführenden Direktorin. Sie bleibt im Verwaltungsrat und berät die Firma.",
+      "quellen": [
+        "https://finviz.com/news/432693/kanzhun-limited-announces-re-designation-of-director"
+      ],
+      "datum": "2026-12-14",
+      "von": "News-Agenten"
+    },
+    "3939.HK": {
+      "urteil": "neutral",
+      "kurz": "Kauf restlicher 2 Prozent abgeschlossen",
+      "grund": "Am 07.12.2026 schloss Wanguo Gold den Kauf der letzten 2 Prozent einer Tochter für 520 Mio. HK-Dollar ab. Bezahlt wurde mit neuen Aktien und 78 Mio. HK-Dollar in bar.",
+      "quellen": [
+        "https://pdf.dfcfw.com/pdf/H2_AN202612071832449439_1.pdf"
+      ],
       "datum": "2026-12-14",
       "von": "News-Agenten"
     }
