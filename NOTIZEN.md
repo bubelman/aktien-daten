@@ -104,6 +104,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 15.12.2026 (Nachtschicht 21:41, Di, ohne Agenten): A25 erledigt – Fehlalarm: 12.12.2026 war ein Samstag, keine Börse. Freitag 11.12. ist da (data/verlauf/2026-12-11.json, daten_stand 11.12. 21:20 UTC, 4222 Aktien), Woche 04.12.–11.12. steht in der Trefferquote; Schnappschuss-Läufe Sa 11:56/14:40 UTC liefen und schrieben zu Recht nichts. Start aus kurse-schleife.yml ist drin (Schritt „Nächste Runde starten“, ab 21 UTC). Keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, 960 ausgefallen (neu: PANW und 6810.HK KGV über 200, BN.TO/NANO/8957.T ohne Gewinnschätzung), split_verdacht 62 (neu QUBT, RYAM, DDD, AUR, SLS: Kursziel 3× Kurs), abstand_verdacht 224, klein_verdacht 7, kuerzel_verdacht 0. Daten: 5186 alle mit Kurs (15.12. 20:19 UTC), Grunddaten 15.12. 4:28 UTC, Kurse stündlich ohne Lücke. Screener-Neue 15.12. (MAQ.AX, 2692.HK, NANO, WAVE.PA, 8957.T, EQR.AX) haben Kurse. Zahlen von Levins Aktien: keine bis 28.01. (SAP).
 - 15.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 11.12. – NET, UQA.VI, ABNB, HWM, BZU.MI, STMN.SW, TKA.DE, CBK.DE – alle schon in tickers.txt). Gemeldet: TVK.TO, 1969.T, LTMC.MI, 2328.HK, XZO.
   Ausgelassen: 9201.T, HRMY (Sondereffekt-Muster). Hype-Liste: 8 Aktien (neu ORCL nach Zahlen 14.12., ABNB nach 2 Hochstufungen; MOD nicht, da Übernahme durch Samsung vereinbart). ApeWisdom/CNBC nicht abrufbar.
 - 14.12.2026 (Aufpasser 23:13): Schnappschuss vom Fr 12.12. fehlt (data/verlauf: 11.12., dann 14.12.; Lauf Fr 22:37 UTC und Reserve Sa 0:07 UTC kamen nicht). Nicht nachholbar ("stand" schon 14.12.). schnappschuss.yml für Mo 14.12. vorsorglich von Hand gestartet → data/verlauf/2026-12-14.json da. Auftrag A25 für die Nachtschicht. Sonst alles ok (Aufgaben SUCCEEDED, Kurse/Grunddaten/News von heute, 5179/5180 mit Kurs, Dashboard 21:35, bewertung.py ok, keine Kurs-Alarme gesetzt).
@@ -456,14 +457,6 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   beide Jahre +18 %, also gleiche Periode, aber Yahoo „bereinigt“ höher (bekannte Grenze, siehe oben). Kein Abruffehler.
 
 ## Offene Aufträge von Levin (die Nachtschicht erledigt sie zuerst, danach ins Protokoll verschieben)
-
-### A25 (14.12.2026, vom Aufpasser): Schnappschuss-Lücke Fr 12.12.
-Fund: data/verlauf hat 2026-12-11.json und 2026-12-14.json, aber kein 2026-12-12.json. Beleg: gh run list – kein Schnappschuss-Lauf
-zwischen 12.12. 14:40 UTC und 14.12. 22:16 UTC (cron 22:37 Fr und Reserve 0:07 Sa nicht gestartet; Auslöser aus kurse-schleife.yml griff
-offenbar auch nicht – seit 13.12. läuft wieder „Kurse-Schleife“ statt „Kurse-Wecker“, prüfen, ob dort der Schnappschuss-Start fehlt).
-Schritte: (1) Ursache prüfen und, wenn nötig, den Start nach dem letzten Abruf in der Kurse-Schleife sicher machen. (2) Prüfen, ob
-trefferquote/wochen_reihe mit der fehlenden Freitags-Datei sauber umgeht (Woche 12.12. sonst ohne Freitag). Nichts erfinden, keine Datei
-rückwirkend aus falschen Kursen bauen. Test: bewertung.py und schnappschuss.py ohne Fehler, Trefferquote vorher/nachher vergleichen.
 
 ### A6 (15.11.2026, Nachtschicht): Aufgaben-Texte ändern – braucht Levins Freigabe im Chat
 Die geplante Nachtschicht darf update_trigger nicht ausführen („Permission denied … Scheduled Task Write“). Darum offen:
