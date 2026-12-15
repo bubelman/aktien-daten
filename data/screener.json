@@ -1,35 +1,37 @@
 {
- "stand": "2026-12-14T09:43:38+00:00",
+ "stand": "2026-12-15T15:45:45+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2408,
-   "ohne_wechselkurs": 0
+   "ueber_grenze": 2414,
+   "ohne_wechselkurs": 0,
+   "neu": 1
   },
   "de": {
    "gefunden": 2387,
-   "ueber_grenze": 804,
+   "ueber_grenze": 805,
    "ohne_wechselkurs": 0
   },
   "gb": {
    "gefunden": 3000,
-   "ueber_grenze": 34,
+   "ueber_grenze": 33,
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 982,
-   "ueber_grenze": 133,
-   "ohne_wechselkurs": 0
+   "gefunden": 983,
+   "ueber_grenze": 135,
+   "ohne_wechselkurs": 0,
+   "neu": 1
   },
   "nl": {
-   "gefunden": 371,
+   "gefunden": 370,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 195,
-   "ueber_grenze": 77,
+   "gefunden": 194,
+   "ueber_grenze": 73,
    "ohne_wechselkurs": 0
   },
   "it": {
@@ -38,23 +40,23 @@
    "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 555,
-   "ueber_grenze": 169,
+   "gefunden": 561,
+   "ueber_grenze": 165,
    "ohne_wechselkurs": 0
   },
   "se": {
-   "gefunden": 1173,
-   "ueber_grenze": 167,
+   "gefunden": 1183,
+   "ueber_grenze": 165,
    "ohne_wechselkurs": 0
   },
   "dk": {
-   "gefunden": 588,
+   "gefunden": 586,
    "ueber_grenze": 43,
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 571,
-   "ueber_grenze": 63,
+   "gefunden": 641,
+   "ueber_grenze": 61,
    "ohne_wechselkurs": 0
   },
   "fi": {
@@ -63,7 +65,7 @@
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 193,
+   "gefunden": 197,
    "ueber_grenze": 41,
    "ohne_wechselkurs": 0
   },
@@ -74,64 +76,71 @@
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 699,
+   "ueber_grenze": 697,
    "ohne_wechselkurs": 0,
-   "neu": 2
+   "neu": 1
   },
   "ca": {
-   "gefunden": 1070,
-   "ueber_grenze": 260,
+   "gefunden": 1071,
+   "ueber_grenze": 261,
    "ohne_wechselkurs": 0
   },
   "au": {
-   "gefunden": 1902,
-   "ueber_grenze": 194,
-   "ohne_wechselkurs": 0
+   "gefunden": 1907,
+   "ueber_grenze": 195,
+   "ohne_wechselkurs": 0,
+   "neu": 2
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 559,
+   "ueber_grenze": 561,
    "ohne_wechselkurs": 1,
-   "neu": 3
+   "neu": 1
   }
  },
  "neu": [
-  "2866.HK",
-  "0977.HK",
-  "8956.T",
-  "7476.T",
-  "0600.HK"
+  "MAQ.AX",
+  "2692.HK",
+  "NANO",
+  "WAVE.PA",
+  "8957.T",
+  "EQR.AX"
  ],
  "financedatabase": 93899,
- "zweitlistings_aussortiert": 2,
- "kandidaten_gesamt": 5,
+ "zweitlistings_aussortiert": 1,
+ "kandidaten_gesamt": 6,
  "beispiele": [
   [
-   "2866.HK",
-   "COSCO SHIPPING Development Co., Ltd.",
-   1.3
+   "MAQ.AX",
+   "Macquarie Technology Group Limited",
+   1.1
   ],
   [
-   "0977.HK",
-   "KUXIN",
-   1.2
+   "2692.HK",
+   "Shenzhen Zhaowei Machinery & Electronics Co., Ltd.",
+   1.1
   ],
   [
-   "8956.T",
-   "NTT UD REIT Investment Corporation",
+   "NANO",
+   "Forge Nano Holdings Inc.",
    1.0
   ],
   [
-   "7476.T",
-   "AS ONE Corporation",
+   "WAVE.PA",
+   "Wavestone SA",
    1.0
   ],
   [
-   "0600.HK",
-   "Axera Semiconductor Co., LTD.",
+   "8957.T",
+   "Tokyu REIT, Inc.",
+   1.0
+  ],
+  [
+   "EQR.AX",
+   "EQ Resources Limited",
    1.0
   ]
  ],
- "vorher": 5175,
- "nachher": 5180
+ "vorher": 5180,
+ "nachher": 5186
 }
