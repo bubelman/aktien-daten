@@ -500,7 +500,23 @@ prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/all
 **Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
 
+### A26 (16.12.2026, vom Chef): Feiertage über Weihnachten/Neujahr – Fehlalarme vermeiden
+Warum: A25 (14.12.) war ein Fehlalarm (fehlender Schnappschuss an einem Samstag) und kostete einen Aufpasser-Fund plus einen Nachtschicht-Lauf.
+Über die Feiertage (24.12.–01.01.) sind Börsen an Werktagen zu. Aufpasser und Nachtschicht prüfen „an Börsentagen“ – sie wissen aber nicht, welche Tage das sind.
+Schritte (Lauf 21:41, ohne Agenten, etwa 15 Minuten):
+1. Börsen-Feiertage 21.12.2026–08.01.2027 für Xetra, NYSE, London, Hongkong, Tokio mit Quelle (Börsen-Seiten) heraussuchen, auch verkürzte Handelstage (z. B. NYSE 24.12.).
+2. Als kurze Liste hier unter „Abläufe“ eintragen („Börsen-Feiertage“, mit Links): an diesen Tagen sind fehlende Kurse-Commits, unveränderte Kurse und ein fehlender
+   oder doppelter Schnappschuss kein Problem, kein Workflow-Neustart.
+3. Nur lesen, nichts umbauen: prüfen, ob schnappschuss.py (Wochen-Trefferquote Fr→Fr, 25.12. und 01.01. sind Freitage) und kurse-schleife.yml/kurse-wecker.yml
+   an diesen Tagen sauber durchlaufen (davor-Logik nimmt den Schnappschuss vor dem Freitag). Findet sich ein echter Fehler: als eigenen Auftrag beschreiben, nicht heute bauen.
+Erfolg: Liste mit Quellen in NOTIZEN.md; über die Feiertage kein Fehlalarm von Aufpasser oder Nachtschicht.
+
 ## Chef – Plan
+### 16.12.2026 (Mi): 1 Auftrag (A26 Feiertage, Lauf 21:41)
+Lage: 5186 Aktien mit Kurs (16.12. 19:21 UTC), Grunddaten 16.12.; Dashboard-Daten 16.12. 13:33, Trefferquote v17 (3:45). Alle Aktien-Aufgaben zuletzt SUCCEEDED.
+Seit So: A23, A24, A25 erledigt (A25 Fehlalarm), OGN gesperrt, 7 Screener-Neue. Trefferquote: keine neue Woche seit 13.12. (nächste nach Fr 18.12.).
+Offen: A6, A21 Teil 2 und Zweig zykliker-und-mitte warten weiter auf Levin (am 13.12. gefragt, keine Antwort). Keine Zahlen von Levins Aktien bis SAP 28.01.
+Nächste Gegenprüfung reihum: ENR.DE (zuletzt 26.11.).
 ### 13.12.2026 (So) – Plan für die nächsten 1–2 Wochen
 Lage: 5175 Aktien im Programm (alle mit Kurs, Stand 12.12. 20:49 UTC), 4224 bewertet, 950 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 0.
 Woche: +30 Kürzel (Screener), 6 gesperrt (AES, ATH.TO, NG.TO, SPI.L, BNT.TO, FII; dazu SMDS), +11 bewertet. Alle Aufgaben zuletzt SUCCEEDED, Dashboard-Daten 11.12. 21:34 (Wochenende ok).
@@ -514,18 +530,7 @@ Trefferquote (3 echte Wochen): 7–10 Punkte 3 von 3 besser als alle (+6,0/+4,8;
 An Levin gefragt (13.12.): (1) A21 Teil 2 jetzt inkl. Chart-Daten auslagern (braucht Text-Änderung „Meine Aktien aktualisieren“), (2) Zweig vorschlag/zykliker-und-mitte übernehmen.
 Stand früherer Chef-Aufträge: A21 Teil 1 erledigt, Teil 2 blockiert; A22 erledigt; A6/A14 warten auf Levin.
 ### 09.12.2026 (Mi): keine neuen Aufträge; Nacht: Prüfen, Gegenprüfung IFX.DE (nicht erledigt), AVGO-Zahlen-Check 10.12. 3:41 (erledigt).
-### 06.12.2026 (So) – Plan für die nächsten 1–2 Wochen
-Lage: 5151 Aktien im Programm (alle mit Kurs), 4213 bewertet, 937 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 1 (FII, Fonds). Woche: +604 Aktien
-(4547 → 5151), +380 bewertet (3833 → 4213), 21 Kürzel gesperrt (Übernahmen, Fonds, WZR.AX). Screener ist durch (nur noch einzelne Neue).
-Gut: Schnappschuss seit A19 (02.12.) pünktlich, Übernahmen schnell gesperrt, neue Prüfung klein_verdacht, alle Aufgaben zuletzt SUCCEEDED.
-Schwach: Schnappschüsse 30.11./01.12. fehlten (Aufpasser holte nach), Levin hat zu Deckel, A14 und A6 noch nicht geantwortet, Seite seit 30.11. gleich.
-Trefferquote echt (27.11.–04.12.): 7–10 Punkte +3,9 % (72), alle +1,6 %; Top ja +0,8 % / nein +1,8 %; IC Punkte 1 Tag +0,02 (15 Tage) → noch ohne Aussage.
-1. A21 Dashboard schlanker (alle.json 6,75 MB) – Teil 1 erledigt (−4,5 %), Rest braucht Seitenänderung (siehe A21).
-2. A22 Trefferquote als Wochen-Reihe – erledigt 06.12. 21:41 (834f402).
-3. Laufend: AVGO-Zahlen 09.12. abends → Zahlen-Check Do 10.12. 3:41; NVDA 10-Q neue Frist 09.12. (News-Agenten beobachten); A15 (3:41); Gegenprüfung NVDA als Nächstes.
-An Levin gefragt: (1) Deckel faire Mitte (Zweig vorschlag/deckel), (2) A6 Aufgaben-Texte aufräumen. A14 (Zweig vorschlag/wachstum) wartet weiter.
-Frühere Pläne kurz: 22.11. A11–A14, A7 erledigt; 25.11. A13 Rest, A15; 29.11. A16 (Hinweis + Zweig Deckel), A17 (Überblick-Leiste, Seite v40), A18 (HK-Währung,
-~10 % Fehler, kein sicheres Merkmal) erledigt; 02.12. A19 (Schnappschuss-Reserve), A20 (Splits in Trefferquote) erledigt, A3/A5 aufgeräumt.
+### Frühere Pläne kurz: 06.12. A21 (Teil 1 erledigt, Teil 2 blockiert), A22 erledigt; 09.12. keine Aufträge; 22.11.–02.12. A7, A11–A20 erledigt.
 
 ## Bekannte Grenzen und offene Ideen
 - Yahoo-Schätzungen sind oft „bereinigt“ (ohne Sonderkosten); andere Quellen nennen niedrigere Gewinne
