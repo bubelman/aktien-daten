@@ -87,6 +87,17 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
 - News-Agenten: Börsentage 6:51 und 20:51 (seit 17.11. schlank, Levin: „nur immer die besten Aktien“): Levins Aktien +
   die 15 mit den meisten Punkten, höchstens 2 Agenten, Nachprüfung selbst, data/news.json pushen.
 
+- **Börsen-Feiertage 21.12.2026–08.01.2027** (A26, Nachtschicht 16.12.). An diesen Tagen sind fehlende Kurse-Commits, unveränderte Kurse
+  und ein fehlender oder doppelter Schnappschuss kein Problem, kein Workflow-Neustart. Die Workflows laufen trotzdem (cron Mo–Fr) und holen dann
+  einfach die letzten Schlusskurse.
+  • Xetra: zu 24.12., 25.12., 31.12., 01.01. ([Deutsche Börse](https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender))
+  • NYSE: zu 25.12., 01.01.; 24.12. Schluss 13 Uhr New York ([ICE/NYSE](https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/))
+  • London: zu 25.12., 28.12., 01.01.; 24.12. und 31.12. Schluss 12:30 ([LSE](https://www.londonstockexchange.com/equities-trading/business-days))
+  • Hongkong: zu 25.12., 01.01.; 24.12. und 31.12. nur Vormittag; 28.12. normaler Handelstag ([HKEX-Rundschreiben](https://www.hkex.com.hk/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SEHK_CT_191_2026Dec01170848?sc_lang=en))
+  • Tokio: zu 31.12., 01.01. (dazu Wochenende 02./03.01.) ([JPX](https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html))
+  Schnappschuss/Trefferquote: Fr 25.12. und Fr 01.01. sind US-Feiertage. Läuft der Abruf, entsteht ein Schnappschuss mit den Schlusskursen
+  vom 24.12. bzw. 31.12. (Datum aus "stand" in New Yorker Zeit) – richtig für die Woche. Fehlt er, nimmt wochen_reihe() den Schnappschuss davor. Kein Fehler.
+
 ## Aktien-Scout (Levin, 14.11.2026: „einen, der die ganze Zeit nach neuen guten Aktien sucht“)
 - Liest `alle.json` (alle bewerteten Aktien, schreibt bewertung.py seit 14.11.) und meldet bis zu 5 Kandidaten:
   Top-Bedingungen erfüllt, mindestens 5 Punkte, nicht in „Meine Aktien“, höchstens 2 je Sektor.
@@ -104,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 16.12.2026 (Nachtschicht 21:41, ohne Agenten): A26 erledigt – Börsen-Feiertage 21.12.–08.01. mit Quellen unter „Abläufe“. schnappschuss.py, kurse-schleife.yml, kurse-wecker.yml gelesen: an Feiertagen kein Fehler (Schnappschuss nimmt Vortags-Schlusskurse oder den davor). Keine Code-Änderung. Prüfen: 5186 mit Kurs (16.12. 20:26 UTC), Grunddaten 16.12., Kurse stündlich ohne Lücke; bewertung.py Fehlercode 0, "pruefung" leer, 959 ausgefallen, kuerzel_verdacht 0. Screener-Neue 1956.HK hat Kurs. Zahlen von Levins Aktien: keine bis 28.01. (SAP).
 - 16.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 14./15.12. – MTB, CE, UTHR, WAT, FHN, MRVL, CMCSA, EQIX, DLR, LII, ZBH u. a. – alle schon in tickers.txt, AMRZ/BAM/SNN/TS als AMRZ.SW/BAM.TO/SN.L/TEN.MI da). Gemeldet: CHWY, 0004.HK, BRAV.ST, 5032.T, 2510.HK. Ausgelassen: 9201.T (Fluglinien-Muster), RRL.AX (faire Mitte 15 € bei Kurs 4,05 € und Kursziel 4,40 € – Sondereffekt-Muster). Hype-Liste: 10 Aktien (neu NET, RLAY, MU, IQMX; erneuert ORCL; UAL, ABNB entfernt).
 - 16.12.2026 (Nachtschicht 3:41, ohne Agenten): Daten ok (5186 mit Kurs, Kurse bis 15.12. 21:19 UTC, Grunddaten 15.12.). bewertung.py Fehlercode 0, "pruefung" leer, 961 ausgefallen, kuerzel_verdacht 0. OGN gesperrt (Übernahme durch Sun Pharma abgeschlossen, kein Kurs seit 10.12.). 6 Screener-Neue vom 15.12. haben Daten. A15: Trefferquote hochgeladen (datasets/trefferquote v17).
 - 15.12.2026 (Nachtschicht 21:41, Di, ohne Agenten): A25 erledigt – Fehlalarm: 12.12.2026 war ein Samstag, keine Börse. Freitag 11.12. ist da (data/verlauf/2026-12-11.json, daten_stand 11.12. 21:20 UTC, 4222 Aktien), Woche 04.12.–11.12. steht in der Trefferquote; Schnappschuss-Läufe Sa 11:56/14:40 UTC liefen und schrieben zu Recht nichts. Start aus kurse-schleife.yml ist drin (Schritt „Nächste Runde starten“, ab 21 UTC). Keine Code-Änderung. bewertung.py Fehlercode 0, "pruefung" leer, 960 ausgefallen (neu: PANW und 6810.HK KGV über 200, BN.TO/NANO/8957.T ohne Gewinnschätzung), split_verdacht 62 (neu QUBT, RYAM, DDD, AUR, SLS: Kursziel 3× Kurs), abstand_verdacht 224, klein_verdacht 7, kuerzel_verdacht 0. Daten: 5186 alle mit Kurs (15.12. 20:19 UTC), Grunddaten 15.12. 4:28 UTC, Kurse stündlich ohne Lücke. Screener-Neue 15.12. (MAQ.AX, 2692.HK, NANO, WAVE.PA, 8957.T, EQR.AX) haben Kurse. Zahlen von Levins Aktien: keine bis 28.01. (SAP).
@@ -499,17 +511,6 @@ Erfolg: alle.json mindestens 30 % kleiner, alles sichtbar wie vorher. Muss die S
 prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/alle.json – dann dort behalten und nur den Dashboard-Datensatz trennen).
 **Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
-
-### A26 (16.12.2026, vom Chef): Feiertage über Weihnachten/Neujahr – Fehlalarme vermeiden
-Warum: A25 (14.12.) war ein Fehlalarm (fehlender Schnappschuss an einem Samstag) und kostete einen Aufpasser-Fund plus einen Nachtschicht-Lauf.
-Über die Feiertage (24.12.–01.01.) sind Börsen an Werktagen zu. Aufpasser und Nachtschicht prüfen „an Börsentagen“ – sie wissen aber nicht, welche Tage das sind.
-Schritte (Lauf 21:41, ohne Agenten, etwa 15 Minuten):
-1. Börsen-Feiertage 21.12.2026–08.01.2027 für Xetra, NYSE, London, Hongkong, Tokio mit Quelle (Börsen-Seiten) heraussuchen, auch verkürzte Handelstage (z. B. NYSE 24.12.).
-2. Als kurze Liste hier unter „Abläufe“ eintragen („Börsen-Feiertage“, mit Links): an diesen Tagen sind fehlende Kurse-Commits, unveränderte Kurse und ein fehlender
-   oder doppelter Schnappschuss kein Problem, kein Workflow-Neustart.
-3. Nur lesen, nichts umbauen: prüfen, ob schnappschuss.py (Wochen-Trefferquote Fr→Fr, 25.12. und 01.01. sind Freitage) und kurse-schleife.yml/kurse-wecker.yml
-   an diesen Tagen sauber durchlaufen (davor-Logik nimmt den Schnappschuss vor dem Freitag). Findet sich ein echter Fehler: als eigenen Auftrag beschreiben, nicht heute bauen.
-Erfolg: Liste mit Quellen in NOTIZEN.md; über die Feiertage kein Fehlalarm von Aufpasser oder Nachtschicht.
 
 ## Chef – Plan
 ### 16.12.2026 (Mi): 1 Auftrag (A26 Feiertage, Lauf 21:41)
