@@ -1,16 +1,16 @@
 {
-  "stand": "2026-12-15T06:52:15+01:00",
+  "stand": "2026-12-16T07:10:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
       "urteil": "sehr negativ",
       "kurz": "Ermittlungen gegen Firma und Chef",
-      "grund": "Im verspäteten Quartalsbericht vom 09.12.2026 nennt NVIDIA Ermittlungen von SEC, Justiz- und Handelsministerium und mehreren Bundesstaaten, auch zu Chef Jensen Huang. Dazu kommen eine Grand-Jury-Vorladung und mögliche Strafen wegen Exportkontrollen.",
+      "grund": "Im verspäteten Quartalsbericht vom 09.12.2026 nennt NVIDIA Ermittlungen von SEC, Justiz- und Handelsministerium und Bundesstaaten, auch zu Chef Jensen Huang. Dazu kommen eine Grand-Jury-Vorladung und mögliche hohe Strafen wegen Exportkontrollen.",
       "quellen": [
-        "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury",
-        "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/"
+        "https://www.businesstoday.com.my/2026/12/10/nvidias-legal-troubles-deepen-with-grand-jury-subpoena-and-shareholder-suits/",
+        "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "UCG.MI": {
@@ -25,104 +25,101 @@
     },
     "SAP": {
       "urteil": "neutral",
-      "kurz": "Umbau im Finanzressort",
-      "grund": "Am 08.12.2026 meldete SAP eine Umbildung im Finanzressort ab Februar 2027; der Aktienrückkauf läuft weiter. Keine Abstufungen und kein neuer Ausblick in den letzten 7 Tagen.",
+      "kurz": "KI-Partnerschaft mit Techem",
+      "grund": "Am 12.12.2026 wurde Techem als KI-Partner von SAP bekannt. Eine wichtige Kursnachricht gab es vom 09. bis 16.12. nicht.",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/sap-aktie-steiger-kriegt-zwei-aufgaben-dazu-969894",
-        "https://aktiencheck.de/artikel/sap-aktie-tecdax-verlierer-der-woche-kw49-2026"
+        "https://www.boerse-express.com/news/articles/sap-aktie-der-ki-deal-mit-techem-steht-971275"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "AVGO": {
       "urteil": "positiv",
-      "kurz": "Zahlen und Prognose über Erwartung",
-      "grund": "Am 09.12.2026 meldete Broadcom für Q4 35,44 Mrd. $ Umsatz (erwartet 34,88 Mrd.) und 3,91 $ bereinigten Gewinn je Aktie (erwartet 3,81 $). Für Q1 erwartet Broadcom 38,7 Mrd. $ Umsatz, Analysten 37,2 Mrd. $.",
+      "kurz": "Zahlen und Ausblick über Erwartung",
+      "grund": "Am 09.12.2026 meldete Broadcom für Q4 35,44 Mrd. $ Umsatz (erwartet 34,88 Mrd.) und 3,91 $ Gewinn je Aktie (erwartet 3,81 $). Für Q1 erwartet Broadcom 38,7 Mrd. $ Umsatz, Analysten 37,2 Mrd. $.",
       "quellen": [
-        "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
-        "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+        "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+        "https://finviz.com/news/432104/broadcom-shares-rise-as-quarterly-revenue-increases-97-and-ai-chip-demand-supports-above-consensus-guidance"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "IFX.DE": {
       "urteil": "neutral",
-      "kurz": "Kurs schwankt mit Chipwerten",
-      "grund": "Seit dem 07.12.2026 keine Firmenmeldung, kein neuer Ausblick und keine größeren Abstufungen. Die Aktie folgte der Stimmung im Chipsektor.",
+      "kurz": "Kurs schwach mit Chipwerten",
+      "grund": "In der Woche bis 11.12.2026 fiel die Aktie um 3,4 % auf 45,42 Euro, wegen schwacher US-Chipwerte. Eine eigene Firmenmeldung gab es nicht.",
       "quellen": [
-        "https://aktiencheck.de/artikel/infineon-aktie-dax-gewinner-der-woche-fuenf-gewinntage-dann-der-openai-daempfer",
-        "https://www.boerse-express.com/news/articles/infineon-aktie-zinsangst-trifft-chipwerte-970950"
+        "https://aktiencheck.de/artikel/infineon-aktie-wochenminus-kw50-2026-wann-kommt-die-wende"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "ENR.DE": {
       "urteil": "neutral",
-      "kurz": "Neuer Rückkauf und gemischte Kursziele",
-      "grund": "Am 10.12.2026 kündigte Siemens Energy ein weiteres Rückkaufprogramm bis 2030 an. Am 11.12. fiel die Aktie wegen Zweifeln an der Finanzierung von KI-Rechenzentren; Deutsche Bank bestätigte Buy mit Ziel 210 €.",
+      "kurz": "Kursminus ohne neue Firmenmeldung",
+      "grund": "In der Woche bis 11.12.2026 verlor die Aktie 7,1 % auf etwa 120,86 Euro, wegen Zweifeln am Tempo beim Bau von KI-Rechenzentren. Analysten ließen ihre Kursziele weitgehend gleich.",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-eil-mitteilung-970563",
-        "https://aktiencheck.de/artikel/siemens-energy-aktie-dax-verlierer-des-tages-2026-12-11"
+        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-donnerschlag-971116"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "QNST": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "In den letzten 7 Tagen keine wichtige Firmenmeldung gefunden. Letzte Zahlen kamen am 04.11.2026.",
-      "quellen": [],
-      "datum": "2026-12-14",
+      "grund": "Vom 09. bis 16.12.2026 keine Meldung gefunden. Die letzten Zahlen kamen am 04.11.2026.",
+      "quellen": [
+        "https://www.morningstar.com/news/business-wire/20261104023267/quinstreet-reports-record-fiscal-first-quarter-2027-results"
+      ],
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "YOU": {
       "urteil": "neutral",
-      "kurz": "FedRAMP-Zertifizierung für CLEAR1 Gov",
-      "grund": "Am 09.12.2026 erhielt CLEAR1 Gov die FedRAMP-Zertifizierung. Am 08.12. fiel die Aktie ohne erkennbaren Grund um rund 6 %.",
-      "quellen": [
-        "https://finviz.com/news/431645/clear1-achieves-fedramp-certification-bringing-secure-reusable-identity-to-federal-agencies"
-      ],
-      "datum": "2026-12-14",
+      "kurz": "Nur Produktnachrichten",
+      "grund": "Vom 09. bis 16.12.2026 nur Produktnachrichten gefunden. Keine Änderung beim Ausblick.",
+      "quellen": [],
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "ANT": {
       "urteil": "neutral",
-      "kurz": "Keine neuen Firmenmeldungen",
-      "grund": "Vom 07. bis 14.12.2026 keine Firmenmeldung, keine Zahlen und keine neuen Einstufungen gefunden. Zuletzt erreichte die Aktie am 03.12.2026 ein Rekordhoch.",
+      "kurz": "Aufnahme in Nasdaq-100",
+      "grund": "Laut Reuters (13.12.2026) kommt Anthropic am 21.12.2026 in den Nasdaq-100. Zahlen oder Ausblick gab es nicht.",
       "quellen": [
-        "https://www.thestar.com.my/tech/tech-news/2026/12/04/anthropic-hits-record-high-as-post-ipo-slump-fades"
+        "https://www.thestandard.com.hk/finance/article/351255/Anthropic-to-join-tech-heavyweights-in-Nasdaq-100-on-December-21"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "PDD": {
       "urteil": "neutral",
-      "kurz": "Keine neuen Unternehmensnachrichten",
-      "grund": "Vom 07. bis 14.12.2026 keine neue Firmenmeldung. Die Aktie stieg am 11.12.2026 um rund 5 % ohne klaren Auslöser.",
+      "kurz": "Kursplus ohne Firmenmeldung",
+      "grund": "Am 11.12.2026 stieg die Aktie um rund 5 %. Eine Firmenmeldung gab es vom 09. bis 16.12. nicht.",
       "quellen": [
-        "https://tradingkey.com/news/market-movers/262346231-market-movers-pdd-20261211"
+        "https://www.tradingkey.com/news/market-movers/262346231-market-movers-pdd-20261211"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "WGX.AX": {
       "urteil": "neutral",
-      "kurz": "Nur Rücktritt einer Direktorin",
-      "grund": "Einzige Meldung: Rücktritt der Direktorin Shirley In't Veld zum 03.12.2026 (Mitteilung vom 04.12.). Seitdem nichts Wichtiges.",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Vom 09. bis 16.12.2026 keine kursrelevante Meldung gefunden. Zuletzt kam der Ausblick für FY27 (09.09.2026).",
       "quellen": [
-        "https://www.miningstockeducation.com/2026/12/director-retirement/"
+        "https://www.newswire.ca/news-releases/fy27-guidance-and-three-year-outlook-829340844.html"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "BDT.TO": {
       "urteil": "neutral",
       "kurz": "Übernahme von Kel-Gor abgeschlossen",
-      "grund": "Am 11.12.2026 schloss Bird die angekündigte Übernahme von Kel-Gor ab. Sie stärkt das Wartungsgeschäft für die Industrie.",
+      "grund": "Am 11.12.2026 schloss Bird die angekündigte Übernahme von Kel-Gor ab. Das war erwartet.",
       "quellen": [
         "https://globenewswire.com/news-release/2026/12/11/3420200/0/en/bird-completes-acquisition-of-kel-gor.html"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "VU.PA": {
@@ -137,20 +134,20 @@
     },
     "EMR.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten gefunden",
-      "grund": "Vom 07. bis 14.12.2026 keine kursrelevanten Meldungen gefunden.",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Vom 09. bis 16.12.2026 keine kursrelevante Meldung gefunden.",
       "quellen": [],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "OBM.AX": {
       "urteil": "neutral",
-      "kurz": "Erste Ressource für Little Gem",
-      "grund": "Ora Banda meldete am 30.11.2026 eine erste Ressource von rund 1,0 Mio. Unzen Gold für Little Gem; ein Bericht dazu erschien am 07.12.2026. Sonst keine wichtigen Meldungen.",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Vom 09. bis 16.12.2026 keine kursrelevante Meldung gefunden. Zuletzt meldete die Firma eine erste Ressource bei Little Gem.",
       "quellen": [
-        "https://kalkine.com.au/news/mining/ora-banda-mining-asxobm-what-does-little-gems-maiden-resource-mean-for-davyhurst"
+        "https://www.marketindex.com.au/asx/obm/announcements/little-gem-delivers-1-million-oz-maiden-resource-6A1357817"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "BTO.TO": {
@@ -165,20 +162,20 @@
     },
     "6490.T": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Meldungen gefunden",
-      "grund": "Für den 04.–11.12.2026 wurden keine Meldungen gefunden; die letzten Pflichtmitteilungen sind vom 12.11.2026.",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Vom 09. bis 16.12.2026 keine Meldung gefunden. Die letzten Zahlen kamen am 12.11.2026.",
       "quellen": [],
-      "datum": "2026-12-11",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "ALK.AX": {
       "urteil": "neutral",
       "kurz": "Gute Bohrergebnisse in Nagambie",
-      "grund": "Am 09.12.2026 meldete Alkane Bohrergebnisse aus Nagambie, u. a. 73,3 m mit 2,7 g/t Gold. Das ist ein Explorationserfolg, aber keine neue Prognose.",
+      "grund": "Am 09.12.2026 meldete Alkane gute Bohrergebnisse bei Nagambie. Ausblick und Zahlen ändern sich dadurch nicht.",
       "quellen": [
         "https://announcements.asx.com.au/asxpdf/20261209/pdf/077mv3drxf090h.pdf"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "TDW": {
@@ -207,12 +204,12 @@
     },
     "CMM.AX": {
       "urteil": "neutral",
-      "kurz": "Keine neue Pflichtmitteilung gefunden",
-      "grund": "Vom 07. bis 14.12.2026 keine klar datierte Meldung gefunden. Zuletzt meldete Capricorn ein Wachstum der Untertage-Ressource Mt Gibson auf 2,3 Mio. Unzen.",
+      "kurz": "Nur Routinemeldung zu Mitarbeiteraktien",
+      "grund": "Vom 09. bis 16.12.2026 nur eine Routinemeldung: 339.394 neue Aktien aus Mitarbeiterrechten.",
       "quellen": [
-        "https://www.marketindex.com.au/asx/cmm/announcements/mt-gibson-underground-resource-grows-to-2-3moz-6A1358463"
+        "https://kalkine.com.au/news/announcements/capricorn-metals-issues-339394-shares-on-employee-performance-rights-conversion"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "RRL.AX": {
@@ -251,10 +248,12 @@
     },
     "RMS.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten gefunden",
-      "grund": "Vom 07. bis 14.12.2026 keine kursrelevanten Meldungen gefunden.",
-      "quellen": [],
-      "datum": "2026-12-14",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Vom 09. bis 16.12.2026 keine kursrelevante Meldung gefunden. Zuletzt hob Ramelius am 21.09.2026 die Produktionsprognose an.",
+      "quellen": [
+        "https://www.fool.com.au/2026/09/21/ramelius-resources-boosts-production-outlook-and-sets-new-fy27-guidance/"
+      ],
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "HTWS.L": {
@@ -277,10 +276,12 @@
     },
     "TRE.MC": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten gefunden",
-      "grund": "Vom 07. bis 14.12.2026 keine neuen Großaufträge oder anderen wichtigen Meldungen gefunden.",
-      "quellen": [],
-      "datum": "2026-12-14",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Vom 09. bis 16.12.2026 kein neuer Großauftrag und keine Änderung beim Ausblick gefunden. Zuletzt gab es einen Auftrag in Kanada (19.10.2026).",
+      "quellen": [
+        "https://www.r4.com/articulos-y-analisis/valores/tecnicas-reunidas-nuevo-contrato-de-servicios-epcm-en-canada-por-mas-de-200-millones-de-euros"
+      ],
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "9858.HK": {
@@ -295,10 +296,12 @@
     },
     "4443.T": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten gefunden",
-      "grund": "Vom 07. bis 14.12.2026 keine kursrelevanten Meldungen gefunden.",
-      "quellen": [],
-      "datum": "2026-12-14",
+      "kurz": "Nur Produkt- und Vertriebsmeldungen",
+      "grund": "Vom 09. bis 16.12.2026 nur kleinere Meldungen, etwa ein Vertriebsvertrag für Bill One mit Daiwabo.",
+      "quellen": [
+        "https://prtimes.jp/main/html/rd/p/000000839.000049627.html"
+      ],
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "2076.HK": {
@@ -313,12 +316,12 @@
     },
     "3939.HK": {
       "urteil": "neutral",
-      "kurz": "Kauf restlicher 2 Prozent abgeschlossen",
-      "grund": "Am 07.12.2026 schloss Wanguo Gold den Kauf der letzten 2 Prozent einer Tochter für 520 Mio. HK-Dollar ab. Bezahlt wurde mit neuen Aktien und 78 Mio. HK-Dollar in bar.",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Vom 09. bis 16.12.2026 nichts Wichtiges gefunden. Der Kauf der restlichen 2 % an der Tochter wurde am 01.12.2026 gemeldet.",
       "quellen": [
-        "https://pdf.dfcfw.com/pdf/H2_AN202612071832449439_1.pdf"
+        "https://cfi.net.cn/p20261201004672.html"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "SAGA.L": {
