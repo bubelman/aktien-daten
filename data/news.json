@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-16T07:10:00+01:00",
+  "stand": "2026-12-16T20:52:17+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -152,12 +152,12 @@
     },
     "BTO.TO": {
       "urteil": "neutral",
-      "kurz": "Geplante Wechsel im Management",
-      "grund": "Am 07.12.2026 meldete B2Gold geplante Ruhestände, u. a. von COO Bill Lytle 2027. CEO Mike Cinnamond bleibt.",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Seit dem 09.12.2026 keine wichtige neue Meldung gefunden. Zuletzt kündigte B2Gold am 07.12.2026 Wechsel im Management an.",
       "quellen": [
         "https://www.bnnbloomberg.ca/press-releases/2026/12/07/b2gold-announces-key-executive-appointments-and-transitions/"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "6490.T": {
@@ -326,10 +326,12 @@
     },
     "SAGA.L": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten gefunden",
-      "grund": "Vom 08. bis 15.12.2026 keine kursrelevanten Meldungen gefunden.",
-      "quellen": [],
-      "datum": "2026-12-15",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "In den letzten 7 Tagen (bis 16.12.2026) keine wichtige Meldung gefunden. Letzte Börsenmitteilung zu Ausschüssen stammt vom 28.09.2026.",
+      "quellen": [
+        "https://www.londonstockexchange.com/news-article/SAGA/committee-changes/17806864"
+      ],
+      "datum": "2026-12-16",
       "von": "News-Agenten"
     }
   }
