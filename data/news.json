@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-17T07:05:00+01:00",
+  "stand": "2026-12-17T20:55:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -114,12 +114,12 @@
     },
     "VU.PA": {
       "urteil": "neutral",
-      "kurz": "CDP-A-Rating für Klimastrategie",
-      "grund": "Am 07.12.2026 erhielt Vusion das CDP-Rating A. Am 02.12. hob Exane BNP Paribas das Kursziel von 180 auf 210 € an.",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Seit 10.12.2026 nur Kursberichte (11.12.: Aktie fast +2 %). Keine neuen Firmenmeldungen gefunden.",
       "quellen": [
-        "https://www.ideal-investisseur.fr/en/stock-news/vusion-gains-nearly-2-against-a-falling-sbf-120/31566.html"
+        "https://www.ideal-investisseur.fr/en/stock-news/vusiongroup/FR0010282822?page=1"
       ],
-      "datum": "2026-12-14",
+      "datum": "2026-12-17",
       "von": "News-Agenten"
     },
     "EMR.AX": {
@@ -321,6 +321,27 @@
       "kurz": "Keine wichtigen neuen Nachrichten",
       "grund": "Für die letzten 7 Tage (bis 17.12.2026) wurden keine wichtigen Nachrichten gefunden.",
       "quellen": [],
+      "datum": "2026-12-17",
+      "von": "News-Agenten"
+    },
+    "CORT": {
+      "urteil": "neutral",
+      "kurz": "FDA verlängert Prüfung um 90 Tage",
+      "grund": "Am 11.12.2026 hat die FDA die Prüfung von Relacorilant (Cushing) bis 17.03.2027 verlängert, wegen Gesprächen über den Beipackzettel. Am 09.12. wurde ein neuer Finanzchef ernannt.",
+      "quellen": [
+        "https://finviz.com/news/432705/corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism",
+        "https://finance.yahoo.com/healthcare/articles/us-fda-extends-review-corcepts-133337358.html"
+      ],
+      "datum": "2026-12-17",
+      "von": "News-Agenten"
+    },
+    "0340.HK": {
+      "urteil": "neutral",
+      "kurz": "Nur Routinemeldung zur Aktienanzahl",
+      "grund": "Im Dezember 2026 nur der Monatsbericht zu den Aktien für November. Keine wichtigen Firmenmeldungen gefunden.",
+      "quellen": [
+        "https://6ix.com/news/monthly-return-of-equity-issuer-on-movements-in-securities-for-the-month-ended-30-nov-2026-4"
+      ],
       "datum": "2026-12-17",
       "von": "News-Agenten"
     }
