@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-16T20:52:17+01:00",
+  "stand": "2026-12-17T07:05:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -11,16 +11,6 @@
         "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
       ],
       "datum": "2026-12-16",
-      "von": "News-Agenten"
-    },
-    "UCG.MI": {
-      "urteil": "neutral",
-      "kurz": "Auszeichnung Bank des Jahres Europa",
-      "grund": "Am 03.12.2026 wählte The Banker UniCredit zur Bank des Jahres in Europa. Das hat keine direkte Wirkung auf Zahlen oder Ausblick.",
-      "quellen": [
-        "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/the-banker-unicredit-banca-dell-anno-in-europa-115_2026-12-03_TLB.html?lang=it"
-      ],
-      "datum": "2026-12-09",
       "von": "News-Agenten"
     },
     "SAP": {
@@ -178,14 +168,6 @@
       "datum": "2026-12-16",
       "von": "News-Agenten"
     },
-    "TDW": {
-      "urteil": "neutral",
-      "kurz": "Keine neue Nachricht gefunden",
-      "grund": "Für die letzten 7 Tage (02.–09.12.2026) wurde keine wichtige Meldung gefunden.",
-      "quellen": [],
-      "datum": "2026-12-09",
-      "von": "News-Agenten"
-    },
     "WAWI.OL": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen Meldungen gefunden",
@@ -222,12 +204,12 @@
     },
     "6857.T": {
       "urteil": "neutral",
-      "kurz": "Neues Testprodukt mit NVIDIA",
-      "grund": "Am 07.12.2026 stellte Advantest die Testlösung ACS Edge 4.0 auf Basis von NVIDIA Grace Blackwell vor. Ein Auftrag oder neuer Ausblick ist das nicht.",
+      "kurz": "Nur Termin für Quartalszahlen",
+      "grund": "Am 15.12.2026 nannte Advantest den Termin für die Q3-Zahlen (27.01.2027). Keine Änderung der Prognose in den letzten 7 Tagen.",
       "quellen": [
-        "https://www.advantest.com/en/news/2026/20261207_02.html"
+        "https://www.advantest.com/en/news/2026/"
       ],
-      "datum": "2026-12-09",
+      "datum": "2026-12-17",
       "von": "News-Agenten"
     },
     "9449.T": {
@@ -332,6 +314,14 @@
         "https://www.londonstockexchange.com/news-article/SAGA/committee-changes/17806864"
       ],
       "datum": "2026-12-16",
+      "von": "News-Agenten"
+    },
+    "4568.T": {
+      "urteil": "neutral",
+      "kurz": "Keine wichtigen neuen Nachrichten",
+      "grund": "Für die letzten 7 Tage (bis 17.12.2026) wurden keine wichtigen Nachrichten gefunden.",
+      "quellen": [],
+      "datum": "2026-12-17",
       "von": "News-Agenten"
     }
   }
