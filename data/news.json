@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-18T07:00:00+01:00",
+  "stand": "2026-12-18T20:52:51+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -169,10 +169,12 @@
     },
     "WAWI.OL": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Meldungen gefunden",
-      "grund": "Für den 04.–11.12.2026 wurden keine neuen Mitteilungen gefunden. Der Jahresausblick kam im Vorjahr Mitte Dezember.",
-      "quellen": [],
-      "datum": "2026-12-11",
+      "kurz": "Flottenumbau mit Schiffskäufen",
+      "grund": "Am 15.12.2026 meldete die Firma den Kauf von drei neuen Schiffen und die Charter von drei weiteren (zusammen etwa 300 Mio. USD). Zwei alte Schiffe werden für über 100 Mio. USD verkauft, mit etwa 90 Mio. USD Buchgewinn.",
+      "quellen": [
+        "https://www.ajot.com/news/wallenius-wilhelmsen-secures-future-capacity-through-strategic-fleet-transactions"
+      ],
+      "datum": "2026-12-18",
       "von": "News-Agenten"
     },
     "1910.HK": {
