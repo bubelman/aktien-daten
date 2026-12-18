@@ -1,36 +1,35 @@
 {
- "stand": "2026-12-17T01:56:33+00:00",
+ "stand": "2026-12-18T01:01:28+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2415,
+   "ueber_grenze": 2423,
    "ohne_wechselkurs": 0,
-   "neu": 4
+   "neu": 2
   },
   "de": {
    "gefunden": 2387,
-   "ueber_grenze": 804,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ueber_grenze": 807,
+   "ohne_wechselkurs": 0
   },
   "gb": {
    "gefunden": 3000,
-   "ueber_grenze": 32,
+   "ueber_grenze": 31,
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 988,
-   "ueber_grenze": 136,
+   "gefunden": 986,
+   "ueber_grenze": 138,
    "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 368,
-   "ueber_grenze": 55,
+   "gefunden": 366,
+   "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 194,
+   "gefunden": 191,
    "ueber_grenze": 72,
    "ohne_wechselkurs": 0
   },
@@ -40,119 +39,105 @@
    "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 578,
-   "ueber_grenze": 163,
-   "ohne_wechselkurs": 0
-  },
-  "se": {
-   "gefunden": 1183,
+   "gefunden": 584,
    "ueber_grenze": 165,
    "ohne_wechselkurs": 0
   },
+  "se": {
+   "gefunden": 1184,
+   "ueber_grenze": 167,
+   "ohne_wechselkurs": 0
+  },
   "dk": {
-   "gefunden": 587,
+   "gefunden": 582,
    "ueber_grenze": 44,
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 621,
-   "ueber_grenze": 61,
+   "gefunden": 619,
+   "ueber_grenze": 63,
    "ohne_wechselkurs": 0
   },
   "fi": {
-   "gefunden": 200,
+   "gefunden": 201,
    "ueber_grenze": 41,
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 195,
+   "gefunden": 197,
    "ueber_grenze": 41,
    "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 883,
+   "ueber_grenze": 881,
    "ohne_wechselkurs": 0
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 699,
+   "ueber_grenze": 704,
    "ohne_wechselkurs": 0,
-   "neu": 1
+   "neu": 4
   },
   "ca": {
-   "gefunden": 1070,
-   "ueber_grenze": 260,
+   "gefunden": 1074,
+   "ueber_grenze": 258,
    "ohne_wechselkurs": 0
   },
   "au": {
-   "gefunden": 1911,
-   "ueber_grenze": 197,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "gefunden": 1908,
+   "ueber_grenze": 198,
+   "ohne_wechselkurs": 0
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 563,
-   "ohne_wechselkurs": 1,
-   "neu": 1
+   "ueber_grenze": 562,
+   "ohne_wechselkurs": 1
   }
  },
  "neu": [
-  "3752.HK",
-  "IRMD",
-  "MTRI",
-  "VVVV",
-  "SHAZ",
-  "EUZ.DE",
-  "6516.T",
-  "BVS.AX"
+  "IAM",
+  "FEIM",
+  "6807.T",
+  "9722.T",
+  "6745.T",
+  "1926.T"
  ],
- "financedatabase": 93899,
+ "financedatabase": 93896,
  "zweitlistings_aussortiert": 1,
- "kandidaten_gesamt": 8,
+ "kandidaten_gesamt": 6,
  "beispiele": [
   [
-   "3752.HK",
-   "Rokae (Shandong) Robotics Group Inc.",
-   1.4
+   "IAM",
+   "Iambic Therapeutics, Inc.",
+   1.1
   ],
   [
-   "IRMD",
-   "IRADIMED CORPORATION",
+   "FEIM",
+   "Frequency Electronics, Inc.",
    1.0
   ],
   [
-   "MTRI",
-   "Mentari Therapeutics, Inc.",
+   "6807.T",
+   "Japan Aviation Electronics Industry, Limited",
    1.0
   ],
   [
-   "VVVV",
-   "vVARDIS Holding AG",
+   "9722.T",
+   "Fujita Kanko Inc.",
    1.0
   ],
   [
-   "SHAZ",
-   "SharonAI Holdings Inc.",
+   "6745.T",
+   "Hochiki Corporation",
    1.0
   ],
   [
-   "EUZ.DE",
-   "Eckert & Ziegler SE",
-   1.0
-  ],
-  [
-   "6516.T",
-   "Sanyo Denki Co., Ltd.",
-   1.0
-  ],
-  [
-   "BVS.AX",
-   "Bravura Solutions Limited",
+   "1926.T",
+   "Raito Kogyo Co., Ltd.",
    1.0
   ]
  ],
- "vorher": 5186,
- "nachher": 5194
+ "vorher": 5194,
+ "nachher": 5200
 }
