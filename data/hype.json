@@ -1,38 +1,7 @@
 {
- "stand": "2026-12-17T12:10:00+01:00",
+ "stand": "2026-12-18T12:20:00+01:00",
  "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
  "aktien": {
-  "VKTX": {
-   "grund": "+16 % am 10.12. und rund +31 % in zwei Tagen, weil über eine Übernahme durch AbbVie spekuliert wird (nicht bestätigt); Abnehmmittel VK2735.",
-   "quellen": [
-    "https://stocktwits.com/news-articles/markets/equity/vktx-stock-abbvie-buyout-buzz-rally-bulls-brush-off-director-3m-sale-plan/cN5FsU9R9UQ",
-    "https://www.trefis.com/stock/vktx/articles/634191/why-is-viking-therapeutics-stock-going-up/2026-12-11"
-   ],
-   "staerke": 3,
-   "datum": "2026-12-14",
-   "von": "Aktien-Scout"
-  },
-  "ANT": {
-   "grund": "+37 % in der Woche bis 6.12. vor der Aufnahme in den Nasdaq-100 am 21.12., am 11.12. noch einmal fast +5 %; BTG Pactual startet mit Kaufen.",
-   "quellen": [
-    "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9",
-    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html",
-    "https://dailytradealert.com/2026/12/11/analyst-upgrades-and-downgrades-for-friday-12-11/"
-   ],
-   "staerke": 3,
-   "datum": "2026-12-14",
-   "von": "Aktien-Scout"
-  },
-  "NVDA": {
-   "grund": "Eine der meistbeachteten Aktien bei Privatanlegern: verspäteter Quartalsbericht und Anhörungen von Jensen Huang; am 10.12. über −5 %, am 11.12. +1,5 %.",
-   "quellen": [
-    "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9",
-    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
-   ],
-   "staerke": 2,
-   "datum": "2026-12-14",
-   "von": "Aktien-Scout"
-  },
   "ORCL": {
    "grund": "+9,9 % am 15.12. nach Quartalszahlen: Umsatz +38 % auf 22,1 Mrd. $, Gewinn je Aktie 2,04 $ statt erwartet 1,89 $.",
    "quellen": [
@@ -64,12 +33,13 @@
    "von": "Aktien-Scout"
   },
   "MU": {
-   "grund": "+7,9 % am 16.12. nach einem Vertrag mit Apple über 8,5 Mrd. $ für Speicherchips aus den USA; Quartalszahlen am 17.12.",
+   "grund": "Rekord-Quartal am 17.12.: Umsatz 63,6 Mrd. $ (+366 %), über den Erwartungen; trotzdem vorbörslich −5,4 % am 18.12. nach rund +21 % in einem Monat.",
    "quellen": [
-    "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    "https://stocktwits.com/news-articles/markets/equity/mu-dips-after-q1-report-analyst-says-upcycle-flattening-out-in-real-time-sees-downturn-post-2028-peak/cNdd1t6RaPA",
+    "https://seekingalpha.com/news/4684263-biggest-stock-movers-friday-bb-mu-and-more"
    ],
-   "datum": "2026-12-17",
    "staerke": 3,
+   "datum": "2026-12-18",
    "von": "Aktien-Scout"
   },
   "IQMX": {
@@ -97,6 +67,35 @@
    ],
    "datum": "2026-12-17",
    "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "NVDA": {
+   "grund": "+11,7 % am 17.12., bester Tag seit Jensen Huangs Rückkehr; US-Handelsminister Lutnick sagte vor dem Senat, Huang habe die nationale Sicherheit nicht gefährdet.",
+   "quellen": [
+    "https://www.fxleaders.com/news/2026/12/18/nvidia-surges-nearly-12-in-best-day-since-ceo-jensen-huangs-reinstatement/",
+    "https://stocktwits.com/news-articles/markets/equity/nvidia-received-us-licenses-to-sell-127-k-h200-chips-to-china-highlights-lutnick-says-jensen-huang-should-not-be-indicted/cNdcnx4Ra2q"
+   ],
+   "staerke": 3,
+   "datum": "2026-12-18",
+   "von": "Aktien-Scout"
+  },
+  "JBL": {
+   "grund": "+18 % am 16.12. nach Quartalszahlen: Umsatz +51 % auf 12,55 Mrd. $, Ziel für den Gewinn je Aktie 2027 auf 22,25 $ angehoben; rund +26 % in einem Monat.",
+   "quellen": [
+    "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/",
+    "https://stocktwits.com/news/equity/markets/jbl-stock-hits-over-one-month-high-after-q1-beat-ceo-says-ai-revenue-set-to-hit-27-6-b-in-2027/cNdGh1CRaTF"
+   ],
+   "staerke": 3,
+   "datum": "2026-12-18",
+   "von": "Aktien-Scout"
+  },
+  "NVO": {
+   "grund": "US-Behörde FDA lässt am 17.12. das Abnehmmittel Glemway zu; Aktie nachbörslich rund +2 %, auf Stocktwits viel diskutiert.",
+   "quellen": [
+    "https://finance.yahoo.com/healthcare/articles/nvo-stock-advances-hours-glemway-001316929.html"
+   ],
+   "staerke": 1,
+   "datum": "2026-12-18",
    "von": "Aktien-Scout"
   }
  }
