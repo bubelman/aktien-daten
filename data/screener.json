@@ -1,35 +1,35 @@
 {
- "stand": "2026-12-18T01:01:28+00:00",
+ "stand": "2026-12-19T00:55:09+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2423,
+   "ueber_grenze": 2438,
    "ohne_wechselkurs": 0,
-   "neu": 2
+   "neu": 3
   },
   "de": {
-   "gefunden": 2387,
-   "ueber_grenze": 807,
+   "gefunden": 2385,
+   "ueber_grenze": 808,
    "ohne_wechselkurs": 0
   },
   "gb": {
    "gefunden": 3000,
-   "ueber_grenze": 31,
+   "ueber_grenze": 33,
    "ohne_wechselkurs": 0
   },
   "fr": {
    "gefunden": 986,
-   "ueber_grenze": 138,
+   "ueber_grenze": 137,
    "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 366,
+   "gefunden": 368,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 191,
+   "gefunden": 193,
    "ueber_grenze": 72,
    "ohne_wechselkurs": 0
   },
@@ -40,12 +40,12 @@
   },
   "ch": {
    "gefunden": 584,
-   "ueber_grenze": 165,
+   "ueber_grenze": 166,
    "ohne_wechselkurs": 0
   },
   "se": {
-   "gefunden": 1184,
-   "ueber_grenze": 167,
+   "gefunden": 1179,
+   "ueber_grenze": 168,
    "ohne_wechselkurs": 0
   },
   "dk": {
@@ -54,7 +54,7 @@
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 619,
+   "gefunden": 626,
    "ueber_grenze": 63,
    "ohne_wechselkurs": 0
   },
@@ -70,74 +70,62 @@
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 881,
+   "ueber_grenze": 883,
    "ohne_wechselkurs": 0
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 704,
-   "ohne_wechselkurs": 0,
-   "neu": 4
-  },
-  "ca": {
-   "gefunden": 1074,
-   "ueber_grenze": 258,
+   "ueber_grenze": 702,
    "ohne_wechselkurs": 0
   },
+  "ca": {
+   "gefunden": 1071,
+   "ueber_grenze": 260,
+   "ohne_wechselkurs": 0,
+   "neu": 1
+  },
   "au": {
-   "gefunden": 1908,
-   "ueber_grenze": 198,
+   "gefunden": 1897,
+   "ueber_grenze": 197,
    "ohne_wechselkurs": 0
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 562,
+   "ueber_grenze": 559,
    "ohne_wechselkurs": 1
   }
  },
  "neu": [
-  "IAM",
-  "FEIM",
-  "6807.T",
-  "9722.T",
-  "6745.T",
-  "1926.T"
+  "XNDU.TO",
+  "PUBM",
+  "EVLV",
+  "NWCL"
  ],
- "financedatabase": 93896,
+ "financedatabase": 93887,
  "zweitlistings_aussortiert": 1,
- "kandidaten_gesamt": 6,
+ "kandidaten_gesamt": 4,
  "beispiele": [
   [
-   "IAM",
-   "Iambic Therapeutics, Inc.",
+   "XNDU.TO",
+   "Xanadu Quantum Technologies Limited",
    1.1
   ],
   [
-   "FEIM",
-   "Frequency Electronics, Inc.",
+   "PUBM",
+   "PubMatic, Inc.",
    1.0
   ],
   [
-   "6807.T",
-   "Japan Aviation Electronics Industry, Limited",
+   "EVLV",
+   "Evolv Technologies Holdings, Inc.",
    1.0
   ],
   [
-   "9722.T",
-   "Fujita Kanko Inc.",
-   1.0
-  ],
-  [
-   "6745.T",
-   "Hochiki Corporation",
-   1.0
-  ],
-  [
-   "1926.T",
-   "Raito Kogyo Co., Ltd.",
+   "NWCL",
+   "newcleo plc",
    1.0
   ]
  ],
- "vorher": 5194,
- "nachher": 5200
+ "vorher": 5200,
+ "nachher": 5204
 }
