@@ -522,26 +522,42 @@ prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/all
 **Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
 
+### A27 (20.12.2026, vom Chef): NOTIZEN.md entschlacken – jede Aufgabe liest sie, das kostet Tokens
+Warum: NOTIZEN.md hat am 20.12. 603 Zeilen / 92 KB (nach A11 am 22.11. waren es 294 Zeilen / 30 KB). Scout und Chef lesen sie komplett, die anderen große Teile.
+Allein das Protokoll (Zeilen ~117–428) ist über die Hälfte. Keine Regeländerung, nur Ordnung. Feiertage = ruhige Zeit dafür.
+Schritte (Lauf 21:41, ohne Agent oder 1 Prüf-Agent):
+1. Wörtlich nach NOTIZEN_ARCHIV.md verschieben (oben neuer Abschnitt „Archiv vom 20.12.2026“): Protokoll-Einträge vor dem 14.12.2026 (Nachtschicht,
+   Scout, Aufpasser) – AUSSER Einträgen mit „(Chat“ oder Levins Wörtern/Entscheidungen; die bleiben, auf eine Zeile gekürzt, Langfassung ins Archiv.
+   Gegenprüfungen: je Aktie nur die neueste behalten (A18/A24-Absätze ins Archiv, eine Zeile Verweis lassen). Chef-Pläne vor dem 20.12. ins Archiv.
+2. Nichts an den Abschnitten TOKEN SPAREN, Levins Regeln, Wie gerechnet wird, Abläufe, Aktien-Scout, Offene Aufträge, Bekannte Grenzen, Regeln für die Nachtschicht ändern
+   (außer offensichtlich doppelte Sätze).
+3. Test: jede entfernte Zeile steht wörtlich im Archiv (Python: Zeilen-Menge alt ⊆ neu ∪ Archiv); alle Überschriften da; Zeilen/KB vorher/nachher ins Protokoll.
+Erfolg: NOTIZEN.md unter 45 KB, keine Information verloren. Danach diesen Auftrag ins Protokoll verschieben.
+
+### A28 (20.12.2026, vom Chef): Warum schneiden „Top ja“-Aktien schlechter ab? – nur messen, keine Regel ändern
+Warum: data/trefferquote.json (Stand 18.12.): in 4 von 4 echten Wochen waren Aktien mit Top-Bedingungen schlechter als ohne
+(+4,1/+5,0; +0,8/+1,8; −2,2/−2,0; +1,1/+1,9 %); 1 Monat seit 18.11.: Top ja −1,1 % (510 Aktien), nein +1,6 % (1899). 7–10 Punkte waren 3 von 4 Wochen besser als alle.
+4 Wochen sagen wenig – aber das Muster ist gleichmäßig. Wir wollen wissen, welcher Teil es macht, bevor jemand über Regeln redet.
+Schritte (Lauf 21:41, höchstens 1 Agent, nur Python, kein Internet nötig):
+1. Aus data/verlauf (echte Schnappschüsse ab 20.11., Felder punkte, abstand_pct, top, kurs_eur) je Woche Fr→Fr wie wochen_reihe() die Rendite rechnen (Splits/Ausreißer wie A20/A22).
+2. Aufteilen: Top ja/nein jeweils nach Abstand-Gruppen (15–30, 30–60, 60–100, über 100 %), nach Punkten (unter 5 / 5–6 / 7–10), nach Sektor (aus data/aktien.json),
+   und ob die Aktie in bericht.json "abstand_verdacht" steht. Zusätzlich: Aktien mit Abstand > 15 % aber Top nein (Trend fällt oder Zykliker) gegen Top ja.
+3. Ergebnis als data/top_analyse.json (Tabellen mit Anzahl und Mittel) + 3–5 Sätze im Protokoll: Wo kommt der Rückstand her? Immer mit Hinweis „4 Wochen, Zufall möglich“.
+4. Nur Messung: bewertung.py nicht ändern. Passt ein Fund zum Zweig vorschlag/zykliker-und-mitte (Mitte höchstens 2× Kursziel), das im Protokoll sagen – der Chef legt es Levin vor.
+Test: Summen der Gruppen = Gesamtzahl der Woche; Wochenmittel „alle“ = Wert in trefferquote.json (±0,1). Erfolg: data/top_analyse.json da, Protokollzeile mit Ergebnis.
+
 ## Chef – Plan
-### 16.12.2026 (Mi): 1 Auftrag (A26 Feiertage, Lauf 21:41)
-Lage: 5186 Aktien mit Kurs (16.12. 19:21 UTC), Grunddaten 16.12.; Dashboard-Daten 16.12. 13:33, Trefferquote v17 (3:45). Alle Aktien-Aufgaben zuletzt SUCCEEDED.
-Seit So: A23, A24, A25 erledigt (A25 Fehlalarm), OGN gesperrt, 7 Screener-Neue. Trefferquote: keine neue Woche seit 13.12. (nächste nach Fr 18.12.).
-Offen: A6, A21 Teil 2 und Zweig zykliker-und-mitte warten weiter auf Levin (am 13.12. gefragt, keine Antwort). Keine Zahlen von Levins Aktien bis SAP 28.01.
-Nächste Gegenprüfung reihum: ENR.DE (zuletzt 26.11.).
-### 13.12.2026 (So) – Plan für die nächsten 1–2 Wochen
-Lage: 5175 Aktien im Programm (alle mit Kurs, Stand 12.12. 20:49 UTC), 4224 bewertet, 950 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 0.
-Woche: +30 Kürzel (Screener), 6 gesperrt (AES, ATH.TO, NG.TO, SPI.L, BNT.TO, FII; dazu SMDS), +11 bewertet. Alle Aufgaben zuletzt SUCCEEDED, Dashboard-Daten 11.12. 21:34 (Wochenende ok).
-Gut: Übernahmen/Delistings schnell gesperrt, Trefferquote täglich hochgeladen (A15), neue App-Funktionen 11.12. (Chart, Dividende, Insider usw.) laufen: wochen bei 4218, insider_netto_6m erst 557 von 1862 US (600 je Woche, füllt sich).
-Schwach: alle.json wuchs durch die Chart-Daten von 6,45 auf 8,16 MB (+26 %, A21 Teil 2 wartet auf Levin); Kopie dashboard/index.html ist älter als Live-Seite v59;
-Gegenprüfung IFX.DE seit 26.11. offen (Plan 09.12. nicht erledigt).
-Trefferquote (3 echte Wochen): 7–10 Punkte 3 von 3 besser als alle (+6,0/+4,8; +3,9/+1,6; −1,4/−2,1 %), Top ja 0 von 3 besser als nein → noch ohne Aussage.
-1. A23 Kopie der Live-Seite sichern (Lauf Mo 14.12. 21:41).
-2. A24 Neue Felder vom 11.12. gegenprüfen + IFX.DE (Lauf Di 15.12. 21:41).
-3. Laufend: BNT.TO-Delisting 14.12. (gesperrt), A15 (3:41). Keine Zahlen von Levins Aktien bis 28.01. (SAP).
-An Levin gefragt (13.12.): (1) A21 Teil 2 jetzt inkl. Chart-Daten auslagern (braucht Text-Änderung „Meine Aktien aktualisieren“), (2) Zweig vorschlag/zykliker-und-mitte übernehmen.
-Stand früherer Chef-Aufträge: A21 Teil 1 erledigt, Teil 2 blockiert; A22 erledigt; A6/A14 warten auf Levin.
-### 09.12.2026 (Mi): keine neuen Aufträge; Nacht: Prüfen, Gegenprüfung IFX.DE (nicht erledigt), AVGO-Zahlen-Check 10.12. 3:41 (erledigt).
-### Frühere Pläne kurz: 06.12. A21 (Teil 1 erledigt, Teil 2 blockiert), A22 erledigt; 09.12. keine Aufträge; 22.11.–02.12. A7, A11–A20 erledigt.
+### 20.12.2026 (So) – Plan für die nächsten 1–2 Wochen (Feiertage 21.12.–08.01.)
+Lage: 5204 Aktien im Programm (alle mit Kurs, Stand Fr 18.12. Schluss), 4232 bewertet, 971 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 0.
+Woche: +29 Kürzel (Screener), OGN gesperrt, +8 bewertet. Alle Aktien-Aufgaben zuletzt SUCCEEDED (Nachtschicht 3:41 ~2 Min., Aufpasser ~1 Min., Scout ~9 Min.); Dashboard-Daten 18.12. 21:34 (Wochenende ok), Trefferquote v19 (20.12. 3:45).
+Gut: A24, A25 (Fehlalarm), A26 erledigt; Gegenprüfungen ENR.DE, AVGO, NVDA passen; Kurse stündlich ohne Lücke. Schwach: alle.json 8,25 MB (wächst weiter, A21 Teil 2 blockiert); NOTIZEN.md 92 KB.
+Trefferquote (4 echte Wochen): 7–10 Punkte 3 von 4 besser als alle; Top ja 0 von 4 besser als nein → A28.
+1. A27 NOTIZEN.md entschlacken (Lauf Mo 21.12. 21:41).
+2. A28 Top-Bedingungen messen (Lauf Di 22.12. 21:41 oder danach).
+3. Laufend: A15 (3:41), Gegenprüfung reihum SAP. Feiertage siehe „Abläufe“ – kein Workflow-Neustart nötig. Keine Zahlen von Levins Aktien bis SAP 28.01.
+An Levin gefragt (20.12.): Freigabe A6 + A21 Teil 2 (Text „Meine Aktien aktualisieren“ ändern). Zweig zykliker-und-mitte wartet weiter (13.12. gefragt), erst nach A28 wieder vorlegen.
+Stand Chef-Aufträge: A23, A24, A26 erledigt; A25 Fehlalarm; A21 Teil 2 und A6 blockiert (Levin); A27, A28 offen.
+### Frühere Pläne kurz: 16.12. A26 erledigt; 13.12. A23, A24 erledigt, Fragen an Levin (A21 Teil 2, Zweig) ohne Antwort; 09.12. keine Aufträge; 06.12. A21 Teil 1, A22 erledigt; 22.11.–02.12. A7, A11–A20 erledigt.
 
 ## Bekannte Grenzen und offene Ideen
 - Yahoo-Schätzungen sind oft „bereinigt“ (ohne Sonderkosten); andere Quellen nennen niedrigere Gewinne
