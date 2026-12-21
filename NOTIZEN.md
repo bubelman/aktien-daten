@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 21.12.2026 (Nachtschicht 21:41, ohne Code-Änderung an bewertung.py): **A28 erledigt** – neu top_analyse.py → data/top_analyse.json (nur Messung, 4 Wochen 20.11.–18.12., 14809 Aktien-Wochen; „alle“ und Top ja/nein je Woche gleich trefferquote.json). Ergebnis: Top ja +0,6 % je Woche, Top nein +1,3 %. Der Rückstand steckt vor allem bei Top ja mit unter 5 Punkten (1835 von 2881, +0,3 %); Top ja mit 5–6 (+1,1 %) und 7–10 Punkten (+1,5 %) liegen näher am Schnitt (+1,2 %). Abstand erklärt es nicht: Top ja in allen Abstand-Gruppen +0,5 bis +0,8 %, Top nein mit Abstand ab 15 % (Trend fällt/Zykliker) dagegen +1,8 % (4532). Finanzwerte Top ja −0,8 % (685, größte Gruppe). abstand_verdacht (200 Top ja, +0,1 %) und Fluglinien (50) zu klein für den Rückstand – passt nur schwach zum Zweig zykliker-und-mitte. 4 Wochen, Zufall möglich. Prüfagent: Rechnung ok, Grenze 15 % angeglichen.
 - 21.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 14.–18.12. – ACN, AAL, AXS, BBD, BYD, KMX, CM.TO, C, GS, HSTM, HLI, IMO.TO, ITUB, MS, ORA, PNW, PPG, SCCO, W, WFC, GEV, PG, EQIX – alle schon in tickers.txt). Gemeldet: SAGA.L, HUM, HAUTO.OL (je über 30 Tage seit letzter Meldung), MWH, 2400.HK. Ausgelassen: CPA, 1508.HK, 9618.HK, HRMY, PGY (Sondereffekt-Muster). Hype-Liste: 9 Aktien (neu ANT nach Nasdaq-100-Aufnahme, RGTI, IONQ, CRWD, APP; NVDA/MU erneuert; Einträge 16./17.12. entfernt). ApeWisdom/Yahoo Trending nicht abrufbar, Reddit-Zahlen von altindex.
 - 20.12.2026 (Nachtschicht 21:41, So, ohne Agenten): **A27 erledigt** – NOTIZEN.md entschlackt: Protokoll vor dem 14.12. (außer Chat-Einträgen), ältere Gegenprüfungen je Aktie, A18/A24 wörtlich nach NOTIZEN_ARCHIV.md („Archiv vom 20.12.2026“); Chat-Eintrag 11.12. auf eine Zeile gekürzt. Vorher 619 Zeilen / 96,7 KB, nachher ~280 Zeilen / ~36 KB. Test: alle alten Zeilen in NOTIZEN.md ∪ Archiv, alle Überschriften da. Prüfung ok (Wochenende; Fehlercode 0, pruefung leer, 5204 mit Kurs, 971 ausgefallen wie Fr), Screener-Kürzel 19.12. (XNDU.TO, PUBM, EVLV, NWCL) haben Kurse. Keine Zahlen von Levins Aktien bis SAP 28.01.
 - 20.12.2026 (Nachtschicht 3:41, So): Prüfung ok (Wochenende, keine Lücken; bewertung.py Fehlercode 0, "pruefung" leer, 971 ausgefallen wie Vorabend). A15: Trefferquote (Stand 18.12.) hochgeladen, datasets/trefferquote v19.
@@ -192,18 +193,6 @@ prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/all
 **Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
 
-### A28 (20.12.2026, vom Chef): Warum schneiden „Top ja“-Aktien schlechter ab? – nur messen, keine Regel ändern
-Warum: data/trefferquote.json (Stand 18.12.): in 4 von 4 echten Wochen waren Aktien mit Top-Bedingungen schlechter als ohne
-(+4,1/+5,0; +0,8/+1,8; −2,2/−2,0; +1,1/+1,9 %); 1 Monat seit 18.11.: Top ja −1,1 % (510 Aktien), nein +1,6 % (1899). 7–10 Punkte waren 3 von 4 Wochen besser als alle.
-4 Wochen sagen wenig – aber das Muster ist gleichmäßig. Wir wollen wissen, welcher Teil es macht, bevor jemand über Regeln redet.
-Schritte (Lauf 21:41, höchstens 1 Agent, nur Python, kein Internet nötig):
-1. Aus data/verlauf (echte Schnappschüsse ab 20.11., Felder punkte, abstand_pct, top, kurs_eur) je Woche Fr→Fr wie wochen_reihe() die Rendite rechnen (Splits/Ausreißer wie A20/A22).
-2. Aufteilen: Top ja/nein jeweils nach Abstand-Gruppen (15–30, 30–60, 60–100, über 100 %), nach Punkten (unter 5 / 5–6 / 7–10), nach Sektor (aus data/aktien.json),
-   und ob die Aktie in bericht.json "abstand_verdacht" steht. Zusätzlich: Aktien mit Abstand > 15 % aber Top nein (Trend fällt oder Zykliker) gegen Top ja.
-3. Ergebnis als data/top_analyse.json (Tabellen mit Anzahl und Mittel) + 3–5 Sätze im Protokoll: Wo kommt der Rückstand her? Immer mit Hinweis „4 Wochen, Zufall möglich“.
-4. Nur Messung: bewertung.py nicht ändern. Passt ein Fund zum Zweig vorschlag/zykliker-und-mitte (Mitte höchstens 2× Kursziel), das im Protokoll sagen – der Chef legt es Levin vor.
-Test: Summen der Gruppen = Gesamtzahl der Woche; Wochenmittel „alle“ = Wert in trefferquote.json (±0,1). Erfolg: data/top_analyse.json da, Protokollzeile mit Ergebnis.
-
 ## Chef – Plan
 ### 20.12.2026 (So) – Plan für die nächsten 1–2 Wochen (Feiertage 21.12.–08.01.)
 Lage: 5204 Aktien im Programm (alle mit Kurs, Stand Fr 18.12. Schluss), 4232 bewertet, 971 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 0.
@@ -214,7 +203,7 @@ Trefferquote (4 echte Wochen): 7–10 Punkte 3 von 4 besser als alle; Top ja 0 v
 2. A28 Top-Bedingungen messen (Lauf Di 22.12. 21:41 oder danach).
 3. Laufend: A15 (3:41), Gegenprüfung reihum SAP. Feiertage siehe „Abläufe“ – kein Workflow-Neustart nötig. Keine Zahlen von Levins Aktien bis SAP 28.01.
 An Levin gefragt (20.12.): Freigabe A6 + A21 Teil 2 (Text „Meine Aktien aktualisieren“ ändern). Zweig zykliker-und-mitte wartet weiter (13.12. gefragt), erst nach A28 wieder vorlegen.
-Stand Chef-Aufträge: A23, A24, A26 erledigt; A25 Fehlalarm; A21 Teil 2 und A6 blockiert (Levin); A27, A28 offen.
+Stand Chef-Aufträge: A23, A24, A26, A27, A28 erledigt; A25 Fehlalarm; A21 Teil 2 und A6 blockiert (Levin).
 ### Frühere Pläne kurz: 16.12. A26 erledigt; 13.12. A23, A24 erledigt, Fragen an Levin (A21 Teil 2, Zweig) ohne Antwort; 09.12. keine Aufträge; 06.12. A21 Teil 1, A22 erledigt; 22.11.–02.12. A7, A11–A20 erledigt.
 
 ## Bekannte Grenzen und offene Ideen
