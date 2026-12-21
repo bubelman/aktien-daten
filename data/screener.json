@@ -1,15 +1,15 @@
 {
- "stand": "2026-12-20T00:05:24+00:00",
+ "stand": "2026-12-21T00:45:35+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2449,
+   "ueber_grenze": 2429,
    "ohne_wechselkurs": 0
   },
   "de": {
    "gefunden": 2382,
-   "ueber_grenze": 818,
+   "ueber_grenze": 810,
    "ohne_wechselkurs": 0
   },
   "gb": {
@@ -18,43 +18,43 @@
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 977,
-   "ueber_grenze": 140,
+   "gefunden": 978,
+   "ueber_grenze": 137,
    "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 367,
+   "gefunden": 368,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
    "gefunden": 193,
-   "ueber_grenze": 73,
+   "ueber_grenze": 72,
    "ohne_wechselkurs": 0
   },
   "it": {
    "gefunden": 3000,
-   "ueber_grenze": 83,
+   "ueber_grenze": 81,
    "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 566,
+   "gefunden": 567,
    "ueber_grenze": 161,
    "ohne_wechselkurs": 0
   },
   "se": {
    "gefunden": 1153,
-   "ueber_grenze": 171,
+   "ueber_grenze": 168,
    "ohne_wechselkurs": 0
   },
   "dk": {
    "gefunden": 572,
-   "ueber_grenze": 46,
+   "ueber_grenze": 44,
    "ohne_wechselkurs": 0
   },
   "no": {
    "gefunden": 604,
-   "ueber_grenze": 66,
+   "ueber_grenze": 63,
    "ohne_wechselkurs": 0
   },
   "fi": {
@@ -64,40 +64,62 @@
   },
   "be": {
    "gefunden": 195,
-   "ueber_grenze": 43,
+   "ueber_grenze": 42,
    "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 886,
+   "ueber_grenze": 883,
    "ohne_wechselkurs": 0
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 697,
-   "ohne_wechselkurs": 0
+   "ueber_grenze": 706,
+   "ohne_wechselkurs": 0,
+   "neu": 2
   },
   "ca": {
    "gefunden": 1066,
-   "ueber_grenze": 265,
+   "ueber_grenze": 259,
    "ohne_wechselkurs": 0
   },
   "au": {
-   "gefunden": 1885,
-   "ueber_grenze": 205,
+   "gefunden": 1893,
+   "ueber_grenze": 197,
    "ohne_wechselkurs": 0
   },
   "hk": {
    "gefunden": 3000,
    "ueber_grenze": 559,
-   "ohne_wechselkurs": 1
+   "ohne_wechselkurs": 1,
+   "neu": 1
   }
  },
- "neu": [],
+ "neu": [
+  "6800.HK",
+  "215A.T",
+  "9119.T"
+ ],
  "financedatabase": 93887,
  "zweitlistings_aussortiert": 1,
- "kandidaten_gesamt": 0,
- "beispiele": [],
+ "kandidaten_gesamt": 3,
+ "beispiele": [
+  [
+   "6800.HK",
+   "RAYSON",
+   4.0
+  ],
+  [
+   "215A.T",
+   "Timee, Inc.",
+   1.0
+  ],
+  [
+   "9119.T",
+   "Iino Kaiun Kaisha, Ltd.",
+   1.0
+  ]
+ ],
  "vorher": 5204,
- "nachher": 5204
+ "nachher": 5207
 }
