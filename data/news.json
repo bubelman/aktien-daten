@@ -1,56 +1,56 @@
 {
-  "stand": "2026-12-18T20:52:51+01:00",
+  "stand": "2026-12-21T06:54:39+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
-      "urteil": "neutral",
-      "kurz": "Ermittlungen bekannt aber über 7 Tage",
-      "grund": "Die Ermittlungen von SEC und anderen Behörden wurden am 08.–10.12.2026 bekannt und laufen weiter. Seit dem 11.12.2026 gab es dazu keine neue Meldung in den Quellen.",
+      "urteil": "sehr negativ",
+      "kurz": "New Yorker Generalstaatsanwältin ermittelt",
+      "grund": "Am 16.12.2026 wurde bekannt (AP), dass die New Yorker Generalstaatsanwaltschaft zivilrechtlich gegen Nvidia ermittelt. Es geht darum, was Nvidia über das Verhalten von Chef Jensen Huang wusste; Vorladungen wurden verschickt. Das kommt zu den Ermittlungen von SEC und anderen Behörden dazu.",
       "quellen": [
-        "https://cryptobriefing.com/nvidia-faces-mounting-investigations-penalty-risk/",
-        "https://www.businesstoday.com.my/2026/12/10/nvidias-legal-troubles-deepen-with-grand-jury-subpoena-and-shareholder-suits/"
+        "https://www.wfsb.com/2026/12/16/new-york-attorney-general-is-investigating-nvidia-source-tells-ap/?outputType=amp"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "SAP": {
       "urteil": "neutral",
-      "kurz": "KI-Partnerschaft mit Techem",
-      "grund": "Am 12.12.2026 wurde bekannt, dass Techem SAP als Partner für KI-gestützte Energiedienste gewählt hat. Der Aktienrückkauf läuft weiter.",
+      "kurz": "Keine wichtigen neuen Nachrichten",
+      "grund": "Vom 14. bis 21.12.2026 gab es keine wichtige Meldung. Der Techem-KI-Auftrag und die Kurszielerhöhungen von Jefferies und BofA liegen davor (Bericht vom 12.12.2026).",
       "quellen": [
         "https://www.boerse-express.com/news/articles/sap-aktie-der-ki-deal-mit-techem-steht-971275"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "AVGO": {
       "urteil": "neutral",
-      "kurz": "Zahlen liegen über 7 Tage zurück",
-      "grund": "Die guten Quartalszahlen vom 09.12.2026 sind älter als 7 Tage. Seit dem 11.12.2026 gab es keine neue wichtige Firmenmeldung.",
+      "kurz": "BofA nennt Broadcom Top-Chipwert",
+      "grund": "Die starken Q4-Zahlen mit höherem Ausblick kamen vor dem 14.12.2026. Am 14.12. nannte Bank of America Broadcom ihren Top-Chipwert für 2027, am 15.12. äußerte sich Bernstein zur Abhängigkeit von OpenAI und Anthropic.",
       "quellen": [
-        "https://finviz.com/news/432383/broadcom-stock-rises-after-earnings-upbeat-ai-outlook"
+        "https://www.tikr.com/blog/broadcom-soars-14-in-a-week-on-a-100-growth-guide-while-the-market-falls-take-profits-or-buy-more"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "IFX.DE": {
       "urteil": "neutral",
-      "kurz": "Kurs schwach wegen Zinsangst",
-      "grund": "Am 11.12.2026 fiel die Aktie um bis zu 4,6 % nach der Zinserhöhung der US-Notenbank. Eine eigene Firmenmeldung gab es nicht.",
+      "kurz": "Kursziele gesenkt Kaufempfehlungen bleiben",
+      "grund": "Bank of America (80 auf 64 Euro) und HSBC (88 auf 79 Euro) senkten ihre Kursziele, bleiben aber bei Kaufen (Bericht vom 17.12.2026).",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/infineon-aktie-zinsangst-trifft-chipwerte-970950"
+        "https://www.boerse-express.com/news/articles/infineon-aktie-ein-kracher-972645"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "ENR.DE": {
       "urteil": "neutral",
-      "kurz": "Kurs schwach ohne Firmenmeldung",
-      "grund": "Am 12.12.2026 fiel die Aktie um 3,6 % aus Sorge um langsameren Bau von KI-Rechenzentren. Eine negative Firmenmeldung gab es nicht.",
+      "kurz": "Neuer Aktienrückkauf über eine Milliarde",
+      "grund": "Am 18.12.2026 kündigte Siemens Energy einen Aktienrückkauf über bis zu 1 Mrd. Euro ab 04.01.2027 an. Analysten waren gemischt: Bernstein senkte das Kursziel auf 180 Euro (Outperform), Barclays auf 119 Euro (Underweight).",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-donnerschlag-971116"
+        "https://www.pressetext.com/news/20261218027",
+        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-schnell-meldung-972941"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "QNST": {
@@ -65,50 +65,50 @@
     },
     "YOU": {
       "urteil": "neutral",
-      "kurz": "FedRAMP-Zulassung für CLEAR1 Gov",
-      "grund": "Am 09.12.2026 erhielt CLEAR1 Gov die FedRAMP-Zulassung für US-Behörden. Ein großer bezifferter Auftrag ist das nicht.",
-      "quellen": [
-        "https://finviz.com/news/431645/clear1-achieves-fedramp-certification-bringing-secure-reusable-identity-to-federal-agencies"
-      ],
-      "datum": "2026-12-18",
+      "kurz": "Keine wichtigen Nachrichten gefunden",
+      "grund": "Vom 14. bis 21.12.2026 gab es keine wesentliche Meldung zu Clear Secure.",
+      "quellen": [],
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "ANT": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Für den 11. bis 18.12.2026 wurde keine wichtige Firmenmeldung gefunden.",
-      "quellen": [],
-      "datum": "2026-12-18",
+      "kurz": "Viele Banken starten mit Kaufen",
+      "grund": "Am 14.12.2026 endete die Sperrfrist für Analysen nach dem Börsengang. Mindestens 19 Häuser, darunter Goldman Sachs, Morgan Stanley und Citi, starteten mit Kaufen und Kurszielen von 148 bis 185 Dollar. Das sind Erstbewertungen, keine Hochstufungen.",
+      "quellen": [
+        "https://news.bgov.com/capital-markets/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end"
+      ],
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "PDD": {
       "urteil": "neutral",
-      "kurz": "Kursminus ohne Firmenmeldung",
-      "grund": "Am 14.12.2026 fiel die Aktie um 5,4 %, laut Marktkommentar wegen Preiskampf in China. Eine Firmenmeldung gab es nicht.",
+      "kurz": "Kursrückgang wegen Wettbewerb in China",
+      "grund": "Am 14.12.2026 fiel die Aktie um 5,4 % wegen Preiskampf in China und Unsicherheit bei Temu-Regeln. Eine Firmenmeldung gab es nicht.",
       "quellen": [
         "https://www.tradingkey.com/news/market-movers/262348318-market-movers-pdd-20261214"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "WGX.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Für den 11. bis 18.12.2026 wurde keine wichtige Mitteilung gefunden. Am 03.12.2026 schied eine Direktorin aus.",
+      "kurz": "Neues unabhängiges Aufsichtsratsmitglied ernannt",
+      "grund": "Am 16.12.2026 ernannte Westgold David Gollan zum unabhängigen Non-Executive Director. Das ist eine Routinepersonalie.",
       "quellen": [
-        "https://www.miningstockeducation.com/2026/12/director-retirement/"
+        "https://www.miningstockeducation.com/2026/12/westgold-appoints-david-gollan-as-independent-non-executive-director/"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "BDT.TO": {
       "urteil": "neutral",
-      "kurz": "Kel-Gor-Kauf abgeschlossen",
-      "grund": "Am 11.12.2026 schloss Bird die Übernahme von Kel-Gor ab. Eine Änderung des Ausblicks wurde nicht genannt.",
+      "kurz": "Keine wichtigen neuen Nachrichten",
+      "grund": "Dividendenerhöhung um 50 % (10.12.2026) und Abschluss der Kel-Gor-Übernahme (11.12.2026) lagen knapp vor dem Zeitraum. Danach kam nichts Wesentliches.",
       "quellen": [
         "https://globenewswire.com/news-release/2026/12/11/3420200/0/en/bird-completes-acquisition-of-kel-gor.html"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "VU.PA": {
@@ -131,22 +131,22 @@
     },
     "OBM.AX": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Für den 11. bis 18.12.2026 wurde keine wichtige Mitteilung gefunden.",
+      "kurz": "Kursschwankung ohne klaren Auslöser",
+      "grund": "Laut Bericht vom 15.12.2026 fiel die Aktie am 14.12. um 4,9 % und erholte sich am Tag danach. Einen klaren Auslöser gab es nicht.",
       "quellen": [
-        "https://www.investsmart.com.au/security/asx/obm/ora-banda-mining-ltd/announcements"
+        "https://www.ibtimes.com.au/ora-banda-shares-rebound-little-gem-gold-resource-1880514"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "BTO.TO": {
       "urteil": "neutral",
-      "kurz": "Geplante Wechsel im Management",
-      "grund": "Am 07.12.2026 kündigte B2Gold an, dass der COO und zwei weitere Manager 2027 in Ruhestand gehen. Der Chef bleibt.",
+      "kurz": "Geplanter Führungswechsel",
+      "grund": "Am 07.12.2026 kündigte B2Gold einen geplanten Führungswechsel an (Ruhestände, interne Beförderungen), ein Bericht vom 17.12. greift ihn auf. Kein Abgang unter Druck.",
       "quellen": [
         "https://www.bnnbloomberg.ca/press-releases/2026/12/07/b2gold-announces-key-executive-appointments-and-transitions/"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "6490.T": {
@@ -159,22 +159,22 @@
     },
     "ALK.AX": {
       "urteil": "neutral",
-      "kurz": "Gute Bohrergebnisse in Nagambie",
-      "grund": "Am 09.12.2026 meldete Alkane gute Bohrergebnisse bei Nagambie. Das ist Erkundung und keine Änderung der Prognose.",
+      "kurz": "Keine wichtigen neuen Nachrichten",
+      "grund": "Vom 14. bis 21.12.2026 gab es keine wichtige Meldung. Zuletzt meldete Alkane am 12.12.2026 Bohrtreffer bei Nagambie (73,3 m mit 2,7 g/t Gold).",
       "quellen": [
-        "https://announcements.asx.com.au/asxpdf/20261209/pdf/077mv3drxf090h.pdf"
+        "https://www.placera.se/pressmeddelanden/alkane-resources-ltd-alkane-borrar-73-3-m-med-2-7-g-t-guld-och-utvidgar-guld-antimon-mineralsystemet-vid-nagambie-i-victoria-20261212"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "WAWI.OL": {
       "urteil": "neutral",
-      "kurz": "Flottenumbau mit Schiffskäufen",
-      "grund": "Am 15.12.2026 meldete die Firma den Kauf von drei neuen Schiffen und die Charter von drei weiteren (zusammen etwa 300 Mio. USD). Zwei alte Schiffe werden für über 100 Mio. USD verkauft, mit etwa 90 Mio. USD Buchgewinn.",
+      "kurz": "Flottendeals mit Buchgewinn",
+      "grund": "Am 15.12.2026 kündigte Wallenius Wilhelmsen Kauf und Charter von je drei Neubauten an. Zwei alte Schiffe werden verkauft, erwartet sind Buchgewinne von etwa 90 Mio. USD.",
       "quellen": [
         "https://www.ajot.com/news/wallenius-wilhelmsen-secures-future-capacity-through-strategic-fleet-transactions"
       ],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "1910.HK": {
@@ -187,30 +187,20 @@
     },
     "CMM.AX": {
       "urteil": "neutral",
-      "kurz": "Gute Bohrergebnisse bei Lexington",
-      "grund": "Capricorn meldete im Dezember 2026 gute Bohrergebnisse bei Lexington. Eine Änderung der Prognose gab es nicht.",
-      "quellen": [
-        "https://www.marketindex.com.au/asx/cmm/announcements/high-grade-results-confirm-lexington-underground-potential-6A1358466"
-      ],
-      "datum": "2026-12-18",
-      "von": "News-Agenten"
-    },
-    "RRL.AX": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen Meldungen gefunden",
-      "grund": "Für den 04.–11.12.2026 wurden keine wichtigen Meldungen gefunden.",
+      "kurz": "Keine wichtigen Nachrichten gefunden",
+      "grund": "Vom 14. bis 21.12.2026 gab es keine wesentliche Mitteilung zu Capricorn Metals, nur eine Routine-Ausgabe von Mitarbeiteraktien.",
       "quellen": [],
-      "datum": "2026-12-11",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "6857.T": {
       "urteil": "neutral",
-      "kurz": "Nur Termin für Quartalszahlen",
-      "grund": "Am 15.12.2026 nannte Advantest den Termin für die Q3-Zahlen (27.01.2027). Keine Änderung der Prognose in den letzten 7 Tagen.",
+      "kurz": "Keine wichtigen neuen Nachrichten",
+      "grund": "Zuletzt meldete Advantest am 08.12.2026 Personalien und den Auftritt auf der SEMICON Japan. Vom 14. bis 21.12.2026 kam nichts Wesentliches.",
       "quellen": [
-        "https://www.advantest.com/en/news/2026/"
+        "https://www.advantest.com/en/news/2026/20261208.html"
       ],
-      "datum": "2026-12-17",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "JAZZ": {
@@ -223,22 +213,10 @@
     },
     "RMS.AX": {
       "urteil": "neutral",
-      "kurz": "Aktienrückkauf läuft weiter",
-      "grund": "Ramelius kaufte auch am 11.12.2026 eigene Aktien zurück. Sonst wurde nichts Wichtiges gefunden.",
-      "quellen": [
-        "https://kalkine.com.au/news/announcements/ramelius-resources-buys-back-784976-shares-on-11-december-2026"
-      ],
-      "datum": "2026-12-18",
-      "von": "News-Agenten"
-    },
-    "HTWS.L": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Zuletzt hob Helios Towers am 5.11.2026 die Prognose für 2026 an.",
-      "quellen": [
-        "https://techafricanews.com/2026/11/05/helios-towers-raises-2026-guidance-after-record-tenancy-additions/"
-      ],
-      "datum": "2026-12-11",
+      "kurz": "Keine wichtigen Nachrichten gefunden",
+      "grund": "Vom 14. bis 21.12.2026 gab es keine wesentliche Mitteilung zu Ramelius.",
+      "quellen": [],
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "TAL": {
@@ -251,10 +229,12 @@
     },
     "TRE.MC": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Seit dem 11.12.2026 gab es keinen neuen Auftrag und keine Änderung der Prognose.",
-      "quellen": [],
-      "datum": "2026-12-18",
+      "kurz": "Keine wichtigen Nachrichten gefunden",
+      "grund": "Vom 14. bis 21.12.2026 gab es keine neue Auftrags- oder Pflichtmitteilung. Der letzte gefundene Auftrag (Kasachstan) ist vom 12.11.2026.",
+      "quellen": [
+        "https://www.bolsamania.com/noticias_amp/empresas/tecnicas-reunidas-adjudica-gestion-gran-complejo-amoniaco-kazajistan--24139840.html"
+      ],
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "9858.HK": {
@@ -269,10 +249,12 @@
     },
     "4443.T": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Für den 11. bis 18.12.2026 wurde keine wichtige Meldung gefunden.",
-      "quellen": [],
-      "datum": "2026-12-18",
+      "kurz": "Neue Funktion für Online-Meetings",
+      "grund": "Am 17.12.2026 stellte Sansan eine Funktion für Visitenkarten aus Online-Meetings vor. Das ist eine Produktmeldung.",
+      "quellen": [
+        "https://cloud.watch.impress.co.jp/docs/news/2165587.html"
+      ],
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "2076.HK": {
@@ -297,10 +279,10 @@
     },
     "SAGA.L": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Für den 11. bis 18.12.2026 wurde keine wichtige Mitteilung gefunden.",
+      "kurz": "Keine wichtigen Nachrichten gefunden",
+      "grund": "Vom 14. bis 21.12.2026 gab es keine kursrelevante Mitteilung zu Saga.",
       "quellen": [],
-      "datum": "2026-12-18",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "4568.T": {
@@ -313,13 +295,12 @@
     },
     "CORT": {
       "urteil": "neutral",
-      "kurz": "FDA verlängert Prüfung um 90 Tage",
-      "grund": "Am 11.12.2026 hat die FDA die Prüfung von Relacorilant (Cushing) bis 17.03.2027 verlängert, wegen Gesprächen über den Beipackzettel. Am 09.12. wurde ein neuer Finanzchef ernannt.",
+      "kurz": "FDA verlängert Prüfung von Relacorilant",
+      "grund": "Am 11.12.2026 verlängerte die FDA die Prüfung von Relacorilant um 90 Tage bis 17.03.2027. Seit dem 14.12. gab es nichts Neues.",
       "quellen": [
-        "https://finviz.com/news/432705/corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism",
-        "https://finance.yahoo.com/healthcare/articles/us-fda-extends-review-corcepts-133337358.html"
+        "https://finviz.com/news/432705/corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism"
       ],
-      "datum": "2026-12-17",
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     },
     "0340.HK": {
