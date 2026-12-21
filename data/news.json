@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-21T06:54:39+01:00",
+  "stand": "2026-12-21T20:51:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -319,6 +319,26 @@
       "grund": "Seit dem 11.12.2026 wurde keine wichtige Meldung gefunden. Am 01.12.2026 gab es ein Bohr-Update.",
       "quellen": [],
       "datum": "2026-12-18",
+      "von": "News-Agenten"
+    },
+    "HAUTO.OL": {
+      "urteil": "neutral",
+      "kurz": "Monatszahlen November wie erwartet",
+      "grund": "Am 11.12.2026 meldete Höegh Autoliners für November 1,2 Mio. cbm Ladung. Der Chef nannte den Monat „wie erwartet“, der Ausblick blieb unverändert.",
+      "quellen": [
+        "https://www.mfn.se/ob/a/hoegh-autoliners/hoegh-autoliners-asa-hauto-november-2026-trading-update-e62a7c66"
+      ],
+      "datum": "2026-12-21",
+      "von": "News-Agenten"
+    },
+    "UCG.MI": {
+      "urteil": "neutral",
+      "kurz": "S&P hebt Kreditrating auf A",
+      "grund": "Am 14.12.2026 hob S&P das Kreditrating von UniCredit von A- auf A an, nach dem Angebot für die Commerzbank. Das ist ein Rating für Schulden, keine Aktien-Hochstufung.",
+      "quellen": [
+        "https://www.bankier.pl/wiadomosc/UniCredit-S-P-upgrades-UniCredits-issuer-rating-to-A-two-notches-above-the-Italian-sovereign-and-raises-ratings-on-German-and-Austrian-subsidiaries-9241665.html"
+      ],
+      "datum": "2026-12-21",
       "von": "News-Agenten"
     }
   }
