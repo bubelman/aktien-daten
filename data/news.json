@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-21T20:51:00+01:00",
+  "stand": "2026-12-22T07:00:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -177,14 +177,6 @@
       "datum": "2026-12-21",
       "von": "News-Agenten"
     },
-    "1910.HK": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten gefunden",
-      "grund": "Vom 07. bis 14.12.2026 keine kursrelevanten Meldungen gefunden.",
-      "quellen": [],
-      "datum": "2026-12-14",
-      "von": "News-Agenten"
-    },
     "CMM.AX": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen Nachrichten gefunden",
@@ -203,28 +195,12 @@
       "datum": "2026-12-21",
       "von": "News-Agenten"
     },
-    "JAZZ": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "In den letzten 7 Tagen keine wichtige Firmenmeldung gefunden. Die frühen Epilepsie-Studiendaten sind vom 04.12.2026.",
-      "quellen": [],
-      "datum": "2026-12-14",
-      "von": "News-Agenten"
-    },
     "RMS.AX": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen Nachrichten gefunden",
       "grund": "Vom 14. bis 21.12.2026 gab es keine wesentliche Mitteilung zu Ramelius.",
       "quellen": [],
       "datum": "2026-12-21",
-      "von": "News-Agenten"
-    },
-    "TAL": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "In den letzten 7 Tagen keine wichtige Firmenmeldung gefunden. Letzte Meldung am 03.12.2026 zu Think Academy.",
-      "quellen": [],
-      "datum": "2026-12-14",
       "von": "News-Agenten"
     },
     "TRE.MC": {
@@ -237,16 +213,6 @@
       "datum": "2026-12-21",
       "von": "News-Agenten"
     },
-    "9858.HK": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen Nachrichten gefunden",
-      "grund": "Vom 07. bis 14.12.2026 keine kursrelevanten Meldungen gefunden. Guosen bestätigte am 05.12.2026 Outperform in einer Branchenstudie.",
-      "quellen": [
-        "https://pdf.dfcfw.com/pdf/H3_AP202612061832426674_1.pdf"
-      ],
-      "datum": "2026-12-14",
-      "von": "News-Agenten"
-    },
     "4443.T": {
       "urteil": "neutral",
       "kurz": "Neue Funktion für Online-Meetings",
@@ -255,16 +221,6 @@
         "https://cloud.watch.impress.co.jp/docs/news/2165587.html"
       ],
       "datum": "2026-12-21",
-      "von": "News-Agenten"
-    },
-    "2076.HK": {
-      "urteil": "neutral",
-      "kurz": "Direktorin wechselt in Aufsichtsrolle",
-      "grund": "Am 11.12.2026 wurde Xiehua Wang von der geschäftsführenden zur nicht geschäftsführenden Direktorin. Sie bleibt im Verwaltungsrat und berät die Firma.",
-      "quellen": [
-        "https://finviz.com/news/432693/kanzhun-limited-announces-re-designation-of-director"
-      ],
-      "datum": "2026-12-14",
       "von": "News-Agenten"
     },
     "3939.HK": {
@@ -316,9 +272,12 @@
     "GMD.AX": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Seit dem 11.12.2026 wurde keine wichtige Meldung gefunden. Am 01.12.2026 gab es ein Bohr-Update.",
-      "quellen": [],
-      "datum": "2026-12-18",
+      "grund": "Seit dem 15.12.2026 keine wichtigen neuen Meldungen gefunden. Die Übernahme von Vault Minerals ist seit dem 26.11.2026 abgeschlossen, der erste gemeinsame Produktionsbericht folgt im Januar.",
+      "quellen": [
+        "https://www.investsmart.com.au/security/asx/gmd/genesis-minerals-limited/announcements",
+        "https://www.ibtimes.com.au/genesis-minerals-shares-rise-after-vault-takeover-1880049"
+      ],
+      "datum": "2026-12-22",
       "von": "News-Agenten"
     },
     "HAUTO.OL": {
