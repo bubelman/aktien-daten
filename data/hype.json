@@ -1,54 +1,35 @@
 {
-  "stand": "2026-12-21T12:15:00+01:00",
+  "stand": "2026-12-22T11:49:22+01:00",
   "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
   "aktien": {
     "MU": {
-      "grund": "Nach Rekord-Quartal (Umsatz 63,6 Mrd. $) viel diskutiert, aber −6,2 % am 18.12. wegen vorsichtiger Worte zu NAND; auf Reddit weiter oft erwähnt.",
+      "grund": "+15,9 % in einem Monat; auf Reddit 151 Erwähnungen in 24 Std., in Deutschland unter den meistgesuchten Aktien.",
       "quellen": [
-        "https://www.benzinga.com/markets/equities/26/12/64325795/anthropic-micron-oracle-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week",
-        "https://thewallstreetrepublic.substack.com/p/anthropic-surges-1278-on-its-nasdaq"
+        "https://altindex.com/wallstreetbets",
+        "https://aktiencheck.de/artikel/meistgesuchte-aktien-der-woche-kw-50-2026"
       ],
-      "datum": "2026-12-21",
+      "datum": "2026-12-22",
       "staerke": 2,
       "von": "Aktien-Scout"
     },
     "NVDA": {
-      "grund": "+14,6 % am Do/Fr 17./18.12.; auf Reddit (r/wallstreetbets) am 21.12. die zweitmeisten Erwähnungen (140); US-Regierung plant Regel gegen Chip-Lieferungen nach China.",
+      "grund": "Auf Reddit am zweitmeisten erwähnt (544 in 24 Std.); in Deutschland meistgesuchte Aktie der KW 50; Senat beschließt Gesetz zu Chip-Exporten.",
       "quellen": [
-        "https://uk.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5046035",
-        "https://altindex.com/wallstreetbets"
+        "https://altindex.com/wallstreetbets",
+        "https://aktiencheck.de/artikel/meistgesuchte-aktien-der-woche-kw-50-2026",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
       ],
-      "datum": "2026-12-21",
+      "datum": "2026-12-22",
       "staerke": 3,
-      "von": "Aktien-Scout"
-    },
-    "JBL": {
-      "grund": "+18 % am 16.12. nach Quartalszahlen: Umsatz +51 % auf 12,55 Mrd. $, Ziel für den Gewinn je Aktie 2027 auf 22,25 $ angehoben; rund +26 % in einem Monat.",
-      "quellen": [
-        "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/",
-        "https://stocktwits.com/news/equity/markets/jbl-stock-hits-over-one-month-high-after-q1-beat-ceo-says-ai-revenue-set-to-hit-27-6-b-in-2027/cNdGh1CRaTF"
-      ],
-      "staerke": 3,
-      "datum": "2026-12-18",
-      "von": "Aktien-Scout"
-    },
-    "NVO": {
-      "grund": "US-Behörde FDA lässt am 17.12. das Abnehmmittel Glemway zu; Aktie nachbörslich rund +2 %, auf Stocktwits viel diskutiert.",
-      "quellen": [
-        "https://finance.yahoo.com/healthcare/articles/nvo-stock-advances-hours-glemway-001316929.html"
-      ],
-      "staerke": 1,
-      "datum": "2026-12-18",
       "von": "Aktien-Scout"
     },
     "ANT": {
-      "grund": "+12,8 % am 18.12. auf 155,07 $ und +27,5 % in einer Woche; ab Mo 21.12. im Nasdaq-100; auf Reddit (r/wallstreetbets) am 21.12. die meisten Erwähnungen (201).",
+      "grund": "Auf Reddit (r/wallstreetbets) mit Abstand am meisten erwähnt (1.109 in 24 Std.); am 21.12. rund −8 % nach Nasdaq-100-Aufnahme und Kritik an neuen Nutzungsgrenzen.",
       "quellen": [
-        "https://uk.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5046035",
         "https://altindex.com/wallstreetbets",
-        "https://thewallstreetrepublic.substack.com/p/anthropic-surges-1278-on-its-nasdaq"
+        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
       ],
-      "datum": "2026-12-21",
+      "datum": "2026-12-22",
       "staerke": 3,
       "von": "Aktien-Scout"
     },
@@ -86,6 +67,65 @@
         "https://thewallstreetrepublic.substack.com/p/anthropic-surges-1278-on-its-nasdaq"
       ],
       "datum": "2026-12-21",
+      "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "GOOGL": {
+      "grund": "+2,8 % am 21.12. nach Start des KI-Modells Gemini Helium; auf Reddit 259 Erwähnungen (GOOG und GOOGL) in 24 Std.",
+      "quellen": [
+        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
+        "https://altindex.com/wallstreetbets"
+      ],
+      "datum": "2026-12-22",
+      "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "ASTS": {
+      "grund": "+24 % am 21.12.: AT&T, T-Mobile und Verizon wählen AST SpaceMobile als ersten Satelliten-Partner fürs Handy; 134 Reddit-Erwähnungen in 24 Std.",
+      "quellen": [
+        "https://whistlebuzz.com/world/2026/12/21/stocks-with-big-moves-on-monday-anthropic-viking-therapeutics-and-more/",
+        "https://altindex.com/wallstreetbets"
+      ],
+      "datum": "2026-12-22",
+      "staerke": 3,
+      "von": "Aktien-Scout"
+    },
+    "VST": {
+      "grund": "+6,7 % am 21.12. nach Atomstrom-Plan mit X-Energy und Amazon (12 kleine Reaktoren in Pennsylvania); rund +20 % in einem Monat.",
+      "quellen": [
+        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
+        "https://whistlebuzz.com/world/2026/12/21/stocks-with-big-moves-on-monday-anthropic-viking-therapeutics-and-more/"
+      ],
+      "datum": "2026-12-22",
+      "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "SPCX": {
+      "grund": "119 Reddit-Erwähnungen in 24 Std.; in Deutschland unter den meistgesuchten Aktien (KW 50).",
+      "quellen": [
+        "https://altindex.com/wallstreetbets",
+        "https://aktiencheck.de/artikel/meistgesuchte-aktien-der-woche-kw-50-2026"
+      ],
+      "datum": "2026-12-22",
+      "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "AGLT": {
+      "grund": "+149 % in einem Monat; +21 % am 17.12. nach neuen Kunden für den Roboter Digit (AGCO, GXO); noch ohne Gewinn.",
+      "quellen": [
+        "https://blockonomi.com/agility-robotics-aglt-stock-jumps-21-after-adding-more-digit-robot-customers/"
+      ],
+      "datum": "2026-12-22",
+      "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "LSCC": {
+      "grund": "+71 % in einem Monat, sechs Tage in Folge im Plus (+35 %), teils ohne Firmennachricht; Händler setzen auf KI-Chips.",
+      "quellen": [
+        "https://www.ibtimes.com.au/lattice-semiconductor-shares-surge-without-clear-catalyst-1879759",
+        "https://www.trefis.com/stock/lscc/articles/636921/lattice-semiconductor-stock-6-straight-green-days-up-35/2026-12-19"
+      ],
+      "datum": "2026-12-22",
       "staerke": 2,
       "von": "Aktien-Scout"
     }
