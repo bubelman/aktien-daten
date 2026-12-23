@@ -1,129 +1,108 @@
 {
-  "stand": "2026-12-22T11:49:22+01:00",
+  "stand": "2026-12-23T11:48:59+01:00",
   "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
   "aktien": {
-    "MU": {
-      "grund": "+15,9 % in einem Monat; auf Reddit 151 Erwähnungen in 24 Std., in Deutschland unter den meistgesuchten Aktien.",
-      "quellen": [
-        "https://altindex.com/wallstreetbets",
-        "https://aktiencheck.de/artikel/meistgesuchte-aktien-der-woche-kw-50-2026"
-      ],
-      "datum": "2026-12-22",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
     "NVDA": {
-      "grund": "Auf Reddit am zweitmeisten erwähnt (544 in 24 Std.); in Deutschland meistgesuchte Aktie der KW 50; Senat beschließt Gesetz zu Chip-Exporten.",
+      "grund": "−4,6 % am 22.12. nach neuem China-Chipgesetz im Kongress und Herabstufung durch S&P; auf Reddit 586 Erwähnungen in 24 Std., bei wallstreet-online meistgesuchte Aktie.",
       "quellen": [
+        "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
         "https://altindex.com/wallstreetbets",
-        "https://aktiencheck.de/artikel/meistgesuchte-aktien-der-woche-kw-50-2026",
-        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
+        "https://www.wallstreet-online.de/statistik/top-aktien-meistgesucht"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "staerke": 3,
       "von": "Aktien-Scout"
     },
     "ANT": {
-      "grund": "Auf Reddit (r/wallstreetbets) mit Abstand am meisten erwähnt (1.109 in 24 Std.); am 21.12. rund −8 % nach Nasdaq-100-Aufnahme und Kritik an neuen Nutzungsgrenzen.",
+      "grund": "Auf Reddit am meisten erwähnt (644 in 24 Std.); −7,2 % am 22.12., bei wallstreet-online unter den meistgesuchten Aktien.",
       "quellen": [
         "https://altindex.com/wallstreetbets",
-        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
+        "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+        "https://www.wallstreet-online.de/statistik/top-aktien-meistgesucht"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "staerke": 3,
       "von": "Aktien-Scout"
     },
-    "RGTI": {
-      "grund": "Quantencomputer: +17,4 % am 18.12. nach Nachrichten zu quantensicherer Verschlüsselung (JPMorgan, Microsoft); rund +59 % in einem Monat.",
+    "MU": {
+      "grund": "+30 % in einem Monat; auf Reddit 108 Erwähnungen in 24 Std. (ApeWisdom 111), bei wallstreet-online unter den meistgesuchten Aktien.",
       "quellen": [
-        "https://thewallstreetrepublic.substack.com/p/anthropic-surges-1278-on-its-nasdaq"
+        "https://altindex.com/wallstreetbets",
+        "https://apewisdom.io/wallstreetbets/",
+        "https://www.wallstreet-online.de/statistik/top-aktien-meistgesucht"
       ],
-      "datum": "2026-12-21",
+      "datum": "2026-12-23",
       "staerke": 2,
       "von": "Aktien-Scout"
     },
-    "IONQ": {
-      "grund": "Quantencomputer: +11,1 % am 18.12. nach Nachrichten zu quantensicherer Verschlüsselung; rund +56 % in einem Monat.",
+    "MSTR": {
+      "grund": "+6,1 % am 22.12., stärkster Gewinner im S&P 500/Nasdaq-100, als Bitcoin stark stieg; auf Reddit 53 Erwähnungen in 24 Std. (trotz −21 % in einem Monat).",
       "quellen": [
-        "https://thewallstreetrepublic.substack.com/p/anthropic-surges-1278-on-its-nasdaq"
+        "https://stocknews.ai/market-movers",
+        "https://altindex.com/wallstreetbets",
+        "https://apewisdom.io/wallstreetbets/"
       ],
-      "datum": "2026-12-21",
+      "datum": "2026-12-23",
       "staerke": 2,
       "von": "Aktien-Scout"
     },
-    "CRWD": {
-      "grund": "Cybersicherheit: +5,8 % am 18.12. (Sorge vor KI-Angriffen, quantensichere Verschlüsselung); auf Reddit am 21.12. unter den Top 10 (12 Erwähnungen).",
+    "AMD": {
+      "grund": "Auf Reddit 68 Erwähnungen in 24 Std., bei ApeWisdom +640 % mehr Erwähnungen; Chip-Werte unter Druck nach dem China-Chipgesetz vom 22.12.",
       "quellen": [
-        "https://thewallstreetrepublic.substack.com/p/anthropic-surges-1278-on-its-nasdaq",
-        "https://altindex.com/wallstreetbets"
+        "https://altindex.com/wallstreetbets",
+        "https://apewisdom.io/wallstreetbets/",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/"
       ],
-      "datum": "2026-12-21",
+      "datum": "2026-12-23",
+      "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "SNDK": {
+      "grund": "Auf Reddit 44 Erwähnungen in 24 Std. (ApeWisdom 27), am 22.12. eine der meistgehandelten S&P-500-Aktien.",
+      "quellen": [
+        "https://altindex.com/wallstreetbets",
+        "https://apewisdom.io/wallstreetbets/",
+        "https://www.chartmill.com/news/SNDK/Chartmill-60144-Most-Active-SP-500-Stocks-on-December-22-2026"
+      ],
+      "datum": "2026-12-23",
       "staerke": 1,
       "von": "Aktien-Scout"
     },
-    "APP": {
-      "grund": "+9,3 % am 18.12. nach höheren Kurszielen von Evercore ISI und Mizuho; rund +26 % in einem Monat.",
+    "SPCX": {
+      "grund": "Auf Reddit 81 Erwähnungen in 24 Std. (ApeWisdom 42, +180 %); am 21.12. Kaufempfehlung zum Start durch Freedom Broker.",
       "quellen": [
-        "https://thewallstreetrepublic.substack.com/p/anthropic-surges-1278-on-its-nasdaq"
+        "https://altindex.com/wallstreetbets",
+        "https://apewisdom.io/wallstreetbets/",
+        "https://dailytradealert.com/2026/12/21/analyst-upgrades-and-downgrades-for-monday-12-21/"
       ],
-      "datum": "2026-12-21",
+      "datum": "2026-12-23",
       "staerke": 2,
       "von": "Aktien-Scout"
     },
     "GOOGL": {
-      "grund": "+2,8 % am 21.12. nach Start des KI-Modells Gemini Helium; auf Reddit 259 Erwähnungen (GOOG und GOOGL) in 24 Std.",
+      "grund": "Auf Reddit über 160 Erwähnungen in 24 Std. (GOOG und GOOGL), bei wallstreet-online unter den meistgesuchten Aktien.",
       "quellen": [
-        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
-        "https://altindex.com/wallstreetbets"
+        "https://altindex.com/wallstreetbets",
+        "https://apewisdom.io/wallstreetbets/",
+        "https://www.wallstreet-online.de/statistik/top-aktien-meistgesucht"
       ],
-      "datum": "2026-12-22",
-      "staerke": 2,
+      "datum": "2026-12-23",
+      "staerke": 1,
       "von": "Aktien-Scout"
     },
     "ASTS": {
-      "grund": "+24 % am 21.12.: AT&T, T-Mobile und Verizon wählen AST SpaceMobile als ersten Satelliten-Partner fürs Handy; 134 Reddit-Erwähnungen in 24 Std.",
+      "grund": "+29 % in einem Monat; bei ApeWisdom 76 Erwähnungen in 24 Std. (+485 %).",
       "quellen": [
-        "https://whistlebuzz.com/world/2026/12/21/stocks-with-big-moves-on-monday-anthropic-viking-therapeutics-and-more/",
-        "https://altindex.com/wallstreetbets"
+        "https://apewisdom.io/wallstreetbets/"
       ],
-      "datum": "2026-12-22",
-      "staerke": 3,
-      "von": "Aktien-Scout"
-    },
-    "VST": {
-      "grund": "+6,7 % am 21.12. nach Atomstrom-Plan mit X-Energy und Amazon (12 kleine Reaktoren in Pennsylvania); rund +20 % in einem Monat.",
-      "quellen": [
-        "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
-        "https://whistlebuzz.com/world/2026/12/21/stocks-with-big-moves-on-monday-anthropic-viking-therapeutics-and-more/"
-      ],
-      "datum": "2026-12-22",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "SPCX": {
-      "grund": "119 Reddit-Erwähnungen in 24 Std.; in Deutschland unter den meistgesuchten Aktien (KW 50).",
-      "quellen": [
-        "https://altindex.com/wallstreetbets",
-        "https://aktiencheck.de/artikel/meistgesuchte-aktien-der-woche-kw-50-2026"
-      ],
-      "datum": "2026-12-22",
-      "staerke": 2,
+      "datum": "2026-12-23",
+      "staerke": 1,
       "von": "Aktien-Scout"
     },
     "AGLT": {
       "grund": "+149 % in einem Monat; +21 % am 17.12. nach neuen Kunden für den Roboter Digit (AGCO, GXO); noch ohne Gewinn.",
       "quellen": [
         "https://blockonomi.com/agility-robotics-aglt-stock-jumps-21-after-adding-more-digit-robot-customers/"
-      ],
-      "datum": "2026-12-22",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "LSCC": {
-      "grund": "+71 % in einem Monat, sechs Tage in Folge im Plus (+35 %), teils ohne Firmennachricht; Händler setzen auf KI-Chips.",
-      "quellen": [
-        "https://www.ibtimes.com.au/lattice-semiconductor-shares-surge-without-clear-catalyst-1879759",
-        "https://www.trefis.com/stock/lscc/articles/636921/lattice-semiconductor-stock-6-straight-green-days-up-35/2026-12-19"
       ],
       "datum": "2026-12-22",
       "staerke": 2,
