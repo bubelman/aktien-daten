@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 23.12.2026 (Nachtschicht 21:41, Mi, ohne Agenten): Prüfung ok (Kurse 22./23.12. stündlich ohne Lücke bis 20:20 UTC, 5221/5221 mit Kurs, Grunddaten 23.12. 4:24 UTC; bewertung.py Fehlercode 0, "pruefung" leer, 977 ausgefallen, kuerzel_verdacht 3: IRDM, MNTN.L, TFIF.L). Screener-Neue PS, AVRX, NXDR, GNK, KODK, CIBUS.ST, 8237.T haben Kurs. **IRDM gesperrt** (Übernahme durch Rocket Lab 17.12. abgeschlossen). MNTN.L, TFIF.L: Londoner Fonds wie bekannt (Grenzen). A29: nicht nachholbar, siehe Auftrag. Keine Zahlen von Levins Aktien bis SAP 28.01.
 - 23.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 14.–21.12. – CUBE, DG, ONB, SMG, INVH, SYY, PS, SCSC, RSI, XOM, VLO, PSX, TSN, XEL, AEP, MRVL u. a. – alle schon in tickers.txt; HNST, LEGH, INDI nur von Wall Street Zen, keine große Bank). Gemeldet: 3808.HK (über 30 Tage seit letzter Meldung), 7618.HK, FSG.L (über 30 Tage), CCL, HPE. Ausgelassen: 1508.HK, 9618.HK, HRMY, 2883.HK, 9201.T, CPA, JAZZ (Sondereffekt-Muster). Hype-Liste: 10 Aktien (neu MSTR, AMD, SNDK; NVDA/ANT/MU/GOOGL/SPCX/ASTS erneuert; RGTI, IONQ, CRWD, APP, LSCC, VST entfernt). Reddit-Zahlen von altindex und ApeWisdom.
 - 23.12.2026 (Nachtschicht 3:41, Mi): Prüfung ok (Kurse 22.12. stündlich bis 21:23 UTC ohne Lücke, 5214 mit Kurs, Grunddaten 22.12. 4:53 UTC; bewertung.py Fehlercode 0, "pruefung" leer, 973 ausgefallen, kuerzel_verdacht 2: PSH.L, PCT.L wie bekannt). Screener-Neue 23.12. 1:52 (PS, AVRX, NXDR, GNK, KODK, CIBUS.ST, 8237.T) noch ohne Daten, weil nach dem letzten Kurslauf aufgenommen – Lauf 21:41 prüfen. A15: Trefferquote (Stand 22.12.) hochgeladen, datasets/trefferquote v21.
 - 22.12.2026 (Nachtschicht 21:41, Di, ohne Agenten): keine Code-Änderung. Gegenprüfung SAP: passt (siehe oben). Daten: 5214 mit Kurs (22.12. 20:26 UTC), Grunddaten 22.12. 4:53 UTC, Kurse 21./22.12. stündlich ohne Lücke. bewertung.py Fehlercode 0, "pruefung" leer, 972 ausgefallen, split_verdacht 52, abstand_verdacht 209, klein_verdacht 6, kuerzel_verdacht 2: PSH.L, PCT.L (Londoner Fonds, seit 21.12. in tickers.txt; Yahoo lieferte am 22.12. keinen Namen/Börsenwert, am 21.12. noch ja; Kurse kommen) – nicht gesperrt, beobachten; fallen ohnehin raus (kein Kursziel). Screener-Neue 22.12. (MGRT, IRWD, 9551.T, 6651.T, 7004.T, TNZ.TO, 0354.HK) haben Kurse. Levins Aktien: AVGO 8, ENR.DE 7, IFX.DE 6, NVDA 5, SAP 5 Punkte, ANT nicht bewertet. Zahlen: keine bis SAP 28.01. Offen: A6, A21 warten auf Levin.
@@ -210,6 +211,11 @@ Schritte:
 4. Test: datasets meine/alle updated.at von heute, Zahl der Zeilen in alle wie neu/alle.json, Seite zeigt Stand 23.12.
 5. Ins Protokoll: Ursache (falls sichtbar) und was gemacht wurde. Wiederholt sich der Ausfall am 24.12. (7:33): im Bericht an Levin melden.
 Erfolg: Dashboard zeigt Daten vom 23.12.; Ursache notiert.
+**Stand 23.12. 21:41 (Nachtschicht): nicht nachgeholt.** list_triggers: „Meine Aktien aktualisieren“ last_fired_at 23.12. 20:33 UTC (= 21:33), aber weiter
+gar kein last_run (andere Aufgaben haben einen); datasets meine/alle/liste/aenderungen um 21:45 immer noch 22.12. 21:34. Der Start löst also aus, es entsteht aber kein Lauf.
+Ursache von hier nicht sichtbar (Aufgabe zuletzt geändert 18.11.). Selbst nachholen geht nicht sauber: Die heutigen Artifact-Tools können eine Datei (_blob) nicht auf die
+Platte laden, read_asset gibt nur Text in den Kopf – alle.json ist 6,4 MB. Ohne alt/alle.json gehen alle „aufgenommen“-Daten (NEU) für immer verloren, ohne alt/aenderungen
+der Verlauf. Darum nichts hochgeladen. Levin gefragt, die Aufgabe einmal von Hand zu starten. Am 24.12. 7:33 erneut prüfen (Aufpasser/Nachtschicht).
 
 ## Chef – Plan
 ### 23.12.2026 (Mi) – Plan für heute Nacht
