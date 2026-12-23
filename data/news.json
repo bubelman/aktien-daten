@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-22T20:52:00+01:00",
+  "stand": "2026-12-23T06:58:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -303,6 +303,16 @@
         "https://www.biznesradar.pl/a/178002,unicredit-spa-89-2026-s-p-upgrades-unicredit-s-issuer-rating-to-a-two-notches-above-the-italian-sovereign-and-raises-ratings-on-german-and-austrian-subsidiaries"
       ],
       "datum": "2026-12-22",
+      "von": "News-Agenten"
+    },
+    "2276.HK": {
+      "urteil": "neutral",
+      "kurz": "Nur Routinemeldung zu Aktienprämien",
+      "grund": "Am 16.12.2026 meldete die Firma nur die Zuteilung von Aktienprämien an Mitarbeiter. Sonst keine wichtigen Nachrichten in den letzten 7 Tagen.",
+      "quellen": [
+        "https://www.cfi.net.cn/p20261216001833.html"
+      ],
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     }
   }
