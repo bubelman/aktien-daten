@@ -1,55 +1,55 @@
 {
-  "stand": "2026-12-23T06:58:00+01:00",
+  "stand": "2026-12-23T20:58:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
       "urteil": "sehr negativ",
       "kurz": "New Yorker Generalstaatsanwältin ermittelt",
-      "grund": "Laut AP vom 16.12.2026 ermittelt die New Yorker Generalstaatsanwaltschaft zivilrechtlich gegen Nvidia; es geht darum, was Nvidia über das Verhalten von Chef Jensen Huang wusste. Auch Justizministerium, SEC und mehrere Bundesstaaten prüfen; seit dem 16.12. nichts Neues gefunden.",
+      "grund": "Laut AP vom 16.12.2026 ermittelt die New Yorker Generalstaatsanwaltschaft zivilrechtlich gegen Nvidia; es geht darum, was Nvidia über das Verhalten von Chef Jensen Huang wusste. Nach Nvidias Angaben prüfen auch Justizministerium, SEC und mehrere Bundesstaaten; seit dem 16.12. nichts Neues gefunden.",
       "quellen": [
-        "https://www.wbtv.com/2026/12/16/new-york-attorney-general-is-investigating-nvidia-source-tells-ap/?outputType=amp"
+        "https://www.wbtv.com/2026/12/16/new-york-attorney-general-is-investigating-nvidia-source-tells-ap/"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "SAP": {
       "urteil": "neutral",
-      "kurz": "Keine wichtigen Meldungen gefunden",
-      "grund": "Vom 15. bis 22.12.2026 keine wichtige Unternehmensnachricht gefunden. Zuletzt wurde am 12.12.2026 ein KI-Vertrag mit Techem bekannt.",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Seit dem 16.12.2026 keine Prognoseänderung, keine Zahlen und keine größeren Auf- oder Abstufungen gefunden. Die letzte Meldung (Techem-Partnerschaft, Rückkauf) ist vom 12.12.2026.",
       "quellen": [
         "https://www.boerse-express.com/news/articles/sap-aktie-der-ki-deal-mit-techem-steht-971275"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "AVGO": {
       "urteil": "neutral",
       "kurz": "Keine neuen wichtigen Meldungen",
-      "grund": "Die starken Quartalszahlen und der höhere Ausblick kamen am 09./10.12.2026 und liegen damit außerhalb der 7 Tage. Vom 15. bis 22.12.2026 nichts Wichtiges gefunden.",
+      "grund": "Die starken Q4-Zahlen kamen um den 10./11.12.2026 und liegen außerhalb der 7 Tage. Seitdem keine neue wichtige Meldung gefunden.",
       "quellen": [
-        "https://finviz.com/news/432383/broadcom-stock-rises-after-earnings-upbeat-ai-outlook"
+        "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "IFX.DE": {
       "urteil": "neutral",
-      "kurz": "Kursziele gesenkt Kaufempfehlungen bleiben",
-      "grund": "Am 17.12.2026 senkten Bank of America (80 auf 64 Euro) und HSBC (88 auf 79 Euro) ihre Kursziele, beide raten aber weiter zum Kauf. Die Aktie stieg an dem Tag um rund 5,5 %.",
+      "kurz": "Verkaufsverbot gegen Innoscience bleibt",
+      "grund": "Am 21.12.2026 bestätigte das Landgericht München I das Verkaufsverbot für patentverletzende GaN-Produkte von Innoscience. Die BofA senkte ihr Kursziel von 80 auf 64 Euro, bleibt aber bei Kaufen.",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/infineon-aktie-ein-kracher-972645"
+        "https://www.boerse-express.com/news/articles/infineon-aktie-verbot-gegen-innoscience-bleibt-stehen-973465"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "ENR.DE": {
       "urteil": "neutral",
-      "kurz": "Großauftrag und gemischte Analysten",
-      "grund": "Laut Bericht vom 18.12.2026 erhielt die Konzernmarke Omterra einen Auftrag über 2,7 Mrd. Euro. Bernstein (Outperform) und Barclays (Untergewichten) senkten ihre Kursziele.",
+      "kurz": "Turbinenreservierungen ausgelaufen Wartungsvertrag Ägypten",
+      "grund": "Laut Bericht vom 21.12.2026 sind Reservierungen für neue Gasturbinen ausgelaufen; das sind keine verlorenen festen Aufträge. Dazu kam ein 12-jähriger Wartungsvertrag für drei Kraftwerke in Ägypten.",
       "quellen": [
-        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-schnell-meldung-972941"
+        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-was-bedeuten-die-ausgelaufenen-turbinenreservierungen-973502"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "QNST": {
@@ -64,52 +64,51 @@
     },
     "YOU": {
       "urteil": "neutral",
-      "kurz": "Kursverluste ohne konkreten Auslöser",
-      "grund": "Am 08. und 11.12.2026 fiel die Aktie jeweils um rund 6 bis 7 %. Einen konkreten Auslöser nennen die Quellen nicht.",
-      "quellen": [
-        "https://kalkine.ca/news/technology/what-explains-clear-secure-nyseyou-trading-695-lower-today"
-      ],
-      "datum": "2026-12-22",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Für die Woche bis zum 23.12.2026 keine wesentliche Meldung gefunden.",
+      "quellen": [],
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "ANT": {
       "urteil": "neutral",
-      "kurz": "Rekordhoch ohne harte Unternehmensnachricht",
-      "grund": "Bis 18.12.2026 stieg die Aktie seit Jahresbeginn um rund 41,5 % auf ein Rekordhoch. Keine Zahlen, Prognoseänderungen oder Abstufungen in den letzten 7 Tagen gefunden.",
+      "kurz": "Lock-up-Ende und Aufnahme in Nasdaq-100",
+      "grund": "Am 15.12.2026 lief die Lock-up-Frist aus, seit dem 21.12.2026 ist Anthropic im Nasdaq-100. Rosenblatt und Evercore begannen die Abdeckung mit Kaufen bzw. Outperform.",
       "quellen": [
-        "https://journalarta.com/en/2026/12/19/anthropic-shares-rise-41-5-in-2026-as-cash-flow-forecasts-face-spending-test/"
+        "https://cryptobriefing.com/anthropic-shares-slip-after-hours-trading/"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "PDD": {
       "urteil": "neutral",
       "kurz": "Kursrutsch wegen Margen und Regulierung",
-      "grund": "Am 14.12.2026 fiel die Aktie um 5,4 % wegen Sorgen um Margen im Preiskampf in China und um die Zollfreigrenze für Temu. Eine Firmenmeldung wie eine Prognosesenkung gab es nicht.",
+      "grund": "Am 14.12.2026 fiel die Aktie um 5,4 % wegen Sorgen um Margen in China und die Zollfreigrenze für Temu. Eine Firmenmeldung wie eine Prognosesenkung gab es nicht.",
       "quellen": [
         "https://www.tradingkey.com/news/market-movers/262348318-market-movers-pdd-20261214"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "WGX.AX": {
       "urteil": "neutral",
-      "kurz": "Nur Wechsel im Aufsichtsrat",
-      "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Anfang Dezember 2026 gab es nur Personalwechsel im Board.",
+      "kurz": "Wechsel im Aufsichtsgremium",
+      "grund": "Im Dezember 2026 schied Direktorin Shirley In't Veld aus, David Gollan kam neu ins Board. Vom 16. bis 23.12.2026 keine Meldung zu Ausblick oder Zahlen gefunden.",
       "quellen": [
+        "https://www.miningstockeducation.com/2026/12/director-retirement/",
         "https://www.miningstockeducation.com/2026/12/westgold-appoints-david-gollan-as-independent-non-executive-director/"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "BDT.TO": {
       "urteil": "neutral",
-      "kurz": "Übernahme Kel-Gor abgeschlossen",
-      "grund": "Am 11.12.2026 schloss Bird die Übernahme des Industriedienstleisters Kel-Gor ab. Zudem soll die Monatsdividende um 50 % steigen.",
+      "kurz": "Kel-Gor-Kauf abgeschlossen Dividende erhöht",
+      "grund": "Bird schloss am 11.12.2026 die Übernahme von Kel-Gor ab und erhöhte um den 14.12.2026 die Monatsdividende. Seitdem keine neue Prognose.",
       "quellen": [
-        "https://www.globenewswire.com/news-release/2026/12/11/3420200/0/en/bird-completes-acquisition-of-kel-gor.html"
+        "https://globenewswire.com/news-release/2026/12/11/3420200/0/en/bird-completes-acquisition-of-kel-gor.html"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "VU.PA": {
@@ -132,22 +131,23 @@
     },
     "OBM.AX": {
       "urteil": "neutral",
-      "kurz": "Kursschwankungen ohne neue Meldung",
-      "grund": "Am 14.12.2026 fiel die Aktie um 4,9 %, am 15.12. stieg sie wieder um 4,9 %, jeweils ohne kursrelevante Mitteilung.",
+      "kurz": "Keine neuen wichtigen Meldungen",
+      "grund": "Die letzte große Meldung war am 30.11.2026 die erste Ressource bei Little Gem. Für die Woche bis zum 23.12.2026 nichts Wesentliches gefunden.",
       "quellen": [
-        "https://www.ibtimes.com.au/ora-banda-shares-rebound-little-gem-gold-resource-1880514"
+        "https://www.marketindex.com.au/asx/obm/announcements/little-gem-delivers-1-million-oz-maiden-resource-6A1357817"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "BTO.TO": {
       "urteil": "neutral",
       "kurz": "Geplanter Führungswechsel",
-      "grund": "Am 07.12.2026 kündigte B2Gold einen geplanten Führungswechsel an (Ruhestände, interne Beförderungen), ein Bericht vom 17.12. greift ihn auf. Kein Abgang unter Druck.",
+      "grund": "Am 07.12.2026 kündigte B2Gold geplante Ruhestände und interne Beförderungen an; ein Bericht vom 17.12.2026 nennt das eine geordnete Nachfolge. Der Ausblick blieb gleich.",
       "quellen": [
-        "https://www.bnnbloomberg.ca/press-releases/2026/12/07/b2gold-announces-key-executive-appointments-and-transitions/"
+        "https://www.bnnbloomberg.ca/press-releases/2026/12/07/b2gold-announces-key-executive-appointments-and-transitions/",
+        "https://journalarta.com/en/2026/12/18/b2gold-outlines-leadership-succession-as-goose-crusher-upgrade-continues/"
       ],
-      "datum": "2026-12-21",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "6490.T": {
@@ -160,32 +160,32 @@
     },
     "ALK.AX": {
       "urteil": "neutral",
-      "kurz": "Keine neuen wichtigen Meldungen",
-      "grund": "Zuletzt meldete Alkane am 09.12.2026 gute Bohrergebnisse in Nagambie. Ausblick und Zahlen haben sich nicht geändert.",
+      "kurz": "Gute Bohrergebnisse bei Nagambie",
+      "grund": "Am 12.12.2026 meldete Alkane 73,3 m mit 2,7 g/t Gold bei Nagambie. Das sind Explorationsdaten ohne Änderung des Ausblicks.",
       "quellen": [
-        "https://announcements.asx.com.au/asxpdf/20261209/pdf/077mv3drxf090h.pdf"
+        "https://www.placera.se/pressmeddelanden/alkane-resources-ltd-alkane-borrar-73-3-m-med-2-7-g-t-guld-och-utvidgar-guld-antimon-mineralsystemet-vid-nagambie-i-victoria-20261212"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "WAWI.OL": {
       "urteil": "neutral",
       "kurz": "Flottendeals mit Buchgewinnen",
-      "grund": "Am 15.12.2026 kündigte Wallenius Wilhelmsen sechs neue Schiffe für rund 300 Mio. USD an. Der Verkauf von zwei alten Schiffen bringt Buchgewinne im 4. Quartal 2026 und 1. Quartal 2027.",
+      "grund": "Am 15.12.2026 kündigte die Firma Kauf und Charter von je drei Neubauten an. Dazu kommt der Verkauf zweier alter Schiffe mit erwartetem Gewinn von etwa 90 Mio. USD.",
       "quellen": [
         "https://www.inderes.fi/en/releases/wawi-wallenius-wilhelmsen-secures-future-capacity-through-strategic-fleet-transactions"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "CMM.AX": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Für Mt Gibson fehlt laut Stand 26.11.2026 noch die Genehmigung des Bundesstaats.",
+      "grund": "Für die Woche bis zum 23.12.2026 keine wesentliche Meldung gefunden. Der letzte Bericht vom 26.11.2026 betraf das Projekt Mt Gibson.",
       "quellen": [
         "https://kalkine.com.au/stock-analysis/mining/why-capricorn-metals-asxcmm-is-back-in-view-as-the-gold-miner-readies-its-mt-gibson-project-after-a-steep-november-slide"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "6857.T": {
@@ -201,11 +201,11 @@
     "RMS.AX": {
       "urteil": "neutral",
       "kurz": "Aktienrückkauf läuft weiter",
-      "grund": "Ramelius kaufte am 15.12.2026 rund 1,05 Mio. eigene Aktien zurück (gemeldet am 16.12.). Andere wichtige Meldungen nicht gefunden.",
+      "grund": "Ramelius kaufte am 15.12.2026 im laufenden Programm rund 1,05 Mio. eigene Aktien zurück. Weitere wichtige Nachrichten nicht gefunden.",
       "quellen": [
         "https://kalkine.com.au/news/announcements/ramelius-resources-buys-back-1047156-shares-on-15-december-2026"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "TRE.MC": {
@@ -221,9 +221,9 @@
     "4443.T": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen Nachrichten gefunden",
-      "grund": "Für die Woche bis 22.12.2026 keine wichtigen Meldungen zu Sansan in seriösen Quellen gefunden.",
+      "grund": "Für die Woche bis zum 23.12.2026 keine wesentliche Meldung von Sansan gefunden.",
       "quellen": [],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "3939.HK": {
@@ -239,11 +239,9 @@
     "SAGA.L": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Bis 22.12.2026 keine kursrelevante Pflichtmitteilung in den letzten 7 Tagen gefunden.",
-      "quellen": [
-        "https://kalkine.co.uk/news/travel/saga-in-focus-what-could-move-lsesaga-next"
-      ],
-      "datum": "2026-12-22",
+      "grund": "Vom 16. bis 23.12.2026 keine kursrelevante Pflichtmitteilung und keine Presseberichte gefunden.",
+      "quellen": [],
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "4568.T": {
@@ -288,21 +286,22 @@
     "HAUTO.OL": {
       "urteil": "neutral",
       "kurz": "November-Geschäft wie erwartet",
-      "grund": "Im Trading Update vom 11.12.2026 meldete Höegh für November stabile Frachtraten. Der Chef sagte, der Monat sei wie erwartet verlaufen.",
+      "grund": "Laut Trading-Update vom 11.12.2026 stieg die Bruttorate im November um 4,0 %, die Nettorate sank leicht um 0,7 %. Seitdem nichts Wesentliches.",
       "quellen": [
-        "https://www.inderes.dk/en/releases/hoegh-autoliners-asa-hauto-november-2026-trading-update"
+        "https://www.mfn.se/ob/a/hoegh-autoliners/hoegh-autoliners-asa-hauto-november-2026-trading-update-e62a7c66"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "UCG.MI": {
       "urteil": "neutral",
       "kurz": "S&P hebt Kreditrating auf A",
-      "grund": "Am 14.12.2026 hob S&P das Kreditrating von UniCredit von A- auf A, nach Abschluss des Angebots für die Commerzbank. Das ist keine Hochstufung der Aktie.",
+      "grund": "Nach dem Commerzbank-Angebot stufte S&P UniCredit am 14.12.2026 auf A hoch. Um den 17.12.2026 strebte UniCredit einen Umbau der Commerzbank-Führung an.",
       "quellen": [
-        "https://www.biznesradar.pl/a/178002,unicredit-spa-89-2026-s-p-upgrades-unicredit-s-issuer-rating-to-a-two-notches-above-the-italian-sovereign-and-raises-ratings-on-german-and-austrian-subsidiaries"
+        "https://www.biznesradar.pl/a/178002,unicredit-spa-89-2026-s-p-upgrades-unicredit-s-issuer-rating-to-a-two-notches-above-the-italian-sovereign-and-raises-ratings-on-german-and-austrian-subsidiaries",
+        "https://internationalfinance.com/banking/unicredit-seeks-commerzbank-board-shake-up-proposes-andrea-orcel-as-chairman/"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-23",
       "von": "News-Agenten"
     },
     "2276.HK": {
