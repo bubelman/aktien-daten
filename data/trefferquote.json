@@ -1,109 +1,109 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "zeitraeume": {
   "1 Woche": {
-   "seit": "2026-12-15",
+   "seit": "2026-12-16",
    "rueckwirkend": false,
    "nach_punkten": {
     "7–10": {
-     "anzahl": 77,
-     "mittel_pct": 2.5
+     "anzahl": 82,
+     "mittel_pct": 2.6
     },
     "5–6": {
-     "anzahl": 578,
-     "mittel_pct": 3.8
+     "anzahl": 600,
+     "mittel_pct": 3.4
     },
     "3–4": {
-     "anzahl": 1460,
-     "mittel_pct": 3.3
+     "anzahl": 1468,
+     "mittel_pct": 3.2
     },
     "unter 3": {
-     "anzahl": 2104,
+     "anzahl": 2068,
      "mittel_pct": 3.2
     }
    },
    "top_bedingungen": {
     "ja": {
-     "anzahl": 717,
-     "mittel_pct": 3.3
+     "anzahl": 756,
+     "mittel_pct": 3.4
     },
     "nein": {
-     "anzahl": 3502,
-     "mittel_pct": 3.3
+     "anzahl": 3462,
+     "mittel_pct": 3.2
     }
    },
    "alle": {
-    "anzahl": 4219,
-    "mittel_pct": 3.3
+    "anzahl": 4218,
+    "mittel_pct": 3.2
    }
   },
   "1 Monat": {
-   "seit": "2026-11-20",
+   "seit": "2026-11-23",
    "rueckwirkend": false,
    "nach_punkten": {
     "7–10": {
-     "anzahl": 41,
-     "mittel_pct": 10.9
+     "anzahl": 57,
+     "mittel_pct": 6.9
     },
     "5–6": {
-     "anzahl": 447,
-     "mittel_pct": 6.8
+     "anzahl": 564,
+     "mittel_pct": 4.0
     },
     "3–4": {
-     "anzahl": 1034,
-     "mittel_pct": 6.1
+     "anzahl": 1182,
+     "mittel_pct": 4.0
     },
     "unter 3": {
-     "anzahl": 1255,
-     "mittel_pct": 4.7
+     "anzahl": 1354,
+     "mittel_pct": 3.1
     }
    },
    "top_bedingungen": {
     "ja": {
-     "anzahl": 518,
-     "mittel_pct": 3.5
+     "anzahl": 613,
+     "mittel_pct": 2.3
     },
     "nein": {
-     "anzahl": 2259,
-     "mittel_pct": 6.1
+     "anzahl": 2544,
+     "mittel_pct": 3.9
     }
    },
    "alle": {
-    "anzahl": 2777,
-    "mittel_pct": 5.6
+    "anzahl": 3157,
+    "mittel_pct": 3.6
    }
   }
  },
  "ausreisser": [
   {
    "zeitraum": "1 Monat",
-   "seit": "2026-11-20",
+   "seit": "2026-11-23",
    "ticker": "VTY.L",
-   "kurs_eur_vorher": 2.58,
-   "kurs_eur_jetzt": 0.59,
-   "aenderung_pct": -77
+   "kurs_eur_vorher": 2.41,
+   "kurs_eur_jetzt": 0.58,
+   "aenderung_pct": -76
   }
  ],
  "split_bereinigt": [
   {
-   "zeitraum": "1 Woche",
-   "seit": "2026-12-15",
-   "ticker": "6656.HK",
-   "split_faktor": 3.0,
-   "split_datum": "2026-12-17",
-   "kurs_eur_vorher": 6.94,
-   "kurs_eur_vorher_bereinigt": 2.3133,
-   "kurs_eur_jetzt": 2.32
-  },
-  {
    "zeitraum": "1 Monat",
-   "seit": "2026-11-20",
+   "seit": "2026-11-23",
    "ticker": "SITM",
    "split_faktor": 3.0,
    "split_datum": "2026-12-07",
-   "kurs_eur_vorher": 329.41,
-   "kurs_eur_vorher_bereinigt": 109.8033,
-   "kurs_eur_jetzt": 152.26
+   "kurs_eur_vorher": 402.05,
+   "kurs_eur_vorher_bereinigt": 134.0167,
+   "kurs_eur_jetzt": 151.27
+  },
+  {
+   "zeitraum": "1 Monat",
+   "seit": "2026-11-23",
+   "ticker": "GRT-UN.TO",
+   "split_faktor": 3.0,
+   "split_datum": "2026-11-24",
+   "kurs_eur_vorher": 56.77,
+   "kurs_eur_vorher_bereinigt": 18.9233,
+   "kurs_eur_jetzt": 19.63
   }
  ],
  "hinweis": "Wenige Wochen sagen wenig.",
@@ -147,7 +147,8 @@
    "2026-12-17",
    "2026-12-18",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23"
   ],
   "regeln": {
    "min_aktien_je_tag": 30,
@@ -450,9 +451,9 @@
    "echt": {
     "punkte": {
      "1 Tag": {
-      "tage": 27,
-      "ic_mittel": 0.022,
-      "anteil_positiv": 0.7,
+      "tage": 28,
+      "ic_mittel": 0.02,
+      "anteil_positiv": 0.68,
       "ic_je_tag": [
        {
         "tag": "2026-11-13",
@@ -588,20 +589,25 @@
         "tag": "2026-12-21",
         "ic": -0.109,
         "aktien": 4234
+       },
+       {
+        "tag": "2026-12-22",
+        "ic": -0.039,
+        "aktien": 4236
        }
       ],
       "fuenftel_rendite_pct": {
-       "1": -0.06,
-       "2": 0.01,
-       "3": 0.04,
-       "4": 0.06,
-       "5": 0.06
+       "1": -0.03,
+       "2": 0.04,
+       "3": 0.06,
+       "4": 0.07,
+       "5": 0.08
       }
      },
      "5 Tage": {
-      "tage": 23,
-      "ic_mittel": 0.042,
-      "anteil_positiv": 0.65,
+      "tage": 24,
+      "ic_mittel": 0.041,
+      "anteil_positiv": 0.67,
       "ic_je_tag": [
        {
         "tag": "2026-11-13",
@@ -717,22 +723,27 @@
         "tag": "2026-12-15",
         "ic": 0.05,
         "aktien": 4219
+       },
+       {
+        "tag": "2026-12-16",
+        "ic": 0.011,
+        "aktien": 4218
        }
       ],
       "fuenftel_rendite_pct": {
-       "1": -0.18,
-       "2": 0.29,
-       "3": 0.34,
-       "4": 0.36,
-       "5": 0.53
+       "1": -0.04,
+       "2": 0.43,
+       "3": 0.45,
+       "4": 0.47,
+       "5": 0.64
       }
      }
     },
     "feinwert": {
      "1 Tag": {
-      "tage": 27,
-      "ic_mittel": 0.002,
-      "anteil_positiv": 0.44,
+      "tage": 28,
+      "ic_mittel": 0.001,
+      "anteil_positiv": 0.43,
       "ic_je_tag": [
        {
         "tag": "2026-11-13",
@@ -868,20 +879,25 @@
         "tag": "2026-12-21",
         "ic": -0.128,
         "aktien": 4234
+       },
+       {
+        "tag": "2026-12-22",
+        "ic": -0.029,
+        "aktien": 4236
        }
       ],
       "fuenftel_rendite_pct": {
-       "1": 0.01,
-       "2": 0.03,
-       "3": 0.01,
-       "4": 0.01,
-       "5": 0.04
+       "1": 0.04,
+       "2": 0.05,
+       "3": 0.03,
+       "4": 0.03,
+       "5": 0.06
       }
      },
      "5 Tage": {
-      "tage": 23,
-      "ic_mittel": 0.0,
-      "anteil_positiv": 0.52,
+      "tage": 24,
+      "ic_mittel": 0.003,
+      "anteil_positiv": 0.54,
       "ic_je_tag": [
        {
         "tag": "2026-11-13",
@@ -997,22 +1013,27 @@
         "tag": "2026-12-15",
         "ic": 0.13,
         "aktien": 4219
+       },
+       {
+        "tag": "2026-12-16",
+        "ic": 0.067,
+        "aktien": 4218
        }
       ],
       "fuenftel_rendite_pct": {
-       "1": 0.21,
-       "2": 0.24,
-       "3": 0.25,
-       "4": 0.19,
-       "5": 0.44
+       "1": 0.32,
+       "2": 0.36,
+       "3": 0.37,
+       "4": 0.33,
+       "5": 0.57
       }
      }
     },
     "piotroski": {
      "1 Tag": {
-      "tage": 19,
-      "ic_mittel": 0.025,
-      "anteil_positiv": 0.79,
+      "tage": 20,
+      "ic_mittel": 0.022,
+      "anteil_positiv": 0.75,
       "ic_je_tag": [
        {
         "tag": "2026-11-25",
@@ -1108,20 +1129,25 @@
         "tag": "2026-12-21",
         "ic": -0.045,
         "aktien": 3020
+       },
+       {
+        "tag": "2026-12-22",
+        "ic": -0.025,
+        "aktien": 3010
        }
       ],
       "fuenftel_rendite_pct": {
-       "1": 0.14,
-       "2": 0.14,
-       "3": 0.11,
-       "4": 0.22,
-       "5": 0.25
+       "1": 0.17,
+       "2": 0.17,
+       "3": 0.14,
+       "4": 0.24,
+       "5": 0.27
       }
      },
      "5 Tage": {
-      "tage": 15,
-      "ic_mittel": 0.077,
-      "anteil_positiv": 0.87,
+      "tage": 16,
+      "ic_mittel": 0.068,
+      "anteil_positiv": 0.81,
       "ic_je_tag": [
        {
         "tag": "2026-11-25",
@@ -1197,22 +1223,27 @@
         "tag": "2026-12-15",
         "ic": -0.02,
         "aktien": 3034
+       },
+       {
+        "tag": "2026-12-16",
+        "ic": -0.06,
+        "aktien": 3035
        }
       ],
       "fuenftel_rendite_pct": {
-       "1": -0.03,
-       "2": 0.03,
-       "3": 0.02,
-       "4": 0.57,
-       "5": 0.68
+       "1": 0.21,
+       "2": 0.25,
+       "3": 0.21,
+       "4": 0.73,
+       "5": 0.83
       }
      }
     },
     "revision_90t_pct": {
      "1 Tag": {
-      "tage": 19,
-      "ic_mittel": 0.045,
-      "anteil_positiv": 0.63,
+      "tage": 20,
+      "ic_mittel": 0.038,
+      "anteil_positiv": 0.6,
       "ic_je_tag": [
        {
         "tag": "2026-11-25",
@@ -1308,20 +1339,25 @@
         "tag": "2026-12-21",
         "ic": -0.058,
         "aktien": 4161
+       },
+       {
+        "tag": "2026-12-22",
+        "ic": -0.087,
+        "aktien": 4162
        }
       ],
       "fuenftel_rendite_pct": {
-       "1": 0.11,
-       "2": 0.11,
-       "3": 0.12,
-       "4": 0.19,
-       "5": 0.41
+       "1": 0.14,
+       "2": 0.14,
+       "3": 0.15,
+       "4": 0.21,
+       "5": 0.42
       }
      },
      "5 Tage": {
-      "tage": 15,
-      "ic_mittel": 0.083,
-      "anteil_positiv": 0.6,
+      "tage": 16,
+      "ic_mittel": 0.081,
+      "anteil_positiv": 0.62,
       "ic_je_tag": [
        {
         "tag": "2026-11-25",
@@ -1397,14 +1433,19 @@
         "tag": "2026-12-15",
         "ic": 0.188,
         "aktien": 4133
+       },
+       {
+        "tag": "2026-12-16",
+        "ic": 0.06,
+        "aktien": 4131
        }
       ],
       "fuenftel_rendite_pct": {
-       "1": -0.1,
-       "2": 0.05,
-       "3": 0.16,
-       "4": 0.4,
-       "5": 1.38
+       "1": 0.12,
+       "2": 0.23,
+       "3": 0.33,
+       "4": 0.58,
+       "5": 1.54
       }
      }
     }
@@ -1447,65 +1488,65 @@
     "teil": "echt",
     "faktor": "punkte",
     "tage_vorne": 1,
-    "ic_mittel": 0.022,
-    "tage": 27,
-    "anteil_positiv": 0.7
+    "ic_mittel": 0.02,
+    "tage": 28,
+    "anteil_positiv": 0.68
    },
    {
     "teil": "echt",
     "faktor": "punkte",
     "tage_vorne": 5,
-    "ic_mittel": 0.042,
-    "tage": 23,
-    "anteil_positiv": 0.65
+    "ic_mittel": 0.041,
+    "tage": 24,
+    "anteil_positiv": 0.67
    },
    {
     "teil": "echt",
     "faktor": "feinwert",
     "tage_vorne": 1,
-    "ic_mittel": 0.002,
-    "tage": 27,
-    "anteil_positiv": 0.44
+    "ic_mittel": 0.001,
+    "tage": 28,
+    "anteil_positiv": 0.43
    },
    {
     "teil": "echt",
     "faktor": "feinwert",
     "tage_vorne": 5,
-    "ic_mittel": 0.0,
-    "tage": 23,
-    "anteil_positiv": 0.52
+    "ic_mittel": 0.003,
+    "tage": 24,
+    "anteil_positiv": 0.54
    },
    {
     "teil": "echt",
     "faktor": "piotroski",
     "tage_vorne": 1,
-    "ic_mittel": 0.025,
-    "tage": 19,
-    "anteil_positiv": 0.79
+    "ic_mittel": 0.022,
+    "tage": 20,
+    "anteil_positiv": 0.75
    },
    {
     "teil": "echt",
     "faktor": "piotroski",
     "tage_vorne": 5,
-    "ic_mittel": 0.077,
-    "tage": 15,
-    "anteil_positiv": 0.87
+    "ic_mittel": 0.068,
+    "tage": 16,
+    "anteil_positiv": 0.81
    },
    {
     "teil": "echt",
     "faktor": "revision_90t_pct",
     "tage_vorne": 1,
-    "ic_mittel": 0.045,
-    "tage": 19,
-    "anteil_positiv": 0.63
-   },
-   {
-    "teil": "echt",
-    "faktor": "revision_90t_pct",
-    "tage_vorne": 5,
-    "ic_mittel": 0.083,
-    "tage": 15,
+    "ic_mittel": 0.038,
+    "tage": 20,
     "anteil_positiv": 0.6
+   },
+   {
+    "teil": "echt",
+    "faktor": "revision_90t_pct",
+    "tage_vorne": 5,
+    "ic_mittel": 0.081,
+    "tage": 16,
+    "anteil_positiv": 0.62
    }
   ],
   "fuenftel_zeilen": [
@@ -1553,81 +1594,81 @@
     "teil": "echt",
     "faktor": "punkte",
     "tage_vorne": 1,
-    "q1_pct": -0.06,
-    "q2_pct": 0.01,
-    "q3_pct": 0.04,
-    "q4_pct": 0.06,
-    "q5_pct": 0.06
+    "q1_pct": -0.03,
+    "q2_pct": 0.04,
+    "q3_pct": 0.06,
+    "q4_pct": 0.07,
+    "q5_pct": 0.08
    },
    {
     "teil": "echt",
     "faktor": "punkte",
     "tage_vorne": 5,
-    "q1_pct": -0.18,
-    "q2_pct": 0.29,
-    "q3_pct": 0.34,
-    "q4_pct": 0.36,
-    "q5_pct": 0.53
+    "q1_pct": -0.04,
+    "q2_pct": 0.43,
+    "q3_pct": 0.45,
+    "q4_pct": 0.47,
+    "q5_pct": 0.64
    },
    {
     "teil": "echt",
     "faktor": "feinwert",
     "tage_vorne": 1,
-    "q1_pct": 0.01,
-    "q2_pct": 0.03,
-    "q3_pct": 0.01,
-    "q4_pct": 0.01,
-    "q5_pct": 0.04
+    "q1_pct": 0.04,
+    "q2_pct": 0.05,
+    "q3_pct": 0.03,
+    "q4_pct": 0.03,
+    "q5_pct": 0.06
    },
    {
     "teil": "echt",
     "faktor": "feinwert",
     "tage_vorne": 5,
-    "q1_pct": 0.21,
-    "q2_pct": 0.24,
-    "q3_pct": 0.25,
-    "q4_pct": 0.19,
-    "q5_pct": 0.44
+    "q1_pct": 0.32,
+    "q2_pct": 0.36,
+    "q3_pct": 0.37,
+    "q4_pct": 0.33,
+    "q5_pct": 0.57
    },
    {
     "teil": "echt",
     "faktor": "piotroski",
+    "tage_vorne": 1,
+    "q1_pct": 0.17,
+    "q2_pct": 0.17,
+    "q3_pct": 0.14,
+    "q4_pct": 0.24,
+    "q5_pct": 0.27
+   },
+   {
+    "teil": "echt",
+    "faktor": "piotroski",
+    "tage_vorne": 5,
+    "q1_pct": 0.21,
+    "q2_pct": 0.25,
+    "q3_pct": 0.21,
+    "q4_pct": 0.73,
+    "q5_pct": 0.83
+   },
+   {
+    "teil": "echt",
+    "faktor": "revision_90t_pct",
     "tage_vorne": 1,
     "q1_pct": 0.14,
     "q2_pct": 0.14,
-    "q3_pct": 0.11,
-    "q4_pct": 0.22,
-    "q5_pct": 0.25
-   },
-   {
-    "teil": "echt",
-    "faktor": "piotroski",
-    "tage_vorne": 5,
-    "q1_pct": -0.03,
-    "q2_pct": 0.03,
-    "q3_pct": 0.02,
-    "q4_pct": 0.57,
-    "q5_pct": 0.68
-   },
-   {
-    "teil": "echt",
-    "faktor": "revision_90t_pct",
-    "tage_vorne": 1,
-    "q1_pct": 0.11,
-    "q2_pct": 0.11,
-    "q3_pct": 0.12,
-    "q4_pct": 0.19,
-    "q5_pct": 0.41
+    "q3_pct": 0.15,
+    "q4_pct": 0.21,
+    "q5_pct": 0.42
    },
    {
     "teil": "echt",
     "faktor": "revision_90t_pct",
     "tage_vorne": 5,
-    "q1_pct": -0.1,
-    "q2_pct": 0.05,
-    "q3_pct": 0.16,
-    "q4_pct": 0.4,
-    "q5_pct": 1.38
+    "q1_pct": 0.12,
+    "q2_pct": 0.23,
+    "q3_pct": 0.33,
+    "q4_pct": 0.58,
+    "q5_pct": 1.54
    }
   ]
  },
