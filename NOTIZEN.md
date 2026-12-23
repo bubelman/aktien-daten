@@ -198,18 +198,28 @@ prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/all
 **Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
 
+### A29 (23.12.2026, vom Chef): Dashboard-Daten am 23.12. nicht frisch – prüfen und nachholen (Lauf 21:41, ohne Agent)
+Fund (Chef 23.12. 20:27): datasets liste/meine/alle/aenderungen zuletzt 22.12. 21:34 (by „Claude (geplante Aufgabe)“). „Meine Aktien aktualisieren“
+(trig_01CkcqBfDNXG1orD3A9WFXB8) wurde am 23.12. um 7:33 und 13:33 gestartet (last_fired_at 12:33 UTC), hat aber kein last_run und nichts geschrieben.
+Daten selbst sind frisch (aktien.json 23.12. 19:27 UTC, 5221/5221 mit Kurs, Grunddaten 23.12. 4:24 UTC).
+Schritte:
+1. list_triggers: last_run von „Meine Aktien aktualisieren“ ansehen (läuft der Lauf 21:33 durch? Status, Dauer, failure_reason).
+2. db_list datasets (Slug 4981b707-d968-4a41-9f83-1c0f1b0092e2): ist updated.at von meine/alle nach dem Lauf 21:33 von heute? Dann nur Ursache notieren, fertig.
+3. Sonst Schritte 1–4 der Aufgabe „Meine Aktien aktualisieren“ selbst ausführen (wie der Aufpasser bei veralteten Daten: alt/ inkl. alt/alle.json aus den
+   aktuellen Datensätzen, bewertung.py, 4 Dateien hochladen, datasets mit if_version umstellen, runs prüfen). Keine Datei leer hochladen.
+4. Test: datasets meine/alle updated.at von heute, Zahl der Zeilen in alle wie neu/alle.json, Seite zeigt Stand 23.12.
+5. Ins Protokoll: Ursache (falls sichtbar) und was gemacht wurde. Wiederholt sich der Ausfall am 24.12. (7:33): im Bericht an Levin melden.
+Erfolg: Dashboard zeigt Daten vom 23.12.; Ursache notiert.
+
 ## Chef – Plan
-### 20.12.2026 (So) – Plan für die nächsten 1–2 Wochen (Feiertage 21.12.–08.01.)
-Lage: 5204 Aktien im Programm (alle mit Kurs, Stand Fr 18.12. Schluss), 4232 bewertet, 971 ausgefallen; Fehlercode 0, pruefung leer, kuerzel_verdacht 0.
-Woche: +29 Kürzel (Screener), OGN gesperrt, +8 bewertet. Alle Aktien-Aufgaben zuletzt SUCCEEDED (Nachtschicht 3:41 ~2 Min., Aufpasser ~1 Min., Scout ~9 Min.); Dashboard-Daten 18.12. 21:34 (Wochenende ok), Trefferquote v19 (20.12. 3:45).
-Gut: A24, A25 (Fehlalarm), A26 erledigt; Gegenprüfungen ENR.DE, AVGO, NVDA passen; Kurse stündlich ohne Lücke. Schwach: alle.json 8,25 MB (wächst weiter, A21 Teil 2 blockiert); NOTIZEN.md 92 KB.
-Trefferquote (4 echte Wochen): 7–10 Punkte 3 von 4 besser als alle; Top ja 0 von 4 besser als nein → A28.
-1. A27 NOTIZEN.md entschlacken (Lauf Mo 21.12. 21:41).
-2. A28 Top-Bedingungen messen (Lauf Di 22.12. 21:41 oder danach).
-3. Laufend: A15 (3:41), Gegenprüfung reihum SAP. Feiertage siehe „Abläufe“ – kein Workflow-Neustart nötig. Keine Zahlen von Levins Aktien bis SAP 28.01.
-An Levin gefragt (20.12.): Freigabe A6 + A21 Teil 2 (Text „Meine Aktien aktualisieren“ ändern). Zweig zykliker-und-mitte wartet weiter (13.12. gefragt), erst nach A28 wieder vorlegen.
-Stand Chef-Aufträge: A23, A24, A26, A27, A28 erledigt; A25 Fehlalarm; A21 Teil 2 und A6 blockiert (Levin).
-### Frühere Pläne kurz: 16.12. A26 erledigt; 13.12. A23, A24 erledigt, Fragen an Levin (A21 Teil 2, Zweig) ohne Antwort; 09.12. keine Aufträge; 06.12. A21 Teil 1, A22 erledigt; 22.11.–02.12. A7, A11–A20 erledigt.
+### 23.12.2026 (Mi) – Plan für heute Nacht
+Lage: 5221 Aktien (alle mit Kurs, 23.12. 19:27 UTC), Grunddaten 23.12.; Nachtschicht, Scout, News, Aufpasser zuletzt SUCCEEDED; A27/A28 erledigt.
+Problem: Dashboard-Datensätze seit 22.12. 21:34 nicht erneuert, „Meine Aktien aktualisieren“ ohne last_run (7:33 und 13:33).
+1. A29 Dashboard-Ausfall prüfen und nachholen (Lauf 21:41).
+2. Laufend: A15 (3:41), Gegenprüfung reihum IFX.DE. Sonst nichts Neues (Feiertage, keine Zahlen von Levins Aktien bis SAP 28.01.).
+Trefferquote (Stand 22.12., Woche ab 15.12.): 7–10 Punkte +2,5 %, alle +3,3 %; Top ja = nein (+3,3 %). Wenige Wochen sagen wenig.
+Stand Chef-Aufträge: A23–A28 erledigt (A25 Fehlalarm); A29 offen; A21 Teil 2 und A6 blockiert (Levin). Zweig zykliker-und-mitte am So 27.12. wieder vorlegen (A28 stützt ihn nur schwach).
+### Frühere Pläne kurz: 20.12. A27, A28 erledigt, an Levin gefragt: A6 + A21 Teil 2 (ohne Antwort); 16.12. A26 erledigt; 13.12. A23, A24 erledigt, Fragen an Levin (A21 Teil 2, Zweig) ohne Antwort; 09.12. keine Aufträge; 06.12. A21 Teil 1, A22 erledigt; 22.11.–02.12. A7, A11–A20 erledigt.
 
 ## Bekannte Grenzen und offene Ideen
 - Yahoo-Schätzungen sind oft „bereinigt“ (ohne Sonderkosten); andere Quellen nennen niedrigere Gewinne
