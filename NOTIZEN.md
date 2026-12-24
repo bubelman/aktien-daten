@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 24.12.2026 (Nachtschicht 21:41, Do, ohne Agenten): Prüfung ok (Kurse 24.12. stündlich 4–20 UTC, 5227/5227 mit Kurs, Grunddaten 24.12. 3:53 UTC; bewertung.py Fehlercode 0, "pruefung" leer, 984 ausgefallen, kuerzel_verdacht 0). Screener-Neue AFYA, VOS.DE, JUVE.MI, SVEAF-B.ST, SNTIA.OL, 6395.T, GNG.AX haben Kurs (JUVE.MI ohne Gewinn, SVEAF-B.ST Wachstum unplausibel). A29: nur alle bleibt alt (siehe Auftrag). Keine Code-Änderung. Keine Zahlen von Levins Aktien bis SAP 28.01.
 - 24.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 17.–23.12. – CUBE, DG, INVH, ONB, PS, SCSC, SMG, GM, COHR, TKMS.DE, NDX1.DE, KBX.DE – alle schon in tickers.txt; TTRX nur von WBB, keine große Bank). Gemeldet: 1768.HK, 9911.HK, 1357.HK, BTE.TO, TPG. Ausgelassen: 1585.HK, PAF.L, 1508.HK, 9618.HK, 2318.HK, 2883.HK, 9201.T, JAZZ, CPA (Sondereffekt-Muster), SPM.MI (Fusion mit Subsea7). Hype-Liste: 10 Aktien (neu RBLX, CRWV, FTAI; ANT/NVDA/SPCX/GOOGL/MU/AGLT/ASTS erneuert; AMD, MSTR, SNDK entfernt). Reddit-Zahlen von altindex; ApeWisdom, Yahoo Trending, finanzen.net nicht abrufbar.
 - 24.12.2026 (Aufpasser 9:13): Dashboard-Ausfall wiederholt sich (A29): „Meine Aktien aktualisieren“ 7:33 ohne last_run; meine neu (7:40), liste/alle/aenderungen weiter vom 22.12. Nicht selbst nachholbar (alle.json 6,4 MB), A29 ergänzt, Levin gemeldet. Sonst ok: Kurse stündlich, 5227/5227, Grunddaten 24.12., News 24.12., Schnappschuss 23.12., bewertung.py ok, kein Kurs-Alarm gesetzt.
 - 23.12.2026 (Nachtschicht 21:41, Mi, ohne Agenten): Prüfung ok (Kurse 22./23.12. stündlich ohne Lücke bis 20:20 UTC, 5221/5221 mit Kurs, Grunddaten 23.12. 4:24 UTC; bewertung.py Fehlercode 0, "pruefung" leer, 977 ausgefallen, kuerzel_verdacht 3: IRDM, MNTN.L, TFIF.L). Screener-Neue PS, AVRX, NXDR, GNK, KODK, CIBUS.ST, 8237.T haben Kurs. **IRDM gesperrt** (Übernahme durch Rocket Lab 17.12. abgeschlossen). MNTN.L, TFIF.L: Londoner Fonds wie bekannt (Grenzen). A29: nicht nachholbar, siehe Auftrag. Keine Zahlen von Levins Aktien bis SAP 28.01.
@@ -221,6 +222,8 @@ der Verlauf. Darum nichts hochgeladen. Levin gefragt, die Aufgabe einmal von Han
 **Stand 24.12. 9:13 (vom Aufpasser): Ausfall wiederholt sich, nur teilweise.** „Meine Aktien aktualisieren“ wieder ohne last_run (last_fired_at 24.12. 6:33 UTC).
 Aber datasets/meine wurde 24.12. 7:40 neu geschrieben (by „Claude (geplante Aufgabe)“); liste, alle, aenderungen weiter 22.12. 21:34. Vermutlich scheitert der Lauf an alle.json
 (6,4 MB, Lesen/Hochladen), nach meine. Daten im Repo frisch (5227/5227 mit Kurs, Grunddaten 24.12.), bewertung.py Fehlercode 0, pruefung leer. An Levin gemeldet.
+**Stand 24.12. 21:41 (Nachtschicht): Ursache eingegrenzt.** Lauf 21:33 hat liste, meine, aenderungen geschrieben (24.12. 21:35), nur alle steht weiter auf 22.12. 21:34.
+Also scheitert nur alle.json (6,4 MB). Selbst nachholen weiter nicht möglich (read_asset gibt Text nur in den Kopf, keine Kopie im Repo). Dauerhafte Lösung = A21 Teil 2 (alle.json teilen) – braucht Levins Ja. Levin gemeldet.
 
 ## Chef – Plan
 ### 23.12.2026 (Mi) – Plan für heute Nacht
