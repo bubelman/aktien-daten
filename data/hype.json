@@ -1,111 +1,101 @@
 {
-  "stand": "2026-12-23T11:48:59+01:00",
+  "stand": "2026-12-24T11:48:00+01:00",
   "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
   "aktien": {
-    "NVDA": {
-      "grund": "−4,6 % am 22.12. nach neuem China-Chipgesetz im Kongress und Herabstufung durch S&P; auf Reddit 586 Erwähnungen in 24 Std., bei wallstreet-online meistgesuchte Aktie.",
-      "quellen": [
-        "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
-        "https://altindex.com/wallstreetbets",
-        "https://www.wallstreet-online.de/statistik/top-aktien-meistgesucht"
-      ],
-      "datum": "2026-12-23",
-      "staerke": 3,
-      "von": "Aktien-Scout"
-    },
     "ANT": {
-      "grund": "Auf Reddit am meisten erwähnt (644 in 24 Std.); −7,2 % am 22.12., bei wallstreet-online unter den meistgesuchten Aktien.",
+      "grund": "Auf Reddit am meisten erwähnt (1.552 in 24 Std., +82 %); +10,9 % am 23.12. nach neuen KI-Modellen.",
       "quellen": [
-        "https://altindex.com/wallstreetbets",
-        "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
-        "https://www.wallstreet-online.de/statistik/top-aktien-meistgesucht"
+        "https://altindex.com/reddit-stocks",
+        "https://itssjtrades.substack.com/p/closing-brief-12232026"
       ],
-      "datum": "2026-12-23",
+      "datum": "2026-12-24",
       "staerke": 3,
       "von": "Aktien-Scout"
     },
-    "MU": {
-      "grund": "+30 % in einem Monat; auf Reddit 108 Erwähnungen in 24 Std. (ApeWisdom 111), bei wallstreet-online unter den meistgesuchten Aktien.",
+    "NVDA": {
+      "grund": "Auf Reddit 872 Erwähnungen in 24 Std.; +4,4 % am 23.12. nach Bericht über große SpaceX-Chipkäufe.",
       "quellen": [
-        "https://altindex.com/wallstreetbets",
-        "https://apewisdom.io/wallstreetbets/",
-        "https://www.wallstreet-online.de/statistik/top-aktien-meistgesucht"
+        "https://altindex.com/reddit-stocks",
+        "https://itssjtrades.substack.com/p/closing-brief-12232026"
       ],
-      "datum": "2026-12-23",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "MSTR": {
-      "grund": "+6,1 % am 22.12., stärkster Gewinner im S&P 500/Nasdaq-100, als Bitcoin stark stieg; auf Reddit 53 Erwähnungen in 24 Std. (trotz −21 % in einem Monat).",
-      "quellen": [
-        "https://stocknews.ai/market-movers",
-        "https://altindex.com/wallstreetbets",
-        "https://apewisdom.io/wallstreetbets/"
-      ],
-      "datum": "2026-12-23",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "AMD": {
-      "grund": "Auf Reddit 68 Erwähnungen in 24 Std., bei ApeWisdom +640 % mehr Erwähnungen; Chip-Werte unter Druck nach dem China-Chipgesetz vom 22.12.",
-      "quellen": [
-        "https://altindex.com/wallstreetbets",
-        "https://apewisdom.io/wallstreetbets/",
-        "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/"
-      ],
-      "datum": "2026-12-23",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "SNDK": {
-      "grund": "Auf Reddit 44 Erwähnungen in 24 Std. (ApeWisdom 27), am 22.12. eine der meistgehandelten S&P-500-Aktien.",
-      "quellen": [
-        "https://altindex.com/wallstreetbets",
-        "https://apewisdom.io/wallstreetbets/",
-        "https://www.chartmill.com/news/SNDK/Chartmill-60144-Most-Active-SP-500-Stocks-on-December-22-2026"
-      ],
-      "datum": "2026-12-23",
-      "staerke": 1,
+      "datum": "2026-12-24",
+      "staerke": 3,
       "von": "Aktien-Scout"
     },
     "SPCX": {
-      "grund": "Auf Reddit 81 Erwähnungen in 24 Std. (ApeWisdom 42, +180 %); am 21.12. Kaufempfehlung zum Start durch Freedom Broker.",
+      "grund": "Auf Reddit 434 Erwähnungen in 24 Std.; Starship-Testflug nach Abbruch neu geplant.",
       "quellen": [
-        "https://altindex.com/wallstreetbets",
-        "https://apewisdom.io/wallstreetbets/",
-        "https://dailytradealert.com/2026/12/21/analyst-upgrades-and-downgrades-for-monday-12-21/"
+        "https://altindex.com/reddit-stocks",
+        "https://www.benzinga.com/node/64363914"
       ],
-      "datum": "2026-12-23",
+      "datum": "2026-12-24",
       "staerke": 2,
       "von": "Aktien-Scout"
     },
     "GOOGL": {
-      "grund": "Auf Reddit über 160 Erwähnungen in 24 Std. (GOOG und GOOGL), bei wallstreet-online unter den meistgesuchten Aktien.",
+      "grund": "Auf Reddit über 430 Erwähnungen in 24 Std. (GOOG und GOOGL); +2,9 % am 21.12.",
       "quellen": [
-        "https://altindex.com/wallstreetbets",
-        "https://apewisdom.io/wallstreetbets/",
-        "https://www.wallstreet-online.de/statistik/top-aktien-meistgesucht"
+        "https://altindex.com/reddit-stocks",
+        "https://hdfcsky.com/news/sp-500-gains-0-66percent-dow-jones-gains-0-45percent-as-ai-trade-revival-drives-fourth-straight-session-of-us-market-gains"
       ],
-      "datum": "2026-12-23",
+      "datum": "2026-12-24",
       "staerke": 1,
       "von": "Aktien-Scout"
     },
-    "ASTS": {
-      "grund": "+29 % in einem Monat; bei ApeWisdom 76 Erwähnungen in 24 Std. (+485 %).",
+    "MU": {
+      "grund": "Auf Reddit 182 Erwähnungen in 24 Std. (+35 %).",
       "quellen": [
-        "https://apewisdom.io/wallstreetbets/"
+        "https://altindex.com/reddit-stocks"
       ],
-      "datum": "2026-12-23",
+      "datum": "2026-12-24",
       "staerke": 1,
       "von": "Aktien-Scout"
     },
     "AGLT": {
-      "grund": "+149 % in einem Monat; +21 % am 17.12. nach neuen Kunden für den Roboter Digit (AGCO, GXO); noch ohne Gewinn.",
+      "grund": "+148 % in einem Monat; +17,9 % am 21.12.",
       "quellen": [
-        "https://blockonomi.com/agility-robotics-aglt-stock-jumps-21-after-adding-more-digit-robot-customers/"
+        "https://hdfcsky.com/news/sp-500-gains-0-66percent-dow-jones-gains-0-45percent-as-ai-trade-revival-drives-fourth-straight-session-of-us-market-gains"
       ],
-      "datum": "2026-12-22",
+      "datum": "2026-12-24",
       "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "ASTS": {
+      "grund": "+16,8 % am 21.12., weil AT&T, T-Mobile und Verizon sie als Satelliten-Partner wählten; −5,2 % am 23.12.",
+      "quellen": [
+        "https://www.benzinga.com/node/64363914",
+        "https://itssjtrades.substack.com/p/closing-brief-12232026"
+      ],
+      "datum": "2026-12-24",
+      "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "RBLX": {
+      "grund": "+49 % in einem Monat; +8,7 % am 21.12. nach höherem Kursziel von Oppenheimer.",
+      "quellen": [
+        "https://www.benzinga.com/node/64363914",
+        "https://hdfcsky.com/news/sp-500-gains-0-66percent-dow-jones-gains-0-45percent-as-ai-trade-revival-drives-fourth-straight-session-of-us-market-gains"
+      ],
+      "datum": "2026-12-24",
+      "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "CRWV": {
+      "grund": "+6,6 % am 23.12., nachdem Brad Gerstner (Altimeter) Käufe nannte; +15 % in einem Monat.",
+      "quellen": [
+        "https://itssjtrades.substack.com/p/closing-brief-12232026"
+      ],
+      "datum": "2026-12-24",
+      "staerke": 2,
+      "von": "Aktien-Scout"
+    },
+    "FTAI": {
+      "grund": "+5,2 % am 23.12. nach Jefferies-Hinweis auf ein SpaceX-Turbinenprojekt; +22 % in einem Monat.",
+      "quellen": [
+        "https://itssjtrades.substack.com/p/closing-brief-12232026"
+      ],
+      "datum": "2026-12-24",
+      "staerke": 1,
       "von": "Aktien-Scout"
     }
   }
