@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-23T20:58:00+01:00",
+  "stand": "2026-12-24T06:58:00+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -50,16 +50,6 @@
         "https://www.boerse-express.com/news/articles/siemens-energy-aktie-was-bedeuten-die-ausgelaufenen-turbinenreservierungen-973502"
       ],
       "datum": "2026-12-23",
-      "von": "News-Agenten"
-    },
-    "QNST": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Vom 09. bis 16.12.2026 keine Meldung gefunden. Die letzten Zahlen kamen am 04.11.2026.",
-      "quellen": [
-        "https://www.morningstar.com/news/business-wire/20261104023267/quinstreet-reports-record-fiscal-first-quarter-2027-results"
-      ],
-      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "YOU": {
@@ -121,14 +111,6 @@
       "datum": "2026-12-17",
       "von": "News-Agenten"
     },
-    "EMR.AX": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Vom 09. bis 16.12.2026 keine kursrelevante Meldung gefunden.",
-      "quellen": [],
-      "datum": "2026-12-16",
-      "von": "News-Agenten"
-    },
     "OBM.AX": {
       "urteil": "neutral",
       "kurz": "Keine neuen wichtigen Meldungen",
@@ -148,14 +130,6 @@
         "https://journalarta.com/en/2026/12/18/b2gold-outlines-leadership-succession-as-goose-crusher-upgrade-continues/"
       ],
       "datum": "2026-12-23",
-      "von": "News-Agenten"
-    },
-    "6490.T": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Vom 09. bis 16.12.2026 keine Meldung gefunden. Die letzten Zahlen kamen am 12.11.2026.",
-      "quellen": [],
-      "datum": "2026-12-16",
       "von": "News-Agenten"
     },
     "ALK.AX": {
@@ -226,16 +200,6 @@
       "datum": "2026-12-23",
       "von": "News-Agenten"
     },
-    "3939.HK": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Vom 09. bis 16.12.2026 nichts Wichtiges gefunden. Der Kauf der restlichen 2 % an der Tochter wurde am 01.12.2026 gemeldet.",
-      "quellen": [
-        "https://cfi.net.cn/p20261201004672.html"
-      ],
-      "datum": "2026-12-16",
-      "von": "News-Agenten"
-    },
     "SAGA.L": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen neuen Meldungen",
@@ -264,12 +228,10 @@
     },
     "0340.HK": {
       "urteil": "neutral",
-      "kurz": "Nur Routinemeldung zur Aktienanzahl",
-      "grund": "Im Dezember 2026 nur der Monatsbericht zu den Aktien für November. Keine wichtigen Firmenmeldungen gefunden.",
-      "quellen": [
-        "https://6ix.com/news/monthly-return-of-equity-issuer-on-movements-in-securities-for-the-month-ended-30-nov-2026-4"
-      ],
-      "datum": "2026-12-17",
+      "kurz": "Keine wichtigen neuen Meldungen",
+      "grund": "Am 24.12.2026 fanden sich keine wichtigen Meldungen der letzten 7 Tage.",
+      "quellen": [],
+      "datum": "2026-12-24",
       "von": "News-Agenten"
     },
     "GMD.AX": {
@@ -312,6 +274,26 @@
         "https://www.cfi.net.cn/p20261216001833.html"
       ],
       "datum": "2026-12-23",
+      "von": "News-Agenten"
+    },
+    "2076.HK": {
+      "urteil": "neutral",
+      "kurz": "Nur Wechsel im Verwaltungsrat",
+      "grund": "Am 11.12.2026 wurde Xiehua Wang nicht geschäftsführende Direktorin. In den letzten 7 Tagen gab es keine wichtigen neuen Meldungen.",
+      "quellen": [
+        "https://www.morningstar.com/news/globe-newswire/9894312/kanzhun-limited-announces-re-designation-of-director"
+      ],
+      "datum": "2026-12-24",
+      "von": "News-Agenten"
+    },
+    "EFX.TO": {
+      "urteil": "neutral",
+      "kurz": "Aktienrückkauf genehmigt",
+      "grund": "Am 09.12.2026 genehmigte die Börse Toronto einen Rückkauf von bis zu etwa 12,2 Mio. Aktien. In den letzten 7 Tagen gab es keine wichtigen neuen Meldungen.",
+      "quellen": [
+        "https://investingnews.com/enerflex-ltd-announces-approval-of-normal-course-issuer-bid/"
+      ],
+      "datum": "2026-12-24",
       "von": "News-Agenten"
     }
   }
