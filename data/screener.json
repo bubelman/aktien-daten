@@ -1,17 +1,18 @@
 {
- "stand": "2026-12-23T01:48:21+00:00",
+ "stand": "2026-12-24T01:58:15+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2452,
+   "ueber_grenze": 2435,
    "ohne_wechselkurs": 0,
-   "neu": 5
+   "neu": 1
   },
   "de": {
    "gefunden": 2384,
-   "ueber_grenze": 818,
-   "ohne_wechselkurs": 0
+   "ueber_grenze": 811,
+   "ohne_wechselkurs": 0,
+   "neu": 1
   },
   "gb": {
    "gefunden": 3000,
@@ -19,45 +20,47 @@
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 983,
-   "ueber_grenze": 141,
+   "gefunden": 986,
+   "ueber_grenze": 138,
    "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 368,
+   "gefunden": 369,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 198,
+   "gefunden": 200,
    "ueber_grenze": 74,
    "ohne_wechselkurs": 0
   },
   "it": {
    "gefunden": 3000,
-   "ueber_grenze": 84,
-   "ohne_wechselkurs": 0
+   "ueber_grenze": 83,
+   "ohne_wechselkurs": 0,
+   "neu": 1
   },
   "ch": {
    "gefunden": 605,
-   "ueber_grenze": 168,
+   "ueber_grenze": 172,
    "ohne_wechselkurs": 0
   },
   "se": {
-   "gefunden": 1182,
-   "ueber_grenze": 172,
+   "gefunden": 1183,
+   "ueber_grenze": 170,
    "ohne_wechselkurs": 0,
    "neu": 1
   },
   "dk": {
-   "gefunden": 584,
-   "ueber_grenze": 46,
+   "gefunden": 587,
+   "ueber_grenze": 44,
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 583,
-   "ueber_grenze": 66,
-   "ohne_wechselkurs": 0
+   "gefunden": 554,
+   "ueber_grenze": 64,
+   "ohne_wechselkurs": 0,
+   "neu": 1
   },
   "fi": {
    "gefunden": 202,
@@ -65,86 +68,87 @@
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 197,
-   "ueber_grenze": 43,
+   "gefunden": 198,
+   "ueber_grenze": 42,
    "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 887,
+   "ueber_grenze": 889,
    "ohne_wechselkurs": 0
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 707,
+   "ueber_grenze": 711,
    "ohne_wechselkurs": 0,
    "neu": 1
   },
   "ca": {
-   "gefunden": 1071,
-   "ueber_grenze": 266,
+   "gefunden": 1069,
+   "ueber_grenze": 261,
    "ohne_wechselkurs": 0
   },
   "au": {
-   "gefunden": 1905,
-   "ueber_grenze": 207,
-   "ohne_wechselkurs": 0
+   "gefunden": 1895,
+   "ueber_grenze": 200,
+   "ohne_wechselkurs": 0,
+   "neu": 1
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 559,
+   "ueber_grenze": 560,
    "ohne_wechselkurs": 1
   }
  },
  "neu": [
-  "PS",
-  "AVRX",
-  "NXDR",
-  "GNK",
-  "KODK",
-  "CIBUS.ST",
-  "8237.T"
+  "AFYA",
+  "VOS.DE",
+  "JUVE.MI",
+  "SVEAF-B.ST",
+  "SNTIA.OL",
+  "6395.T",
+  "GNG.AX"
  ],
  "financedatabase": 93881,
  "zweitlistings_aussortiert": 1,
  "kandidaten_gesamt": 7,
  "beispiele": [
   [
-   "PS",
-   "Pershing Square Inc.",
-   14.2
-  ],
-  [
-   "AVRX",
-   "Avere Therapeutics, Inc.",
-   3.4
-  ],
-  [
-   "NXDR",
-   "Nextdoor Holdings, Inc.",
+   "AFYA",
+   "Afya Limited",
    1.0
   ],
   [
-   "GNK",
-   "Genco Shipping & Trading Limited",
+   "VOS.DE",
+   "Vossloh AG",
    1.0
   ],
   [
-   "KODK",
-   "Eastman Kodak Company",
+   "JUVE.MI",
+   "Juventus Football Club S.p.A.",
    1.0
   ],
   [
-   "CIBUS.ST",
-   "Cibus Real Estate AB (publ)",
+   "SVEAF-B.ST",
+   "Sveafastigheter AB (publ)",
    1.0
   ],
   [
-   "8237.T",
-   "Matsuya Co., Ltd.",
+   "SNTIA.OL",
+   "Sentia ASA",
+   1.0
+  ],
+  [
+   "6395.T",
+   "Tadano Ltd.",
+   1.0
+  ],
+  [
+   "GNG.AX",
+   "GR Engineering Services Limited",
    1.0
   ]
  ],
- "vorher": 5214,
- "nachher": 5221
+ "vorher": 5220,
+ "nachher": 5227
 }
