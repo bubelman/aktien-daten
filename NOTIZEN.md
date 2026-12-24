@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 24.12.2026 (Aufpasser 9:13): Dashboard-Ausfall wiederholt sich (A29): „Meine Aktien aktualisieren“ 7:33 ohne last_run; meine neu (7:40), liste/alle/aenderungen weiter vom 22.12. Nicht selbst nachholbar (alle.json 6,4 MB), A29 ergänzt, Levin gemeldet. Sonst ok: Kurse stündlich, 5227/5227, Grunddaten 24.12., News 24.12., Schnappschuss 23.12., bewertung.py ok, kein Kurs-Alarm gesetzt.
 - 23.12.2026 (Nachtschicht 21:41, Mi, ohne Agenten): Prüfung ok (Kurse 22./23.12. stündlich ohne Lücke bis 20:20 UTC, 5221/5221 mit Kurs, Grunddaten 23.12. 4:24 UTC; bewertung.py Fehlercode 0, "pruefung" leer, 977 ausgefallen, kuerzel_verdacht 3: IRDM, MNTN.L, TFIF.L). Screener-Neue PS, AVRX, NXDR, GNK, KODK, CIBUS.ST, 8237.T haben Kurs. **IRDM gesperrt** (Übernahme durch Rocket Lab 17.12. abgeschlossen). MNTN.L, TFIF.L: Londoner Fonds wie bekannt (Grenzen). A29: nicht nachholbar, siehe Auftrag. Keine Zahlen von Levins Aktien bis SAP 28.01.
 - 23.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 14.–21.12. – CUBE, DG, ONB, SMG, INVH, SYY, PS, SCSC, RSI, XOM, VLO, PSX, TSN, XEL, AEP, MRVL u. a. – alle schon in tickers.txt; HNST, LEGH, INDI nur von Wall Street Zen, keine große Bank). Gemeldet: 3808.HK (über 30 Tage seit letzter Meldung), 7618.HK, FSG.L (über 30 Tage), CCL, HPE. Ausgelassen: 1508.HK, 9618.HK, HRMY, 2883.HK, 9201.T, CPA, JAZZ (Sondereffekt-Muster). Hype-Liste: 10 Aktien (neu MSTR, AMD, SNDK; NVDA/ANT/MU/GOOGL/SPCX/ASTS erneuert; RGTI, IONQ, CRWD, APP, LSCC, VST entfernt). Reddit-Zahlen von altindex und ApeWisdom.
 - 23.12.2026 (Nachtschicht 3:41, Mi): Prüfung ok (Kurse 22.12. stündlich bis 21:23 UTC ohne Lücke, 5214 mit Kurs, Grunddaten 22.12. 4:53 UTC; bewertung.py Fehlercode 0, "pruefung" leer, 973 ausgefallen, kuerzel_verdacht 2: PSH.L, PCT.L wie bekannt). Screener-Neue 23.12. 1:52 (PS, AVRX, NXDR, GNK, KODK, CIBUS.ST, 8237.T) noch ohne Daten, weil nach dem letzten Kurslauf aufgenommen – Lauf 21:41 prüfen. A15: Trefferquote (Stand 22.12.) hochgeladen, datasets/trefferquote v21.
@@ -216,6 +217,9 @@ gar kein last_run (andere Aufgaben haben einen); datasets meine/alle/liste/aende
 Ursache von hier nicht sichtbar (Aufgabe zuletzt geändert 18.11.). Selbst nachholen geht nicht sauber: Die heutigen Artifact-Tools können eine Datei (_blob) nicht auf die
 Platte laden, read_asset gibt nur Text in den Kopf – alle.json ist 6,4 MB. Ohne alt/alle.json gehen alle „aufgenommen“-Daten (NEU) für immer verloren, ohne alt/aenderungen
 der Verlauf. Darum nichts hochgeladen. Levin gefragt, die Aufgabe einmal von Hand zu starten. Am 24.12. 7:33 erneut prüfen (Aufpasser/Nachtschicht).
+**Stand 24.12. 9:13 (vom Aufpasser): Ausfall wiederholt sich, nur teilweise.** „Meine Aktien aktualisieren“ wieder ohne last_run (last_fired_at 24.12. 6:33 UTC).
+Aber datasets/meine wurde 24.12. 7:40 neu geschrieben (by „Claude (geplante Aufgabe)“); liste, alle, aenderungen weiter 22.12. 21:34. Vermutlich scheitert der Lauf an alle.json
+(6,4 MB, Lesen/Hochladen), nach meine. Daten im Repo frisch (5227/5227 mit Kurs, Grunddaten 24.12.), bewertung.py Fehlercode 0, pruefung leer. An Levin gemeldet.
 
 ## Chef – Plan
 ### 23.12.2026 (Mi) – Plan für heute Nacht
