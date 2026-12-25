@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-25T07:20:00+01:00",
+  "stand": "2026-12-25T20:52:58+01:00",
   "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
   "aktien": {
     "NVDA": {
@@ -213,9 +213,9 @@
     "0340.HK": {
       "urteil": "neutral",
       "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Am 24.12.2026 fanden sich keine wichtigen Meldungen der letzten 7 Tage.",
+      "grund": "Am 25.12.2026 fanden sich keine wichtigen Meldungen der letzten 7 Tage.",
       "quellen": [],
-      "datum": "2026-12-24",
+      "datum": "2026-12-25",
       "von": "News-Agenten"
     },
     "GMD.AX": {
@@ -263,11 +263,11 @@
     "2076.HK": {
       "urteil": "neutral",
       "kurz": "Nur Wechsel im Verwaltungsrat",
-      "grund": "Am 11.12.2026 wurde Xiehua Wang nicht geschäftsführende Direktorin. In den letzten 7 Tagen gab es keine wichtigen neuen Meldungen.",
+      "grund": "Am 11.12.2026 wurde Xiehua Wang nicht geschäftsführende Direktorin. Am 25.12.2026 keine wichtigen neuen Meldungen der letzten 7 Tage gefunden.",
       "quellen": [
         "https://www.morningstar.com/news/globe-newswire/9894312/kanzhun-limited-announces-re-designation-of-director"
       ],
-      "datum": "2026-12-24",
+      "datum": "2026-12-25",
       "von": "News-Agenten"
     },
     "EFX.TO": {
