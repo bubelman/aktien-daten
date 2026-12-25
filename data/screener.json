@@ -1,26 +1,24 @@
 {
- "stand": "2026-12-24T01:58:15+00:00",
+ "stand": "2026-12-25T01:54:26+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2435,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ueber_grenze": 2431,
+   "ohne_wechselkurs": 0
   },
   "de": {
-   "gefunden": 2384,
-   "ueber_grenze": 811,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "gefunden": 2378,
+   "ueber_grenze": 807,
+   "ohne_wechselkurs": 0
   },
   "gb": {
    "gefunden": 3000,
-   "ueber_grenze": 34,
+   "ueber_grenze": 35,
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 986,
+   "gefunden": 980,
    "ueber_grenze": 138,
    "ohne_wechselkurs": 0
   },
@@ -31,36 +29,33 @@
   },
   "es": {
    "gefunden": 200,
-   "ueber_grenze": 74,
+   "ueber_grenze": 75,
    "ohne_wechselkurs": 0
   },
   "it": {
    "gefunden": 3000,
    "ueber_grenze": 83,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 605,
-   "ueber_grenze": 172,
+   "gefunden": 571,
+   "ueber_grenze": 170,
    "ohne_wechselkurs": 0
   },
   "se": {
-   "gefunden": 1183,
+   "gefunden": 1153,
    "ueber_grenze": 170,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ohne_wechselkurs": 0
   },
   "dk": {
-   "gefunden": 587,
+   "gefunden": 583,
    "ueber_grenze": 44,
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 554,
-   "ueber_grenze": 64,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "gefunden": 524,
+   "ueber_grenze": 63,
+   "ohne_wechselkurs": 0
   },
   "fi": {
    "gefunden": 202,
@@ -68,87 +63,50 @@
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 198,
+   "gefunden": 197,
    "ueber_grenze": 42,
    "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 889,
+   "ueber_grenze": 885,
    "ohne_wechselkurs": 0
   },
   "jp": {
    "gefunden": 3000,
    "ueber_grenze": 711,
-   "ohne_wechselkurs": 0,
-   "neu": 1
-  },
-  "ca": {
-   "gefunden": 1069,
-   "ueber_grenze": 261,
    "ohne_wechselkurs": 0
   },
-  "au": {
-   "gefunden": 1895,
-   "ueber_grenze": 200,
+  "ca": {
+   "gefunden": 1075,
+   "ueber_grenze": 265,
    "ohne_wechselkurs": 0,
    "neu": 1
+  },
+  "au": {
+   "gefunden": 1882,
+   "ueber_grenze": 198,
+   "ohne_wechselkurs": 0
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 560,
+   "ueber_grenze": 556,
    "ohne_wechselkurs": 1
   }
  },
  "neu": [
-  "AFYA",
-  "VOS.DE",
-  "JUVE.MI",
-  "SVEAF-B.ST",
-  "SNTIA.OL",
-  "6395.T",
-  "GNG.AX"
+  "CHEM.TO"
  ],
  "financedatabase": 93881,
  "zweitlistings_aussortiert": 1,
- "kandidaten_gesamt": 7,
+ "kandidaten_gesamt": 1,
  "beispiele": [
   [
-   "AFYA",
-   "Afya Limited",
-   1.0
-  ],
-  [
-   "VOS.DE",
-   "Vossloh AG",
-   1.0
-  ],
-  [
-   "JUVE.MI",
-   "Juventus Football Club S.p.A.",
-   1.0
-  ],
-  [
-   "SVEAF-B.ST",
-   "Sveafastigheter AB (publ)",
-   1.0
-  ],
-  [
-   "SNTIA.OL",
-   "Sentia ASA",
-   1.0
-  ],
-  [
-   "6395.T",
-   "Tadano Ltd.",
-   1.0
-  ],
-  [
-   "GNG.AX",
-   "GR Engineering Services Limited",
-   1.0
+   "CHEM.TO",
+   "Chemtrade Inc.",
+   1.2
   ]
  ],
- "vorher": 5220,
- "nachher": 5227
+ "vorher": 5227,
+ "nachher": 5228
 }
