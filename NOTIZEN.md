@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 25.12.2026 (Nachtschicht 21:41, Fr, ohne Agenten): Prüfung ok (Kurse 25.12. stündlich, 5228/5228 mit Kurs, Grunddaten 25.12. 4:04 UTC; bewertung.py Fehlercode 0, "pruefung" leer, 982 ausgefallen). kuerzel_verdacht 1: **RWC.AX gesperrt** (Übernahme durch Brookfield, Handel ausgesetzt ab 07.12., ASX-Meldung). Screener-Neue CHEM.TO hat Kurs (ohne Kursziel). Keine Zahlen von Levins Aktien bis SAP 28.01.
 - 25.12.2026 (Scout 11:48, Feiertag): keine neue Aktie (kaum Hochstufungen großer Banken 18.–24.12.; nur Weiss/Wall Street Zen/Erste, AVGO und SPCX schon da). Gemeldet: MRX, 1070.HK, APH (je über 30 Tage seit letzter Meldung), 3606.HK, CALX. Ausgelassen: 1585.HK, PAF.L, 1508.HK, 9618.HK, 2318.HK, 9201.T, 2883.HK, CPA (Sondereffekt-Muster). Hype-Liste: 10 Aktien (neu COIN, 0100.HK; ANT/NVDA/MU/AGLT erneuert; FTAI, GOOGL entfernt). Reddit-Zahlen von altindex; CNBC/Swingfolio nicht abrufbar.
 - 24.12.2026 (Nachtschicht 21:41, Do, ohne Agenten): Prüfung ok (Kurse 24.12. stündlich 4–20 UTC, 5227/5227 mit Kurs, Grunddaten 24.12. 3:53 UTC; bewertung.py Fehlercode 0, "pruefung" leer, 984 ausgefallen, kuerzel_verdacht 0). Screener-Neue AFYA, VOS.DE, JUVE.MI, SVEAF-B.ST, SNTIA.OL, 6395.T, GNG.AX haben Kurs (JUVE.MI ohne Gewinn, SVEAF-B.ST Wachstum unplausibel). A29: nur alle bleibt alt (siehe Auftrag). Keine Code-Änderung. Keine Zahlen von Levins Aktien bis SAP 28.01.
 - 24.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 17.–23.12. – CUBE, DG, INVH, ONB, PS, SCSC, SMG, GM, COHR, TKMS.DE, NDX1.DE, KBX.DE – alle schon in tickers.txt; TTRX nur von WBB, keine große Bank). Gemeldet: 1768.HK, 9911.HK, 1357.HK, BTE.TO, TPG. Ausgelassen: 1585.HK, PAF.L, 1508.HK, 9618.HK, 2318.HK, 2883.HK, 9201.T, JAZZ, CPA (Sondereffekt-Muster), SPM.MI (Fusion mit Subsea7). Hype-Liste: 10 Aktien (neu RBLX, CRWV, FTAI; ANT/NVDA/SPCX/GOOGL/MU/AGLT/ASTS erneuert; AMD, MSTR, SNDK entfernt). Reddit-Zahlen von altindex; ApeWisdom, Yahoo Trending, finanzen.net nicht abrufbar.
@@ -225,6 +226,7 @@ Aber datasets/meine wurde 24.12. 7:40 neu geschrieben (by „Claude (geplante Au
 (6,4 MB, Lesen/Hochladen), nach meine. Daten im Repo frisch (5227/5227 mit Kurs, Grunddaten 24.12.), bewertung.py Fehlercode 0, pruefung leer. An Levin gemeldet.
 **Stand 24.12. 21:41 (Nachtschicht): Ursache eingegrenzt.** Lauf 21:33 hat liste, meine, aenderungen geschrieben (24.12. 21:35), nur alle steht weiter auf 22.12. 21:34.
 Also scheitert nur alle.json (6,4 MB). Selbst nachholen weiter nicht möglich (read_asset gibt Text nur in den Kopf, keine Kopie im Repo). Dauerhafte Lösung = A21 Teil 2 (alle.json teilen) – braucht Levins Ja. Levin gemeldet.
+**Stand 25.12. 21:41 (Nachtschicht):** unverändert – datasets liste/meine/aenderungen 25.12. 7:36, alle weiter 22.12. 21:34. Wartet auf Levins Ja zu A21 Teil 2.
 
 ## Chef – Plan
 ### 23.12.2026 (Mi) – Plan für heute Nacht
