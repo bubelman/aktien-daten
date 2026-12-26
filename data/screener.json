@@ -1,15 +1,15 @@
 {
- "stand": "2026-12-25T01:54:26+00:00",
+ "stand": "2026-12-26T01:50:20+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2431,
+   "ueber_grenze": 2430,
    "ohne_wechselkurs": 0
   },
   "de": {
-   "gefunden": 2378,
-   "ueber_grenze": 807,
+   "gefunden": 2377,
+   "ueber_grenze": 808,
    "ohne_wechselkurs": 0
   },
   "gb": {
@@ -18,17 +18,17 @@
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 980,
+   "gefunden": 972,
    "ueber_grenze": 138,
    "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 369,
+   "gefunden": 368,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 200,
+   "gefunden": 198,
    "ueber_grenze": 75,
    "ohne_wechselkurs": 0
   },
@@ -38,32 +38,33 @@
    "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 571,
-   "ueber_grenze": 170,
+   "gefunden": 530,
+   "ueber_grenze": 164,
    "ohne_wechselkurs": 0
   },
   "se": {
-   "gefunden": 1153,
+   "gefunden": 1130,
    "ueber_grenze": 170,
    "ohne_wechselkurs": 0
   },
   "dk": {
-   "gefunden": 583,
+   "gefunden": 577,
    "ueber_grenze": 44,
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 524,
+   "gefunden": 503,
    "ueber_grenze": 63,
-   "ohne_wechselkurs": 0
+   "ohne_wechselkurs": 0,
+   "neu": 1
   },
   "fi": {
-   "gefunden": 202,
+   "gefunden": 201,
    "ueber_grenze": 41,
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 197,
+   "gefunden": 195,
    "ueber_grenze": 42,
    "ohne_wechselkurs": 0
   },
@@ -74,18 +75,17 @@
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 711,
+   "ueber_grenze": 710,
    "ohne_wechselkurs": 0
   },
   "ca": {
-   "gefunden": 1075,
+   "gefunden": 1066,
    "ueber_grenze": 265,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ohne_wechselkurs": 0
   },
   "au": {
-   "gefunden": 1882,
-   "ueber_grenze": 198,
+   "gefunden": 1853,
+   "ueber_grenze": 197,
    "ohne_wechselkurs": 0
   },
   "hk": {
@@ -95,16 +95,16 @@
   }
  },
  "neu": [
-  "CHEM.TO"
+  "BWE.OL"
  ],
- "financedatabase": 93881,
+ "financedatabase": 93879,
  "zweitlistings_aussortiert": 1,
  "kandidaten_gesamt": 1,
  "beispiele": [
   [
-   "CHEM.TO",
-   "Chemtrade Inc.",
-   1.2
+   "BWE.OL",
+   "BW Energy Limited",
+   1.3
   ]
  ],
  "vorher": 5227,
