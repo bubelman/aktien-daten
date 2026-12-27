@@ -1,17 +1,17 @@
-# Graph Report - aktien-daten  (2026-12-21)
+# Graph Report - aktien-daten  (2026-12-27)
 
 ## Corpus Check
-- 10 files · ~17,880 words
+- 10 files · ~18,005 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 191 nodes · 416 edges · 10 communities (9 shown, 1 thin omitted)
+- 191 nodes · 417 edges · 10 communities (9 shown, 1 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1016cd06`
+- Built from commit: `e1542ba7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -28,7 +28,7 @@
 - json
 
 ## God Nodes (most connected - your core abstractions)
-1. `main()` - 21 edges
+1. `main()` - 22 edges
 2. `bewerte()` - 19 edges
 3. `grunddaten()` - 13 edges
 4. `main()` - 11 edges
@@ -96,8 +96,8 @@ Nodes (20): datenstand_datum(), gruppe(), handel_vorbei(), kurs_vorher_bereinigt
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `main()` connect `main` to `rueckwirkend.py`, `bewertung.py`, `texte`, `fx_von`, `rueckblick_trend.py`, `json`?**
-  _High betweenness centrality (0.092) - this node is a cross-community bridge._
+- **Why does `main()` connect `main` to `rueckwirkend.py`, `universum.py`, `bewertung.py`, `texte`, `fx_von`, `rueckblick_trend.py`, `json`?**
+  _High betweenness centrality (0.097) - this node is a cross-community bridge._
 - **Should `fetch.py` be split into smaller, more focused modules?**
   _Cohesion score 0.1310344827586207 - nodes in this community are weakly interconnected._
 - **Why does `bewerte()` connect `bewertung.py` to `universum.py`, `main`, `texte`, `fx_von`?**
