@@ -1,35 +1,35 @@
 {
- "stand": "2026-12-26T01:50:20+00:00",
+ "stand": "2026-12-27T01:03:20+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2430,
+   "ueber_grenze": 2428,
    "ohne_wechselkurs": 0
   },
   "de": {
-   "gefunden": 2377,
-   "ueber_grenze": 808,
+   "gefunden": 2375,
+   "ueber_grenze": 807,
    "ohne_wechselkurs": 0
   },
   "gb": {
    "gefunden": 3000,
-   "ueber_grenze": 35,
+   "ueber_grenze": 34,
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 972,
+   "gefunden": 964,
    "ueber_grenze": 138,
    "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 368,
+   "gefunden": 362,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 198,
-   "ueber_grenze": 75,
+   "gefunden": 190,
+   "ueber_grenze": 74,
    "ohne_wechselkurs": 0
   },
   "it": {
@@ -38,25 +38,24 @@
    "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 530,
-   "ueber_grenze": 164,
+   "gefunden": 483,
+   "ueber_grenze": 161,
    "ohne_wechselkurs": 0
   },
   "se": {
-   "gefunden": 1130,
+   "gefunden": 1100,
    "ueber_grenze": 170,
    "ohne_wechselkurs": 0
   },
   "dk": {
-   "gefunden": 577,
+   "gefunden": 569,
    "ueber_grenze": 44,
    "ohne_wechselkurs": 0
   },
   "no": {
-   "gefunden": 503,
+   "gefunden": 460,
    "ueber_grenze": 63,
-   "ohne_wechselkurs": 0,
-   "neu": 1
+   "ohne_wechselkurs": 0
   },
   "fi": {
    "gefunden": 201,
@@ -64,49 +63,57 @@
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 195,
+   "gefunden": 194,
    "ueber_grenze": 42,
    "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 885,
+   "ueber_grenze": 886,
    "ohne_wechselkurs": 0
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 710,
+   "ueber_grenze": 711,
    "ohne_wechselkurs": 0
   },
   "ca": {
-   "gefunden": 1066,
+   "gefunden": 1058,
    "ueber_grenze": 265,
-   "ohne_wechselkurs": 0
+   "ohne_wechselkurs": 0,
+   "neu": 1
   },
   "au": {
-   "gefunden": 1853,
+   "gefunden": 1845,
    "ueber_grenze": 197,
    "ohne_wechselkurs": 0
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 556,
-   "ohne_wechselkurs": 1
+   "ueber_grenze": 557,
+   "ohne_wechselkurs": 1,
+   "neu": 1
   }
  },
  "neu": [
-  "BWE.OL"
+  "BEP.TO",
+  "1302.HK"
  ],
  "financedatabase": 93879,
  "zweitlistings_aussortiert": 1,
- "kandidaten_gesamt": 1,
+ "kandidaten_gesamt": 2,
  "beispiele": [
   [
-   "BWE.OL",
-   "BW Energy Limited",
-   1.3
+   "BEP.TO",
+   "Brookfield Renewable Partners Inc.",
+   21.7
+  ],
+  [
+   "1302.HK",
+   "LifeTech Scientific Corporation",
+   1.0
   ]
  ],
- "vorher": 5227,
- "nachher": 5228
+ "vorher": 5228,
+ "nachher": 5230
 }
