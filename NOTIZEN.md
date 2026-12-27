@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 27.12.2026 (Nachtschicht 21:41, So): Prüfung ok (Grunddaten 27.12. 3:12 UTC, 5230/5230 mit Kurs; Fehlercode 0, "pruefung" leer, 984 ausgefallen, kuerzel_verdacht 0). BEP.TO/1302.HK haben Daten, aber ausgefallen (unvollständig, keine falschen Kürzel). **A30 erledigt** (3ba5549 + Absicherung): „aufgenommen“ aus data/verlauf, wenn alt/alle.json fehlt. Test: liste/meine gleich, alle.json nur „aufgenommen“ anders; SAP/NVDA 30.10., 19 Aktien seit 21.12. Prüf-Agent: 1 Fund (Schnappschuss kein Dict → Absturz) behoben. alle.json 8,36 MB, 4245 Zeilen hochgeladen, datasets/alle v90 (27.12. 21:50). Damit auch **A29 erledigt**. Keine Zahlen von Levins Aktien bis SAP 28.01.
 - 27.12.2026 (Nachtschicht 3:41, So): Prüfung ok (So/Sa ohne Kurslauf, letzte Kurse 25.12. 21:20 UTC; Grunddaten 26.12. 4:09 UTC, 5228/5228 mit Kurs; bewertung.py Fehlercode 0, "pruefung" leer, 984 ausgefallen wie am Vorabend, kuerzel_verdacht 0). Screener-Neue BEP.TO und 1302.HK (27.12. 1:07) noch ohne Daten, da nach dem letzten Datenlauf aufgenommen – nächsten Lauf prüfen.
 - 26.12.2026 (Nachtschicht 21:41, Sa, ohne Agenten): Prüfung ok (Kurse 25.12. stündlich bis 21:20 UTC, Sa ohne Kurslauf; Grunddaten 26.12. 4:09 UTC, 5228/5228 mit Kurs; bewertung.py Fehlercode 0, "pruefung" leer, 984 ausgefallen, kuerzel_verdacht 0). Screener-Neue BWE.OL hat jetzt Daten (bewertet, ohne faire Mitte). A29 unverändert (alle weiter 22.12. 21:34). Keine Code-Änderung. Keine Zahlen von Levins Aktien bis SAP 28.01.
 - 26.12.2026 (Nachtschicht 3:41, Sa): Prüfung ok (Kurse 25.12. stündlich bis 21:20 UTC, 5227/5227 mit Kurs, Grunddaten 25.12. 4:04 UTC; bewertung.py Fehlercode 0, "pruefung" leer, 982 ausgefallen, kuerzel_verdacht 0). Screener-Neue BWE.OL (26.12. 1:54) noch ohne Daten, weil nach dem letzten Kurslauf aufgenommen – nächsten Lauf prüfen. A15: Trefferquote (Stand 25.12.) hochgeladen, datasets/trefferquote v22.
@@ -207,47 +208,9 @@ prüfen, ob Scout/News-Agenten „warum“ aus alle.json brauchen (lokal neu/all
 **Stand 07.12. 21:41: blockiert.** Datensätze lädt nur die Aufgabe „Meine Aktien aktualisieren“ hoch (3× je Börsentag, erlaubt: liste, aenderungen, meine, alle,
 trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja im Chat, dann deren Text ergänzen (wie A6) – vorher nichts an Seite/Code ändern.
 
-### A29 (23.12.2026, vom Chef): Dashboard-Daten am 23.12. nicht frisch – prüfen und nachholen (Lauf 21:41, ohne Agent)
-Fund (Chef 23.12. 20:27): datasets liste/meine/alle/aenderungen zuletzt 22.12. 21:34 (by „Claude (geplante Aufgabe)“). „Meine Aktien aktualisieren“
-(trig_01CkcqBfDNXG1orD3A9WFXB8) wurde am 23.12. um 7:33 und 13:33 gestartet (last_fired_at 12:33 UTC), hat aber kein last_run und nichts geschrieben.
-Daten selbst sind frisch (aktien.json 23.12. 19:27 UTC, 5221/5221 mit Kurs, Grunddaten 23.12. 4:24 UTC).
-Schritte:
-1. list_triggers: last_run von „Meine Aktien aktualisieren“ ansehen (läuft der Lauf 21:33 durch? Status, Dauer, failure_reason).
-2. db_list datasets (Slug 4981b707-d968-4a41-9f83-1c0f1b0092e2): ist updated.at von meine/alle nach dem Lauf 21:33 von heute? Dann nur Ursache notieren, fertig.
-3. Sonst Schritte 1–4 der Aufgabe „Meine Aktien aktualisieren“ selbst ausführen (wie der Aufpasser bei veralteten Daten: alt/ inkl. alt/alle.json aus den
-   aktuellen Datensätzen, bewertung.py, 4 Dateien hochladen, datasets mit if_version umstellen, runs prüfen). Keine Datei leer hochladen.
-4. Test: datasets meine/alle updated.at von heute, Zahl der Zeilen in alle wie neu/alle.json, Seite zeigt Stand 23.12.
-5. Ins Protokoll: Ursache (falls sichtbar) und was gemacht wurde. Wiederholt sich der Ausfall am 24.12. (7:33): im Bericht an Levin melden.
-Erfolg: Dashboard zeigt Daten vom 23.12.; Ursache notiert.
-**Stand 23.12. 21:41 (Nachtschicht): nicht nachgeholt.** list_triggers: „Meine Aktien aktualisieren“ last_fired_at 23.12. 20:33 UTC (= 21:33), aber weiter
-gar kein last_run (andere Aufgaben haben einen); datasets meine/alle/liste/aenderungen um 21:45 immer noch 22.12. 21:34. Der Start löst also aus, es entsteht aber kein Lauf.
-Ursache von hier nicht sichtbar (Aufgabe zuletzt geändert 18.11.). Selbst nachholen geht nicht sauber: Die heutigen Artifact-Tools können eine Datei (_blob) nicht auf die
-Platte laden, read_asset gibt nur Text in den Kopf – alle.json ist 6,4 MB. Ohne alt/alle.json gehen alle „aufgenommen“-Daten (NEU) für immer verloren, ohne alt/aenderungen
-der Verlauf. Darum nichts hochgeladen. Levin gefragt, die Aufgabe einmal von Hand zu starten. Am 24.12. 7:33 erneut prüfen (Aufpasser/Nachtschicht).
-**Stand 24.12. 9:13 (vom Aufpasser): Ausfall wiederholt sich, nur teilweise.** „Meine Aktien aktualisieren“ wieder ohne last_run (last_fired_at 24.12. 6:33 UTC).
-Aber datasets/meine wurde 24.12. 7:40 neu geschrieben (by „Claude (geplante Aufgabe)“); liste, alle, aenderungen weiter 22.12. 21:34. Vermutlich scheitert der Lauf an alle.json
-(6,4 MB, Lesen/Hochladen), nach meine. Daten im Repo frisch (5227/5227 mit Kurs, Grunddaten 24.12.), bewertung.py Fehlercode 0, pruefung leer. An Levin gemeldet.
-**Stand 24.12. 21:41 (Nachtschicht): Ursache eingegrenzt.** Lauf 21:33 hat liste, meine, aenderungen geschrieben (24.12. 21:35), nur alle steht weiter auf 22.12. 21:34.
-Also scheitert nur alle.json (6,4 MB). Selbst nachholen weiter nicht möglich (read_asset gibt Text nur in den Kopf, keine Kopie im Repo). Dauerhafte Lösung = A21 Teil 2 (alle.json teilen) – braucht Levins Ja. Levin gemeldet.
-**Stand 25.12. 21:41 (Nachtschicht):** unverändert – datasets liste/meine/aenderungen 25.12. 7:36, alle weiter 22.12. 21:34. Wartet auf Levins Ja zu A21 Teil 2.
-
-### A30 (27.12.2026, vom Chef): „Alle Aktien“ wieder frisch – aufgenommen-Datum aus data/verlauf statt aus alt/alle.json (Lauf 21:41, 1 Code-Agent + Prüf-Agent)
-Fund (Chef 27.12.): datasets/alle steht seit 22.12. 21:34 (5 Tage). Ursache jetzt sichtbar: list_assets zeigt die alte alle.json (Blob 4dc6baba…, 8,36 MB)
-als **readable: false** – sie lässt sich gar nicht mehr lesen. Ältere alle.json (bis ~2,2 MB) waren lesbar. Ohne alt/alle.json fehlt bewertung.py das Feld
-„aufgenommen“ (NEU-Markierung), darum lädt niemand alle hoch. neu/alle.json ist heute 8,2 MB (4245 bewertet) und wächst weiter. Hochladen selbst ging am 22.12. (8,36 MB).
-Ziel: bewertung.py braucht alt/alle.json nicht mehr; das Dashboard zeigt wieder frische „Alle Aktien“. Keine Regeländerung (Punkte, faire Spanne, Top-Bedingungen bleiben).
-Schritte:
-1. bewertung.py: Fehlt alt/alle.json (oder ist sie leer), „aufgenommen“ je Aktie aus data/verlauf nehmen = Datum des frühesten Schnappschusses, in dem das Kürzel
-   steht; steht es in keinem, heute. Ist alt/alle.json da, gilt sie wie bisher zuerst. Ordner per Option (z. B. --verlauf data/verlauf, Standard data/verlauf neben --yahoo).
-2. Test: heutige Daten mit und ohne alt/alle.json → Punkte, Feinwert, faire Spanne, Abstand, top_bedingungen gleich; meine.json und liste.json gleich;
-   „aufgenommen“: Kürzel aus den Screener-/Scout-Commits der letzten 7 Tage (z. B. BWE.OL, CHEM.TO) haben ein Datum der letzten 7 Tage, alte Aktien (z. B. SAP) ein
-   Datum vor dem 15.12. Fehlercode 0, "pruefung" leer. Prüf-Agent liest den Diff.
-3. Danach einmal selbst hochladen: neu/alle.json mit upload_asset (Slug 4981b707-d968-4a41-9f83-1c0f1b0092e2), db_get datasets/alle (version), db_write update mit
-   ifVersion: source.url = neue /_blob/-URL, updated = {at, by: "Claude (Nachtschicht)"}. Nichts leer hochladen. data/users/me „runs“ prüfen. Alten Blob liegen lassen.
-4. Bis Levin den Text von „Meine Aktien aktualisieren“ anpasst (siehe A6/A21, Chef-Frage 27.12.): jeder Lauf 21:41 prüft datasets/alle updated.at; älter als 24 h
-   an einem Börsentag → Schritt 3 wiederholen (ohne Agent, wenige Minuten).
-5. Protokoll: Größe alle.json, Zahl der Zeilen, Ergebnis Test; A29 dann als erledigt ins Protokoll.
-Erfolg: datasets/alle updated.at von heute, Zeilen = 4245 ± neue, „Alle Aktien“ zeigt Stand 28.12.; NEU-Markierung bei den Aktien der letzten 7 Tage.
+### A30 (Rest, 27.12.2026, vom Chef): datasets/alle frisch halten, bis Levin „Meine Aktien aktualisieren“ anpasst
+Teil 1–3 erledigt 27.12. (3ba5549). Jeder Lauf 21:41: updated.at von datasets/alle älter als 24 h an einem Börsentag → bewertung.py mit leerem --alt
+(aufgenommen kommt jetzt aus data/verlauf), neu/alle.json mit upload_asset hochladen, datasets/alle (ifVersion) source.url + updated setzen. Nichts leer hochladen.
 
 ## Chef – Plan
 ### 27.12.2026 (So) – Plan für 1–2 Wochen

@@ -1141,11 +1141,13 @@ def main():
             for fn in sorted(f for f in os.listdir(vordner) if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f)):
                 if fn[:10] > heute_s:
                     continue
-                snap = lade(os.path.join(vordner, fn), {}) or {}
-                for t in (snap.get("aktien") or {}):
+                snap = lade(os.path.join(vordner, fn), {})
+                akt = snap.get("aktien") if isinstance(snap, dict) else None
+                for t in (akt if isinstance(akt, dict) else {}):
                     alt_auf.setdefault(t, fn[:10])
         if alt_auf:
             alt_alle = []  # Schnappschüsse da: neue Aktien bekommen heute
+        # ohne alt/alle.json und ohne Schnappschüsse bleibt "aufgenommen" leer (sonst wären alle Aktien NEU)
     alle = []
     for z in zeilen:
         z["top_bedingungen"] = bool(z["abstand_pct"] > 15 and z["trend"] in ("steigend", "seitwärts") and z["ticker"] not in ZYKLIKER)
