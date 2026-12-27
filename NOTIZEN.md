@@ -231,15 +231,35 @@ Aber datasets/meine wurde 24.12. 7:40 neu geschrieben (by „Claude (geplante Au
 Also scheitert nur alle.json (6,4 MB). Selbst nachholen weiter nicht möglich (read_asset gibt Text nur in den Kopf, keine Kopie im Repo). Dauerhafte Lösung = A21 Teil 2 (alle.json teilen) – braucht Levins Ja. Levin gemeldet.
 **Stand 25.12. 21:41 (Nachtschicht):** unverändert – datasets liste/meine/aenderungen 25.12. 7:36, alle weiter 22.12. 21:34. Wartet auf Levins Ja zu A21 Teil 2.
 
+### A30 (27.12.2026, vom Chef): „Alle Aktien“ wieder frisch – aufgenommen-Datum aus data/verlauf statt aus alt/alle.json (Lauf 21:41, 1 Code-Agent + Prüf-Agent)
+Fund (Chef 27.12.): datasets/alle steht seit 22.12. 21:34 (5 Tage). Ursache jetzt sichtbar: list_assets zeigt die alte alle.json (Blob 4dc6baba…, 8,36 MB)
+als **readable: false** – sie lässt sich gar nicht mehr lesen. Ältere alle.json (bis ~2,2 MB) waren lesbar. Ohne alt/alle.json fehlt bewertung.py das Feld
+„aufgenommen“ (NEU-Markierung), darum lädt niemand alle hoch. neu/alle.json ist heute 8,2 MB (4245 bewertet) und wächst weiter. Hochladen selbst ging am 22.12. (8,36 MB).
+Ziel: bewertung.py braucht alt/alle.json nicht mehr; das Dashboard zeigt wieder frische „Alle Aktien“. Keine Regeländerung (Punkte, faire Spanne, Top-Bedingungen bleiben).
+Schritte:
+1. bewertung.py: Fehlt alt/alle.json (oder ist sie leer), „aufgenommen“ je Aktie aus data/verlauf nehmen = Datum des frühesten Schnappschusses, in dem das Kürzel
+   steht; steht es in keinem, heute. Ist alt/alle.json da, gilt sie wie bisher zuerst. Ordner per Option (z. B. --verlauf data/verlauf, Standard data/verlauf neben --yahoo).
+2. Test: heutige Daten mit und ohne alt/alle.json → Punkte, Feinwert, faire Spanne, Abstand, top_bedingungen gleich; meine.json und liste.json gleich;
+   „aufgenommen“: Kürzel aus den Screener-/Scout-Commits der letzten 7 Tage (z. B. BWE.OL, CHEM.TO) haben ein Datum der letzten 7 Tage, alte Aktien (z. B. SAP) ein
+   Datum vor dem 15.12. Fehlercode 0, "pruefung" leer. Prüf-Agent liest den Diff.
+3. Danach einmal selbst hochladen: neu/alle.json mit upload_asset (Slug 4981b707-d968-4a41-9f83-1c0f1b0092e2), db_get datasets/alle (version), db_write update mit
+   ifVersion: source.url = neue /_blob/-URL, updated = {at, by: "Claude (Nachtschicht)"}. Nichts leer hochladen. data/users/me „runs“ prüfen. Alten Blob liegen lassen.
+4. Bis Levin den Text von „Meine Aktien aktualisieren“ anpasst (siehe A6/A21, Chef-Frage 27.12.): jeder Lauf 21:41 prüft datasets/alle updated.at; älter als 24 h
+   an einem Börsentag → Schritt 3 wiederholen (ohne Agent, wenige Minuten).
+5. Protokoll: Größe alle.json, Zahl der Zeilen, Ergebnis Test; A29 dann als erledigt ins Protokoll.
+Erfolg: datasets/alle updated.at von heute, Zeilen = 4245 ± neue, „Alle Aktien“ zeigt Stand 28.12.; NEU-Markierung bei den Aktien der letzten 7 Tage.
+
 ## Chef – Plan
-### 23.12.2026 (Mi) – Plan für heute Nacht
-Lage: 5221 Aktien (alle mit Kurs, 23.12. 19:27 UTC), Grunddaten 23.12.; Nachtschicht, Scout, News, Aufpasser zuletzt SUCCEEDED; A27/A28 erledigt.
-Problem: Dashboard-Datensätze seit 22.12. 21:34 nicht erneuert, „Meine Aktien aktualisieren“ ohne last_run (7:33 und 13:33).
-1. A29 Dashboard-Ausfall prüfen und nachholen (Lauf 21:41).
-2. Laufend: A15 (3:41), Gegenprüfung reihum IFX.DE. Sonst nichts Neues (Feiertage, keine Zahlen von Levins Aktien bis SAP 28.01.).
-Trefferquote (Stand 22.12., Woche ab 15.12.): 7–10 Punkte +2,5 %, alle +3,3 %; Top ja = nein (+3,3 %). Wenige Wochen sagen wenig.
-Stand Chef-Aufträge: A23–A28 erledigt (A25 Fehlalarm); A29 offen; A21 Teil 2 und A6 blockiert (Levin). Zweig zykliker-und-mitte am So 27.12. wieder vorlegen (A28 stützt ihn nur schwach).
-### Frühere Pläne kurz: 20.12. A27, A28 erledigt, an Levin gefragt: A6 + A21 Teil 2 (ohne Antwort); 16.12. A26 erledigt; 13.12. A23, A24 erledigt, Fragen an Levin (A21 Teil 2, Zweig) ohne Antwort; 09.12. keine Aufträge; 06.12. A21 Teil 1, A22 erledigt; 22.11.–02.12. A7, A11–A20 erledigt.
+### 27.12.2026 (So) – Plan für 1–2 Wochen
+Lage: 5230 Aktien im Programm, 4245 bewertet, 984 ausgefallen; neu in 7 Tagen 28 (Screener), gesperrt 2 (IRDM, RWC.AX). Alle Aufgaben SUCCEEDED,
+nur „Meine Aktien aktualisieren“ ohne last_run. Problem der Woche: datasets/alle seit 22.12. alt (Ursache: alte alle.json 8,36 MB nicht mehr lesbar).
+1. A30: alle.json-Abhängigkeit lösen, „Alle Aktien“ wieder frisch (Lauf 21:41 heute). Erfolg: datasets/alle von heute.
+2. Laufend: A15 Trefferquote (3:41), Gegenprüfung reihum IFX.DE. Jahreswechsel: Feiertage 31.12./01.01. stehen unter „Abläufe“.
+3. Vor SAP-Zahlen 28.01.: nichts Neues nötig, Zahlen-Check läuft über config/zahlencheck.
+Levin gefragt: (a) Text „Meine Aktien aktualisieren“ anpassen (A6 + alle ohne alt/alle.json + A21 Teil 2), (b) Zweig zykliker-und-mitte übernehmen.
+Trefferquote (Stand 25.12.): 1 Monat seit 25.11.: 7–10 Punkte +9,0 % (61 Aktien), 5–6 +5,1 %, 3–4 +4,6 %, unter 3 +3,3 %, alle +4,2 %; Top ja +2,5 % / nein +4,7 %. 1 Woche: alle +1,3 %. Wenige Wochen sagen wenig.
+Stand Chef-Aufträge: A23–A28 erledigt; A29 → A30; A21 Teil 2, A6 warten auf Levin.
+### Frühere Pläne kurz: 23.12. A29 (Dashboard-Ausfall, eingegrenzt); 20.12. A27, A28 erledigt, Levin gefragt A6 + A21 Teil 2 (ohne Antwort); 16.12. A26 erledigt; 13.12. A23, A24 erledigt; 09.12. keine Aufträge; 06.12. A21 Teil 1, A22 erledigt; 22.11.–02.12. A7, A11–A20 erledigt.
 
 ## Bekannte Grenzen und offene Ideen
 - Yahoo-Schätzungen sind oft „bereinigt“ (ohne Sonderkosten); andere Quellen nennen niedrigere Gewinne
