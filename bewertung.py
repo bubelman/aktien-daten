@@ -732,6 +732,8 @@ def main():
     ap.add_argument("--keine-trades", action="store_true")
     ap.add_argument("--meine", help="Datei mit Levins eigenen Aktien (ein Kürzel pro Zeile)")
     ap.add_argument("--ohne-depots", action="store_true", help="Musterdepots gestoppt: nicht rechnen, nicht schreiben")
+    ap.add_argument("--verlauf", help="Ordner mit den Tages-Schnappschüssen (Standard: verlauf neben der Yahoo-Datei); "
+                    "daraus kommt „aufgenommen“, wenn alt/alle.json fehlt")
     ap.add_argument("--news", help="Nachrichten der News-Agenten (Standard: news.json neben der Yahoo-Datei)")
     a = ap.parse_args()
 
@@ -1126,9 +1128,24 @@ def main():
 
     os.makedirs(a.neu, exist_ok=True)
     # Alle bewerteten Aktien (Dashboard-Reiter „Alle Aktien“ und Aktien-Scout). "aufgenommen" = Tag, an dem die
-    # Aktie zum ersten Mal bewertet wurde (aus alt/alle.json übernommen; fehlt die Datei, bleibt es leer).
+    # Aktie zum ersten Mal bewertet wurde (aus alt/alle.json übernommen). A30: Fehlt alt/alle.json oder ist sie leer
+    # (die große Datei ist im Dashboard nicht mehr lesbar), kommt es aus data/verlauf = Datum des frühesten
+    # Schnappschusses mit dem Kürzel; Aktien in keinem Schnappschuss bekommen heute.
     alt_alle = lade(os.path.join(a.alt, "alle.json"), None)
-    alt_auf = {r["ticker"]: r.get("aufgenommen") for r in (alt_alle or [])}
+    if alt_alle:
+        alt_auf = {r["ticker"]: r.get("aufgenommen") for r in alt_alle}
+    else:
+        alt_auf = {}
+        vordner = a.verlauf or os.path.join(os.path.dirname(os.path.abspath(a.yahoo)), "verlauf")
+        if os.path.isdir(vordner):
+            for fn in sorted(f for f in os.listdir(vordner) if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f)):
+                if fn[:10] > heute_s:
+                    continue
+                snap = lade(os.path.join(vordner, fn), {}) or {}
+                for t in (snap.get("aktien") or {}):
+                    alt_auf.setdefault(t, fn[:10])
+        if alt_auf:
+            alt_alle = []  # Schnappschüsse da: neue Aktien bekommen heute
     alle = []
     for z in zeilen:
         z["top_bedingungen"] = bool(z["abstand_pct"] > 15 and z["trend"] in ("steigend", "seitwärts") and z["ticker"] not in ZYKLIKER)
