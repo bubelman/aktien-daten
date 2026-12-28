@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T06:54:34+01:00",
+ "stand": "2026-12-28T20:58:00+01:00",
  "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
  "aktien": {
   "NVDA": {
@@ -176,20 +176,23 @@
   },
   "TRE.MC": {
    "urteil": "neutral",
-   "kurz": "Rückkehr in den Ibex 35",
-   "grund": "Am 21.12.2026 kehrte Técnicas Reunidas in den Ibex 35 zurück. Neue Aufträge oder Zahlen gab es nicht.",
+   "kurz": "Ausschüsse im Verwaltungsrat neu besetzt",
+   "grund": "Am 23.12.2026 meldete Técnicas Reunidas der CNMV neue Vorsitze in Ausschüssen des Verwaltungsrats. Zuvor kehrte die Aktie in den Ibex 35 zurück.",
    "quellen": [
+    "https://www.democrata.es/en/economy/tecnicas-reunidas-renews-three-directors-and-reorganizes-the-chairs-of-its-committees/",
     "https://www.democrata.es/en/economy/tecnicas-reunidas-rises-3-56-on-its-return-to-the-ibex-35-and-hits-six-month-highs/"
    ],
-   "datum": "2026-12-25",
+   "datum": "2026-12-28",
    "von": "News-Agenten"
   },
   "4443.T": {
    "urteil": "neutral",
    "kurz": "Keine wichtigen neuen Meldungen",
-   "grund": "Zwischen dem 18. und 25.12.2026 wurden keine wichtigen Meldungen zu Sansan gefunden.",
-   "quellen": [],
-   "datum": "2026-12-25",
+   "grund": "In den letzten 7 Tagen (bis 28.12.2026) wurden keine wichtigen Nachrichten zu Sansan gefunden.",
+   "quellen": [
+    "https://be.marketscreener.com/koers/aandeel/SANSAN-INC-64309732/agenda/"
+   ],
+   "datum": "2026-12-28",
    "von": "News-Agenten"
   },
   "SAGA.L": {
@@ -288,6 +291,17 @@
    "grund": "Vom 21. bis 28.12.2026 gab es keine wichtige Meldung. Der Ausblick wurde zuletzt mit den Q3-Zahlen am 05.11.2026 angehoben.",
    "quellen": [
     "https://www.londonstockexchange.com/en/news/article/HTWS/q3-2026-results/191a-4e-0e-bd-12-417098"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "MRX": {
+   "urteil": "neutral",
+   "kurz": "Kauf von Nova Futura in Brasilien",
+   "grund": "Marex kündigte am 21.12.2026 die Übernahme des brasilianischen Brokers Nova Futura an. Preis nicht genannt, Behörden müssen noch zustimmen.",
+   "quellen": [
+    "https://www.morningstar.com/news/globe-newswire/1001329245/marex-to-acquire-brazilian-execution-and-clearing-provider-nova-futura-expanding-south-america-presence",
+    "https://www.globenewswire.com/news-release/2026/12/21/3425032/0/en/marex-to-acquire-brazilian-execution-and-clearing-provider-nova-futura-expanding-south-america-presence.html"
    ],
    "datum": "2026-12-28",
    "von": "News-Agenten"
