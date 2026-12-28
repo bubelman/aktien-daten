@@ -61,3 +61,5 @@ BNT.TO 12.12.2026 Brookfield Wealth Solutions: Umbau mit Brookfield Corporation 
 OGN 16.12.2026 Organon: Übernahme durch Sun Pharma abgeschlossen (14 $ je Aktie bar), kein Kurs seit 10.12. (macaubusiness.com/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company/)
 IRDM 23.12.2026 Iridium: Übernahme durch Rocket Lab am 17.12.2026 abgeschlossen, kein Kurs seit 17.12. (satnews.com/2026/12/18/rocket-lab-closes-8-billion-acquisition-of-iridium-following-accelerated-fcc-approval/)
 RWC.AX 25.12.2026 Reliance Worldwide: Übernahme durch Brookfield (Scheme, 3,38 US$ je Aktie bar), Handel ausgesetzt ab 07.12., Abwicklung 18.12.; kein neuer Kurs seit 21.12. (announcements.asx.com.au/asxpdf/20261207/pdf/077k8cd41gcv5f.pdf)
+MKTX 28.12.2026 MarketAxess: Übernahme durch ICE abgeschlossen (167 $ je Aktie bar), Handel eingestellt, kein neuer Kurs seit 22.12. (pulse2.com/intercontinental-exchange-completes-marketaxess-acquisition-at-167-per-share-in-cash/)
+4722.T 28.12.2026 Future Corporation: TSE-Delisting 23.12.2026 nach Aktienzusammenlegung (Squeeze-out), kein Kurs seit 22.12. (jpx.co.jp/english/news/1023/20261130-11.html)

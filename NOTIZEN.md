@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 28.12.2026 (Nachtschicht 21:41, Mo): Prüfung ok (Grunddaten 28.12. 3:37 UTC, Kurse 28.12. stündlich bis 20:21 UTC, 5231/5231 mit Kurs; Fehlercode 0, "pruefung" leer, 988 ausgefallen). kuerzel_verdacht 2: **MKTX gesperrt** (Übernahme durch ICE abgeschlossen), **4722.T gesperrt** (TSE-Delisting 23.12.). BEP-UN.TO hat Daten (ausgefallen: Gewinn nicht positiv). A30: datasets/alle v93 schon von der Aufgabe selbst frisch (28.12. 21:35), nichts zu tun. Keine Zahlen von Levins Aktien bis SAP 28.01.
 - 28.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen 21.–27.12. – HIG, DG, CUBE, INVH, TREX, AVGO, SPCX – alle schon in tickers.txt; Favoritenlisten JPMorgan/Goldman vom 13./17.12. älter als 7 Tage, Namen ohnehin da). Gemeldet: TRE.MC, BDT.TO, WAF.AX, GCT, TAL (je über 30 Tage seit letzter Meldung). Ausgelassen: DNO.OL, PAF.L, 1508.HK, 9618.HK, 2318.HK, 9201.T, 2883.HK, CPA (Sondereffekt-Muster), SPM.MI (Fusion). Hype-Liste: 10 Aktien (neu MP, USAR; ANT/NVDA/AGLT/MU/SPCX/MSTR/GOOGL erneuert; COIN, ASTS, RBLX, CRWV entfernt). Reddit-Zahlen von altindex, WSB von marketgrep.
 - 28.12.2026 (Nachtschicht 3:41, Mo): Prüfung ok (Grunddaten 27.12. 3:12 UTC, 5230/5230 mit Kurs; Grunddaten-Lauf 28.12. läuft seit 1:48 UTC; Wochenende ohne Kurslauf; Fehlercode 0, "pruefung" leer, 985 ausgefallen, kuerzel_verdacht 0). Screener-Neu BEP-UN.TO (28.12. 1:48) noch ohne Daten – nächsten Lauf prüfen. Trefferquote (Stand 25.12.) schon hochgeladen.
 - 27.12.2026 (Nachtschicht 21:41, So): Prüfung ok (Grunddaten 27.12. 3:12 UTC, 5230/5230 mit Kurs; Fehlercode 0, "pruefung" leer, 984 ausgefallen, kuerzel_verdacht 0). BEP.TO/1302.HK haben Daten, aber ausgefallen (unvollständig, keine falschen Kürzel). **A30 erledigt** (3ba5549 + Absicherung): „aufgenommen“ aus data/verlauf, wenn alt/alle.json fehlt. Test: liste/meine gleich, alle.json nur „aufgenommen“ anders; SAP/NVDA 30.10., 19 Aktien seit 21.12. Prüf-Agent: 1 Fund (Schnappschuss kein Dict → Absturz) behoben. alle.json 8,36 MB, 4245 Zeilen hochgeladen, datasets/alle v90 (27.12. 21:50). Damit auch **A29 erledigt**. Keine Zahlen von Levins Aktien bis SAP 28.01.
@@ -213,6 +214,7 @@ trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja 
 ### A30 (Rest, 27.12.2026, vom Chef): datasets/alle frisch halten, bis Levin „Meine Aktien aktualisieren“ anpasst
 Teil 1–3 erledigt 27.12. (3ba5549). Jeder Lauf 21:41: updated.at von datasets/alle älter als 24 h an einem Börsentag → bewertung.py mit leerem --alt
 (aufgenommen kommt jetzt aus data/verlauf), neu/alle.json mit upload_asset hochladen, datasets/alle (ifVersion) source.url + updated setzen. Nichts leer hochladen.
+**Stand 28.12.:** „Meine Aktien aktualisieren“ schreibt datasets/alle wieder selbst (v93, 28.12. 21:35). Prüfung bleibt; nach einer Woche ohne Eingriff löschen.
 
 ## Chef – Plan
 ### 27.12.2026 (So) – Plan für 1–2 Wochen
