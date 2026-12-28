@@ -1,14 +1,14 @@
 {
- "stand": "2026-12-27T01:03:20+00:00",
+ "stand": "2026-12-28T01:44:04+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2428,
+   "ueber_grenze": 2430,
    "ohne_wechselkurs": 0
   },
   "de": {
-   "gefunden": 2375,
+   "gefunden": 2379,
    "ueber_grenze": 807,
    "ohne_wechselkurs": 0
   },
@@ -23,7 +23,7 @@
    "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 362,
+   "gefunden": 364,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
@@ -48,7 +48,7 @@
    "ohne_wechselkurs": 0
   },
   "dk": {
-   "gefunden": 569,
+   "gefunden": 571,
    "ueber_grenze": 44,
    "ohne_wechselkurs": 0
   },
@@ -58,7 +58,7 @@
    "ohne_wechselkurs": 0
   },
   "fi": {
-   "gefunden": 201,
+   "gefunden": 202,
    "ueber_grenze": 41,
    "ohne_wechselkurs": 0
   },
@@ -74,7 +74,7 @@
   },
   "jp": {
    "gefunden": 3000,
-   "ueber_grenze": 711,
+   "ueber_grenze": 710,
    "ohne_wechselkurs": 0
   },
   "ca": {
@@ -90,30 +90,23 @@
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 557,
-   "ohne_wechselkurs": 1,
-   "neu": 1
+   "ueber_grenze": 555,
+   "ohne_wechselkurs": 1
   }
  },
  "neu": [
-  "BEP.TO",
-  "1302.HK"
+  "BEP-UN.TO"
  ],
- "financedatabase": 93879,
+ "financedatabase": 93506,
  "zweitlistings_aussortiert": 1,
- "kandidaten_gesamt": 2,
+ "kandidaten_gesamt": 1,
  "beispiele": [
   [
-   "BEP.TO",
-   "Brookfield Renewable Partners Inc.",
-   21.7
-  ],
-  [
-   "1302.HK",
-   "LifeTech Scientific Corporation",
-   1.0
+   "BEP-UN.TO",
+   "Brookfield Renewable Partners L.P.",
+   23.0
   ]
  ],
- "vorher": 5228,
- "nachher": 5230
+ "vorher": 5230,
+ "nachher": 5231
 }
