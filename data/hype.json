@@ -1,105 +1,104 @@
 {
-  "stand": "2026-12-25T11:48:00+01:00",
-  "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
-  "aktien": {
-    "ANT": {
-      "grund": "Auf Reddit am meisten erwähnt (1.223 in 24 Std.); am 24.12. bei CNBC unter den großen Bewegern vor Börsenbeginn.",
-      "quellen": [
-        "https://altindex.com/reddit-stocks",
-        "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
-      ],
-      "datum": "2026-12-25",
-      "staerke": 3,
-      "von": "Aktien-Scout"
-    },
-    "NVDA": {
-      "grund": "Auf Reddit 405 Erwähnungen in 24 Std. (+54 %); +0,7 % am 24.12., obwohl andere Chipwerte fielen.",
-      "quellen": [
-        "https://altindex.com/reddit-stocks",
-        "https://pro.thestreet.com/stock-market-today/2026-12-24"
-      ],
-      "datum": "2026-12-25",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "SPCX": {
-      "grund": "Auf Reddit 434 Erwähnungen in 24 Std.; Starship-Testflug nach Abbruch neu geplant.",
-      "quellen": [
-        "https://altindex.com/reddit-stocks",
-        "https://www.benzinga.com/node/64363914"
-      ],
-      "datum": "2026-12-24",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "MU": {
-      "grund": "Auf Reddit 140 Erwähnungen in 24 Std. (+23 %); am 24.12. über 1 % im Minus nach Nachricht zum Chip-Export-Gesetz.",
-      "quellen": [
-        "https://altindex.com/reddit-stocks",
-        "https://pro.thestreet.com/stock-market-today/2026-12-24"
-      ],
-      "datum": "2026-12-25",
-      "staerke": 1,
-      "von": "Aktien-Scout"
-    },
-    "AGLT": {
-      "grund": "+231 % in einem Monat; +19,9 % am 22.12., nachdem Morgan Stanley sie in die Liste der 100 wichtigsten Humanoid-Roboter-Firmen nahm.",
-      "quellen": [
-        "https://journalarta.com/en/2026/12/23/agility-robotics-surges-after-morgan-stanley-humanoid-robot-listing/",
-        "https://unusualwhales.com/news/agility-robotics-stock-new-52-week-high-2026-12-23"
-      ],
-      "datum": "2026-12-25",
-      "staerke": 3,
-      "von": "Aktien-Scout"
-    },
-    "ASTS": {
-      "grund": "+16,8 % am 21.12., weil AT&T, T-Mobile und Verizon sie als Satelliten-Partner wählten; −5,2 % am 23.12.",
-      "quellen": [
-        "https://www.benzinga.com/node/64363914",
-        "https://itssjtrades.substack.com/p/closing-brief-12232026"
-      ],
-      "datum": "2026-12-24",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "RBLX": {
-      "grund": "+49 % in einem Monat; +8,7 % am 21.12. nach höherem Kursziel von Oppenheimer.",
-      "quellen": [
-        "https://www.benzinga.com/node/64363914",
-        "https://hdfcsky.com/news/sp-500-gains-0-66percent-dow-jones-gains-0-45percent-as-ai-trade-revival-drives-fourth-straight-session-of-us-market-gains"
-      ],
-      "datum": "2026-12-24",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "CRWV": {
-      "grund": "+6,6 % am 23.12., nachdem Brad Gerstner (Altimeter) Käufe nannte; +15 % in einem Monat.",
-      "quellen": [
-        "https://itssjtrades.substack.com/p/closing-brief-12232026"
-      ],
-      "datum": "2026-12-24",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "COIN": {
-      "grund": "+3,6 % am 24.12., weil Bitcoin zeitweise über 50.000 $ stieg; bei CNBC unter den großen Bewegern.",
-      "quellen": [
-        "https://pro.thestreet.com/stock-market-today/2026-12-24",
-        "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
-      ],
-      "datum": "2026-12-25",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    },
-    "0100.HK": {
-      "grund": "MiniMax: +196 % in einem Monat; +19 % am 03.12. nach Berichten über das neue KI-Modell M4.",
-      "quellen": [
-        "https://www.thestandard.com.hk/finance/article/350367/MiniMax-surges-19-on-new-model-buzz-Hong-Kong-stocks-slip",
-        "https://fourweekmba.com/ai-minimax-stock-jumps-up-to-48-after-m4-launch-z-ai-up-20/"
-      ],
-      "datum": "2026-12-25",
-      "staerke": 2,
-      "von": "Aktien-Scout"
-    }
+ "stand": "2026-12-28T11:48:00+01:00",
+ "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
+ "aktien": {
+  "ANT": {
+   "grund": "Auf Reddit am meisten erwähnt (553 in 24 Std., +26 %); +10,9 % nach erneuter Top-Wahl von Jefferies (Bericht 24.12.).",
+   "quellen": [
+    "https://altindex.com/reddit-stocks",
+    "https://journalarta.com/en/2026/12/24/anthropic-jumps-10-9-after-jefferies-renews-top-pick-call/"
+   ],
+   "datum": "2026-12-28",
+   "staerke": 3,
+   "von": "Aktien-Scout"
+  },
+  "NVDA": {
+   "grund": "Auf Reddit 433 Erwähnungen in 24 Std. (+114 %); am 25.12. die meistgenannte Aktie auf r/wallstreetbets (26).",
+   "quellen": [
+    "https://altindex.com/reddit-stocks",
+    "https://www.marketgrep.com/archive/2026-12-26"
+   ],
+   "datum": "2026-12-28",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "AGLT": {
+   "grund": "+231 % in einem Monat, +32 % in der Weihnachtswoche nach Aufnahme in Morgan Stanleys Liste der 100 wichtigsten Humanoid-Roboter-Firmen.",
+   "quellen": [
+    "https://swingfolio.com/daily/us/2026-12-26/weekend",
+    "https://journalarta.com/en/2026/12/23/agility-robotics-surges-after-morgan-stanley-humanoid-robot-listing/"
+   ],
+   "datum": "2026-12-28",
+   "staerke": 3,
+   "von": "Aktien-Scout"
+  },
+  "MP": {
+   "grund": "+18 % in der Weihnachtswoche, weil China laut Reuters neue Exportgrenzen für Seltene Erden prüft.",
+   "quellen": [
+    "https://swingfolio.com/daily/us/2026-12-26/weekend",
+    "https://gvwire.com/2026/12/23/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/"
+   ],
+   "datum": "2026-12-28",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "USAR": {
+   "grund": "+20 % in der Weihnachtswoche nach dem Reuters-Bericht über mögliche chinesische Exportgrenzen für Seltene Erden.",
+   "quellen": [
+    "https://swingfolio.com/daily/us/2026-12-26/weekend",
+    "https://gvwire.com/2026/12/23/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/"
+   ],
+   "datum": "2026-12-28",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "SPCX": {
+   "grund": "Auf Reddit 126 Erwähnungen in 24 Std. (+17 %); Erste Group stufte am 23.12. auf Kaufen hoch.",
+   "quellen": [
+    "https://altindex.com/reddit-stocks",
+    "https://www.everhint.com/analyst-ratings-december-23-2026-evening-update-last-24-hours-pacific-time/"
+   ],
+   "datum": "2026-12-28",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "MSTR": {
+   "grund": "+7,3 % am 24.12. mit dem Bitcoin-Anstieg; am 25.12. 14 Erwähnungen auf r/wallstreetbets.",
+   "quellen": [
+    "https://www.marketgrep.com/archive/2026-12-26"
+   ],
+   "datum": "2026-12-28",
+   "staerke": 1,
+   "von": "Aktien-Scout"
+  },
+  "MU": {
+   "grund": "+21 % in einem Monat; auf Reddit 72 Erwähnungen in 24 Std. (+64 %).",
+   "quellen": [
+    "https://altindex.com/reddit-stocks"
+   ],
+   "datum": "2026-12-28",
+   "staerke": 1,
+   "von": "Aktien-Scout"
+  },
+  "GOOGL": {
+   "grund": "Auf Reddit 237 Erwähnungen in 24 Std. (GOOG); am 25.12. 11 Erwähnungen auf r/wallstreetbets.",
+   "quellen": [
+    "https://altindex.com/reddit-stocks",
+    "https://www.marketgrep.com/archive/2026-12-26"
+   ],
+   "datum": "2026-12-28",
+   "staerke": 1,
+   "von": "Aktien-Scout"
+  },
+  "0100.HK": {
+   "grund": "MiniMax: +196 % in einem Monat; +19 % am 03.12. nach Berichten über das neue KI-Modell M4.",
+   "quellen": [
+    "https://www.thestandard.com.hk/finance/article/350367/MiniMax-surges-19-on-new-model-buzz-Hong-Kong-stocks-slip",
+    "https://fourweekmba.com/ai-minimax-stock-jumps-up-to-48-after-m4-launch-z-ai-up-20/"
+   ],
+   "datum": "2026-12-25",
+   "staerke": 2,
+   "von": "Aktien-Scout"
   }
+ }
 }
