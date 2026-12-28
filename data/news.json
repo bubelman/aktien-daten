@@ -1,284 +1,296 @@
 {
-  "stand": "2026-12-25T20:52:58+01:00",
-  "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
-  "aktien": {
-    "NVDA": {
-      "urteil": "neutral",
-      "kurz": "Ermittlungen laufen ohne neue Meldung",
-      "grund": "Die Ermittlungen der New Yorker Generalstaatsanwältin, SEC und Ministerien laufen weiter. Die Meldung dazu stammt aber vom 16./17.12.2026 und ist älter als 7 Tage; seitdem gab es nichts Neues.",
-      "quellen": [
-        "https://www.gdnonline.com/Details/1416094/New-York-AG-probes-Nvidia-over-Huang’s-affairs-",
-        "https://www.gadgetreview.com/two-state-ags-and-federal-agencies-are-now-scrutinizing-nvidias-board"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "SAP": {
-      "urteil": "neutral",
-      "kurz": "Übernahme von KI-Planer Pigment geplant",
-      "grund": "Am 22.12.2026 kündigte SAP laut dpa-AFX die Übernahme des KI-Planungsspezialisten Pigment an. Die Aktie reagierte kaum.",
-      "quellen": [
-        "https://www.ariva.de/news/roundup-sap-will-ki-planungsspezialisten-pigment-uebernehmen-12249554"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "AVGO": {
-      "urteil": "neutral",
-      "kurz": "Keine neuen wichtigen Nachrichten",
-      "grund": "Zwischen dem 18. und 25.12.2026 gab es keine wichtige neue Meldung. Die starken Zahlen vom 10.12.2026 liegen vor dem 7-Tage-Fenster.",
-      "quellen": [
-        "https://journalarta.com/en/2026/12/11/broadcom-rises-after-earnings-beat-as-ai-chip-sales-drive-outlook/"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "IFX.DE": {
-      "urteil": "neutral",
-      "kurz": "Patentstreit mit Innoscience mit Rückschlag",
-      "grund": "Laut Innoscience-Mitteilung vom 23.12.2026 erklärte das Bundespatentgericht Kernansprüche eines Infineon-GaN-Patents für nichtig. Eine spürbare Wirkung auf die Zahlen ist nicht erkennbar.",
-      "quellen": [
-        "https://www.finanznachrichten.de/nachrichten-2026-12/70454436-german-federal-patent-court-invalidates-key-infineon-patent-claims-underlying-infringement-judgment-against-innoscience-munich-court-rejects-addition-008.htm"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "ENR.DE": {
-      "urteil": "neutral",
-      "kurz": "Neuer Rückkauf bis 1 Mrd. Euro",
-      "grund": "Am 18.12.2026 kündigte Siemens Energy einen weiteren Aktienrückkauf über bis zu 1 Mrd. Euro an (Start 04.01.2027). Die Prognose für 2027 bleibt unverändert.",
-      "quellen": [
-        "https://www.pressetext.com/news/20261218027",
-        "https://www.boerse-express.com/news/articles/siemens-energy-aktie-konzern-rechnet-mit-hunderten-millionen-extra-973843"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "YOU": {
-      "urteil": "neutral",
-      "kurz": "Kursrückgang ohne konkrete Nachricht",
-      "grund": "Am 23.12.2026 fiel die Aktie um 4,8 % ohne erkennbare Nachricht. Die Dividende wurde am 24.12.2026 gezahlt.",
-      "quellen": [
-        "https://www.marketbeat.com/instant-alerts/price-clear-secure-nyse-you-shares-down-48-heres-why-2026-12-23/"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "ANT": {
-      "urteil": "neutral",
-      "kurz": "Aufnahme in Nasdaq-100",
-      "grund": "Am 21.12.2026 wurde Anthropic in den Nasdaq-100 aufgenommen. Weitere Lock-up-Freigaben folgen ab dem 05.01.2027.",
-      "quellen": [
-        "https://econotimes.com/Anthropic-Enters-Nasdaq-100-After-Six-Straight-Daily-Share-Gains-1788446"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "PDD": {
-      "urteil": "neutral",
-      "kurz": "Keine neue Unternehmensmeldung",
-      "grund": "Der Kursrückgang wegen Margendruck und Temu-Regeln war am 14.12.2026. Im 7-Tage-Fenster gab es keine neue Unternehmensmeldung.",
-      "quellen": [
-        "https://www.tradingkey.com/news/market-movers/262348318-market-movers-pdd-20261214"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "WGX.AX": {
-      "urteil": "neutral",
-      "kurz": "Neuer unabhängiger Direktor",
-      "grund": "Am 17.12.2026 ernannte Westgold David Gollan zum unabhängigen Direktor. Der Ausblick blieb unverändert.",
-      "quellen": [
-        "https://kalkine.com.au/news/mining/is-westgold-resources-asxwgx-entering-a-new-phase-of-operational-growth-in-2027"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "BDT.TO": {
-      "urteil": "neutral",
-      "kurz": "Kel-Gor-Kauf abgeschlossen Dividende erhöht",
-      "grund": "Bird schloss am 11.12.2026 die Übernahme von Kel-Gor ab und erhöhte um den 14.12.2026 die Monatsdividende. Seitdem keine neue Prognose.",
-      "quellen": [
-        "https://globenewswire.com/news-release/2026/12/11/3420200/0/en/bird-completes-acquisition-of-kel-gor.html"
-      ],
-      "datum": "2026-12-23",
-      "von": "News-Agenten"
-    },
-    "OBM.AX": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Zwischen dem 18. und 25.12.2026 wurde nichts Wesentliches gefunden.",
-      "quellen": [
-        "https://kalkine.com.au/news/mining/ora-banda-mining-asxobm-what-does-little-gems-maiden-resource-mean-for-davyhurst"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "BTO.TO": {
-      "urteil": "neutral",
-      "kurz": "Geplante Führungsnachfolge",
-      "grund": "Am 17.12.2026 erläuterte B2Gold geplante Ruhestände und Beförderungen im Management, langfristig geplant und nicht unter Druck.",
-      "quellen": [
-        "https://journalarta.com/en/2026/12/18/b2gold-outlines-leadership-succession-as-goose-crusher-upgrade-continues/"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "ALK.AX": {
-      "urteil": "neutral",
-      "kurz": "Ausgabe von Mitarbeiteraktien",
-      "grund": "Am 23.12.2026 gab Alkane Aktien aus dem Mitarbeiter-Bonusplan 2026 aus. Sonst nichts Wichtiges.",
-      "quellen": [
-        "https://globenewswire.com/news-release/2026/12/23/3426557/0/en/issuance-of-shares-under-2026-employee-bonus-share-plan.html"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "WAWI.OL": {
-      "urteil": "neutral",
-      "kurz": "Keine neuen wichtigen Meldungen",
-      "grund": "Die letzte große Meldung (Flottengeschäfte mit Verkaufsgewinn) stammt vom 15.12.2026. Seitdem nichts Wichtiges.",
-      "quellen": [
-        "https://www.inderes.fi/en/releases/wawi-wallenius-wilhelmsen-secures-future-capacity-through-strategic-fleet-transactions"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "CMM.AX": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Für die Woche bis zum 23.12.2026 keine wesentliche Meldung gefunden. Der letzte Bericht vom 26.11.2026 betraf das Projekt Mt Gibson.",
-      "quellen": [
-        "https://kalkine.com.au/stock-analysis/mining/why-capricorn-metals-asxcmm-is-back-in-view-as-the-gold-miner-readies-its-mt-gibson-project-after-a-steep-november-slide"
-      ],
-      "datum": "2026-12-23",
-      "von": "News-Agenten"
-    },
-    "6857.T": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Nachrichten",
-      "grund": "Zuletzt meldete Advantest am 08.12.2026 Personalien und den Auftritt auf der SEMICON Japan. Vom 14. bis 21.12.2026 kam nichts Wesentliches.",
-      "quellen": [
-        "https://www.advantest.com/en/news/2026/20261208.html"
-      ],
-      "datum": "2026-12-21",
-      "von": "News-Agenten"
-    },
-    "RMS.AX": {
-      "urteil": "neutral",
-      "kurz": "Aktienrückkauf läuft weiter",
-      "grund": "Ramelius kauft weiter eigene Aktien zurück. Am 21.12.2026 gab es keine neuen wesentlichen Meldungen.",
-      "quellen": [
-        "https://journalarta.com/en/2026/12/21/ramelius-resources-ltd-rms-ax-holds-flat-at-a3-73-on-elevated-volume-after-15-84-monthly-gain/"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "TRE.MC": {
-      "urteil": "neutral",
-      "kurz": "Rückkehr in den Ibex 35",
-      "grund": "Am 21.12.2026 kehrte Técnicas Reunidas in den Ibex 35 zurück. Neue Aufträge oder Zahlen gab es nicht.",
-      "quellen": [
-        "https://www.democrata.es/en/economy/tecnicas-reunidas-rises-3-56-on-its-return-to-the-ibex-35-and-hits-six-month-highs/"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "4443.T": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Zwischen dem 18. und 25.12.2026 wurden keine wichtigen Meldungen zu Sansan gefunden.",
-      "quellen": [],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "SAGA.L": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Zwischen dem 18. und 25.12.2026 wurden keine wichtigen Meldungen gefunden.",
-      "quellen": [],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "CORT": {
-      "urteil": "neutral",
-      "kurz": "FDA verlängert Prüfung von Relacorilant",
-      "grund": "Am 11.12.2026 verlängerte die FDA die Prüfung von Relacorilant um 90 Tage bis 17.03.2027. Seit dem 14.12. gab es nichts Neues.",
-      "quellen": [
-        "https://finviz.com/news/432705/corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism"
-      ],
-      "datum": "2026-12-21",
-      "von": "News-Agenten"
-    },
-    "0340.HK": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Am 25.12.2026 fanden sich keine wichtigen Meldungen der letzten 7 Tage.",
-      "quellen": [],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "GMD.AX": {
-      "urteil": "neutral",
-      "kurz": "Keine wichtigen neuen Meldungen",
-      "grund": "Seit dem 15.12.2026 keine wichtigen neuen Meldungen gefunden. Die Übernahme von Vault Minerals ist seit dem 26.11.2026 abgeschlossen, der erste gemeinsame Produktionsbericht folgt im Januar.",
-      "quellen": [
-        "https://www.investsmart.com.au/security/asx/gmd/genesis-minerals-limited/announcements",
-        "https://www.ibtimes.com.au/genesis-minerals-shares-rise-after-vault-takeover-1880049"
-      ],
-      "datum": "2026-12-22",
-      "von": "News-Agenten"
-    },
-    "HAUTO.OL": {
-      "urteil": "neutral",
-      "kurz": "Keine neuen wichtigen Meldungen",
-      "grund": "Das letzte Trading Update vom 11.12.2026 war stabil. Im 7-Tage-Fenster gab es keine wichtigeren Meldungen.",
-      "quellen": [
-        "https://www.mfn.se/ob/a/hoegh-autoliners/hoegh-autoliners-asa-hauto-november-2026-trading-update-e62a7c66"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "UCG.MI": {
-      "urteil": "neutral",
-      "kurz": "S&P hebt Kreditrating auf A",
-      "grund": "Nach dem Commerzbank-Angebot stufte S&P UniCredit am 14.12.2026 auf A hoch. Um den 17.12.2026 strebte UniCredit einen Umbau der Commerzbank-Führung an.",
-      "quellen": [
-        "https://www.biznesradar.pl/a/178002,unicredit-spa-89-2026-s-p-upgrades-unicredit-s-issuer-rating-to-a-two-notches-above-the-italian-sovereign-and-raises-ratings-on-german-and-austrian-subsidiaries",
-        "https://internationalfinance.com/banking/unicredit-seeks-commerzbank-board-shake-up-proposes-andrea-orcel-as-chairman/"
-      ],
-      "datum": "2026-12-23",
-      "von": "News-Agenten"
-    },
-    "2276.HK": {
-      "urteil": "neutral",
-      "kurz": "Zuteilung von Mitarbeiteraktien",
-      "grund": "Am 16.12.2026 vergab Conant neue Mitarbeiteraktien (RSUs). Sonst nichts Wichtiges.",
-      "quellen": [
-        "https://longbridge.com/en/news/309252114"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "2076.HK": {
-      "urteil": "neutral",
-      "kurz": "Nur Wechsel im Verwaltungsrat",
-      "grund": "Am 11.12.2026 wurde Xiehua Wang nicht geschäftsführende Direktorin. Am 25.12.2026 keine wichtigen neuen Meldungen der letzten 7 Tage gefunden.",
-      "quellen": [
-        "https://www.morningstar.com/news/globe-newswire/9894312/kanzhun-limited-announces-re-designation-of-director"
-      ],
-      "datum": "2026-12-25",
-      "von": "News-Agenten"
-    },
-    "EFX.TO": {
-      "urteil": "neutral",
-      "kurz": "Aktienrückkauf genehmigt",
-      "grund": "Am 09.12.2026 genehmigte die Börse Toronto einen Rückkauf von bis zu etwa 12,2 Mio. Aktien. In den letzten 7 Tagen gab es keine wichtigen neuen Meldungen.",
-      "quellen": [
-        "https://investingnews.com/enerflex-ltd-announces-approval-of-normal-course-issuer-bid/"
-      ],
-      "datum": "2026-12-24",
-      "von": "News-Agenten"
-    }
+ "stand": "2026-12-28T06:54:34+01:00",
+ "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
+ "aktien": {
+  "NVDA": {
+   "urteil": "neutral",
+   "kurz": "Gericht empfiehlt Urteil zugunsten Nvidias",
+   "grund": "Am 23.12.2026 empfahl eine Richterin in Delaware, einem Aktionär keine Einsicht in interne Unterlagen zu den China-Chipgeschäften zu geben. Neue Ermittlungen gab es nicht.",
+   "quellen": [
+    "https://journalarta.com/en/2026/12/24/nvidia-gains-court-recommendation-in-china-chip-dispute-after-shares-rally-4-36/"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "SAP": {
+   "urteil": "neutral",
+   "kurz": "Exklusivgespräche über Pigment-Übernahme",
+   "grund": "Am 22.12.2026 meldete dpa-AFX, dass SAP exklusiv über den Kauf des KI-Planungsanbieters Pigment verhandelt. Laut FT geht es um rund 3 Mrd. Euro, Abschluss geplant im ersten Halbjahr 2027.",
+   "quellen": [
+    "https://ariva.de/news/roundup-sap-will-ki-planungsspezialisten-pigment-uebernehmen-12249554",
+    "https://www.tagesspiegel.de/wirtschaft/dpa-dax-konzern-sap-will-ki-planungsspezialisten-pigment-ubernehmen-16444055.html"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "AVGO": {
+   "urteil": "neutral",
+   "kurz": "Keine neuen Meldungen seit Quartalszahlen",
+   "grund": "Vom 21. bis 28.12.2026 gab es keine wichtige neue Meldung. Die starken Q4-Zahlen mit angehobenem KI-Ausblick kamen am 11.12.2026 und liegen außerhalb der 7 Tage.",
+   "quellen": [
+    "https://jamaica-gleaner.com/article/business/20261211/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "IFX.DE": {
+   "urteil": "neutral",
+   "kurz": "Liefervertrag mit Resonac für SiC",
+   "grund": "Am 21.12.2026 schloss Infineon einen mehrjährigen Liefervertrag mit Resonac über 200-mm-Siliziumkarbid-Material. Das ist ein Vertrag mit einem Zulieferer, kein großer Kundenauftrag.",
+   "quellen": [
+    "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/infineon-signs-multiyear-supply-deal-resonac-silicon-carbide"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "ENR.DE": {
+   "urteil": "neutral",
+   "kurz": "Einmalertrag aus geplatzter Turbinenreservierung",
+   "grund": "Laut Bericht vom 22.12.2026 erwartet Siemens Energy im ersten Quartal einen einmaligen Ertrag im mittleren dreistelligen Millionen-Euro-Bereich, weil ein Kunde reservierte Gasturbinen nicht fest bestellt hat. Die Prognose bleibt unverändert.",
+   "quellen": [
+    "https://www.boerse-express.com/news/articles/siemens-energy-aktie-konzern-rechnet-mit-hunderten-millionen-extra-973843"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "YOU": {
+   "urteil": "neutral",
+   "kurz": "Kursrutsch ohne konkreten Auslöser",
+   "grund": "Am 23.12.2026 fiel die Aktie um 4,8 % auf rund 53,6 USD, laut MarketBeat ohne konkreten Grund.",
+   "quellen": [
+    "https://www.marketbeat.com/instant-alerts/price-clear-secure-nyse-you-shares-down-48-heres-why-2026-12-23/"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "ANT": {
+   "urteil": "neutral",
+   "kurz": "Kaufempfehlungen nach Kursrückgang bestätigt",
+   "grund": "Am 22.12.2026 fiel die Aktie wegen eines US-Gesetzesvorhabens zu KI-Chips. Am 23.12.2026 erholte sie sich, als Jefferies und Citi ihre Kaufempfehlungen bestätigten (keine Hochstufungen).",
+   "quellen": [
+    "https://fool.com/investing/2026/12/23/why-anthropic-stock-surged-today"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "PDD": {
+   "urteil": "neutral",
+   "kurz": "Keine neue Unternehmensmeldung",
+   "grund": "Vom 21. bis 28.12.2026 gab es keine wichtige Firmenmeldung.",
+   "quellen": [
+    "https://longbridge.com/quote/PDD.US/weekly-review"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "WGX.AX": {
+   "urteil": "neutral",
+   "kurz": "Nur Verwaltungsmeldungen",
+   "grund": "Am 22.12.2026 verfielen 104.898 Performance Rights. Zu Zahlen oder Ausblick gab es nichts Neues.",
+   "quellen": [
+    "https://kalkine.com.au/news/announcements/westgold-resources-discloses-lapse-of-104898-performance-rights-on-22-december-2026"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "BDT.TO": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Nachrichten",
+   "grund": "Am 11.12.2026 schloss Bird den Kauf von Kel-Gor ab und hob die Dividende um 50 % an. Danach kam nichts Wichtiges.",
+   "quellen": [
+    "https://globenewswire.com/news-release/2026/12/11/3420200/0/en/bird-completes-acquisition-of-kel-gor.html"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "OBM.AX": {
+   "urteil": "neutral",
+   "kurz": "Keine neue wichtige Pflichtmitteilung",
+   "grund": "Am 22.12.2026 stieg die Aktie um 2,6 %, getragen von der Little-Gem-Ressource vom 30.11.2026. In den letzten 7 Tagen kam keine neue wichtige Mitteilung.",
+   "quellen": [
+    "https://www.ibtimes.com.au/ora-banda-shares-little-gem-gold-resource-1881419"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "BTO.TO": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Nachrichten",
+   "grund": "Zuletzt kamen am 07.12.2026 die geplante Führungsnachfolge und am 17.12.2026 Berichte zum Umbau der Goose-Mine. In den letzten 7 Tagen kam nichts Neues.",
+   "quellen": [
+    "https://www.bnnbloomberg.ca/press-releases/2026/12/07/b2gold-announces-key-executive-appointments-and-transitions/"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "ALK.AX": {
+   "urteil": "neutral",
+   "kurz": "Direktor verkauft Aktien",
+   "grund": "Direktor Bradford Mills verkaufte am 18.12.2026 rund 1,12 Mio. Aktien zu je 1,80 A$, gemeldet am 22.12.2026. Am 23.12.2026 wurden Bonus-Aktien an Mitarbeiter ausgegeben.",
+   "quellen": [
+    "https://kalkine.com.au/news/announcements/alkane-resources-director-bradford-mills-sells-112-million-shares-at-180-each",
+    "https://globenewswire.com/news-release/2026/12/23/3426557/0/en/issuance-of-shares-under-2026-employee-bonus-share-plan.html"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "WAWI.OL": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Nachrichten",
+   "grund": "Die letzte große Meldung war der Flottenumbau vom 15.12.2026 (drei Neubauten, Verkauf zweier alter Schiffe). In der letzten Woche kam nichts Wichtiges.",
+   "quellen": [
+    "https://www.ajot.com/news/wallenius-wilhelmsen-secures-future-capacity-through-strategic-fleet-transactions"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "CMM.AX": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Meldungen",
+   "grund": "Für die Woche bis zum 23.12.2026 keine wesentliche Meldung gefunden. Der letzte Bericht vom 26.11.2026 betraf das Projekt Mt Gibson.",
+   "quellen": [
+    "https://kalkine.com.au/stock-analysis/mining/why-capricorn-metals-asxcmm-is-back-in-view-as-the-gold-miner-readies-its-mt-gibson-project-after-a-steep-november-slide"
+   ],
+   "datum": "2026-12-23",
+   "von": "News-Agenten"
+  },
+  "6857.T": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Nachrichten",
+   "grund": "Zuletzt meldete Advantest am 08.12.2026 Personalien und den Auftritt auf der SEMICON Japan. Vom 14. bis 21.12.2026 kam nichts Wesentliches.",
+   "quellen": [
+    "https://www.advantest.com/en/news/2026/20261208.html"
+   ],
+   "datum": "2026-12-21",
+   "von": "News-Agenten"
+  },
+  "RMS.AX": {
+   "urteil": "neutral",
+   "kurz": "Rebecca-Roe vollständig genehmigt",
+   "grund": "Am 21.12.2026 meldete Ramelius alle Genehmigungen für das Goldprojekt Rebecca-Roe. Die Produktionsprognose für FY27 bleibt bei 205.000 bis 225.000 Unzen.",
+   "quellen": [
+    "https://www.ibtimes.com.au/ramelius-resources-shares-rise-asx-trade-1881721"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "TRE.MC": {
+   "urteil": "neutral",
+   "kurz": "Rückkehr in den Ibex 35",
+   "grund": "Am 21.12.2026 kehrte Técnicas Reunidas in den Ibex 35 zurück. Neue Aufträge oder Zahlen gab es nicht.",
+   "quellen": [
+    "https://www.democrata.es/en/economy/tecnicas-reunidas-rises-3-56-on-its-return-to-the-ibex-35-and-hits-six-month-highs/"
+   ],
+   "datum": "2026-12-25",
+   "von": "News-Agenten"
+  },
+  "4443.T": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Meldungen",
+   "grund": "Zwischen dem 18. und 25.12.2026 wurden keine wichtigen Meldungen zu Sansan gefunden.",
+   "quellen": [],
+   "datum": "2026-12-25",
+   "von": "News-Agenten"
+  },
+  "SAGA.L": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Nachrichten",
+   "grund": "Vom 21. bis 28.12.2026 gab es nur Meldungen zu Aktiengeschäften von Vorständen.",
+   "quellen": [
+    "https://www.londonstockexchange.com/en/news/article/SAGA/director-pdmr-shareholding/521c-86-40-0a-0f-4fbc82"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "CORT": {
+   "urteil": "neutral",
+   "kurz": "FDA verlängert Prüfung von Relacorilant",
+   "grund": "Am 11.12.2026 verlängerte die FDA die Prüfung von Relacorilant um 90 Tage bis 17.03.2027. Seit dem 14.12. gab es nichts Neues.",
+   "quellen": [
+    "https://finviz.com/news/432705/corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism"
+   ],
+   "datum": "2026-12-21",
+   "von": "News-Agenten"
+  },
+  "0340.HK": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Meldungen",
+   "grund": "Am 25.12.2026 fanden sich keine wichtigen Meldungen der letzten 7 Tage.",
+   "quellen": [],
+   "datum": "2026-12-25",
+   "von": "News-Agenten"
+  },
+  "GMD.AX": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Meldungen",
+   "grund": "Seit dem 15.12.2026 keine wichtigen neuen Meldungen gefunden. Die Übernahme von Vault Minerals ist seit dem 26.11.2026 abgeschlossen, der erste gemeinsame Produktionsbericht folgt im Januar.",
+   "quellen": [
+    "https://www.investsmart.com.au/security/asx/gmd/genesis-minerals-limited/announcements",
+    "https://www.ibtimes.com.au/genesis-minerals-shares-rise-after-vault-takeover-1880049"
+   ],
+   "datum": "2026-12-22",
+   "von": "News-Agenten"
+  },
+  "HAUTO.OL": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Nachrichten",
+   "grund": "Das letzte Update war der Geschäftsbericht für November 2026 um den 17.12.2026. Danach kam nichts Wichtiges.",
+   "quellen": [
+    "https://www.inderes.dk/en/releases/hoegh-autoliners-asa-hauto-november-2026-trading-update"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "UCG.MI": {
+   "urteil": "neutral",
+   "kurz": "S&P hebt Kreditrating auf A",
+   "grund": "Nach dem Commerzbank-Angebot stufte S&P UniCredit am 14.12.2026 auf A hoch. Um den 17.12.2026 strebte UniCredit einen Umbau der Commerzbank-Führung an.",
+   "quellen": [
+    "https://www.biznesradar.pl/a/178002,unicredit-spa-89-2026-s-p-upgrades-unicredit-s-issuer-rating-to-a-two-notches-above-the-italian-sovereign-and-raises-ratings-on-german-and-austrian-subsidiaries",
+    "https://internationalfinance.com/banking/unicredit-seeks-commerzbank-board-shake-up-proposes-andrea-orcel-as-chairman/"
+   ],
+   "datum": "2026-12-23",
+   "von": "News-Agenten"
+  },
+  "2276.HK": {
+   "urteil": "neutral",
+   "kurz": "Zuteilung von Mitarbeiteraktien",
+   "grund": "Am 16.12.2026 vergab Conant neue Mitarbeiteraktien (RSUs). Sonst nichts Wichtiges.",
+   "quellen": [
+    "https://longbridge.com/en/news/309252114"
+   ],
+   "datum": "2026-12-25",
+   "von": "News-Agenten"
+  },
+  "2076.HK": {
+   "urteil": "neutral",
+   "kurz": "Nur Wechsel im Verwaltungsrat",
+   "grund": "Am 11.12.2026 wurde Xiehua Wang nicht geschäftsführende Direktorin. Am 25.12.2026 keine wichtigen neuen Meldungen der letzten 7 Tage gefunden.",
+   "quellen": [
+    "https://www.morningstar.com/news/globe-newswire/9894312/kanzhun-limited-announces-re-designation-of-director"
+   ],
+   "datum": "2026-12-25",
+   "von": "News-Agenten"
+  },
+  "EFX.TO": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Nachrichten",
+   "grund": "Vom 21. bis 28.12.2026 gab es nichts Wichtiges. Zuletzt kündigte Enerflex am 19.11.2026 einen Wechsel des Finanzchefs an.",
+   "quellen": [
+    "https://globenewswire.com/news-release/2026/11/19/3406243/0/en/enerflex-ltd-announces-cfo-transition.html"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
+  },
+  "HTWS.L": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Nachrichten",
+   "grund": "Vom 21. bis 28.12.2026 gab es keine wichtige Meldung. Der Ausblick wurde zuletzt mit den Q3-Zahlen am 05.11.2026 angehoben.",
+   "quellen": [
+    "https://www.londonstockexchange.com/en/news/article/HTWS/q3-2026-results/191a-4e-0e-bd-12-417098"
+   ],
+   "datum": "2026-12-28",
+   "von": "News-Agenten"
   }
+ }
 }
