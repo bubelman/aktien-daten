@@ -1,34 +1,33 @@
 {
- "stand": "2026-12-28T11:48:00+01:00",
+ "stand": "2026-12-29T11:49:00+01:00",
  "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
  "aktien": {
   "ANT": {
-   "grund": "Auf Reddit am meisten erwähnt (553 in 24 Std., +26 %); +10,9 % nach erneuter Top-Wahl von Jefferies (Bericht 24.12.).",
+   "grund": "Auf Reddit am meisten erwähnt (622 in 24 Std., +12 %); in der Weihnachtswoche unter den meistgesuchten Aktien, Rekordhoch 161,87 $ am 24.12.",
    "quellen": [
-    "https://altindex.com/reddit-stocks",
-    "https://journalarta.com/en/2026/12/24/anthropic-jumps-10-9-after-jefferies-renews-top-pick-call/"
+    "https://altindex.com/toplist/reddit-mentions",
+    "https://aktiencheck.de/artikel/meistgesuchte-aktien-der-woche-26-12-2026"
    ],
-   "datum": "2026-12-28",
+   "datum": "2026-12-29",
    "staerke": 3,
    "von": "Aktien-Scout"
   },
   "NVDA": {
-   "grund": "Auf Reddit 433 Erwähnungen in 24 Std. (+114 %); am 25.12. die meistgenannte Aktie auf r/wallstreetbets (26).",
+   "grund": "Auf Reddit 451 Erwähnungen in 24 Std. (+4 %); unter den meistgesuchten Aktien der Weihnachtswoche.",
    "quellen": [
-    "https://altindex.com/reddit-stocks",
-    "https://www.marketgrep.com/archive/2026-12-26"
+    "https://altindex.com/toplist/reddit-mentions",
+    "https://aktiencheck.de/artikel/meistgesuchte-aktien-der-woche-26-12-2026"
    ],
-   "datum": "2026-12-28",
+   "datum": "2026-12-29",
    "staerke": 2,
    "von": "Aktien-Scout"
   },
   "AGLT": {
-   "grund": "+231 % in einem Monat, +32 % in der Weihnachtswoche nach Aufnahme in Morgan Stanleys Liste der 100 wichtigsten Humanoid-Roboter-Firmen.",
+   "grund": "+144 % in einem Monat; heute vorbörslich +6,5 % nach −11 % am Montag.",
    "quellen": [
-    "https://swingfolio.com/daily/us/2026-12-26/weekend",
-    "https://journalarta.com/en/2026/12/23/agility-robotics-surges-after-morgan-stanley-humanoid-robot-listing/"
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket"
    ],
-   "datum": "2026-12-28",
+   "datum": "2026-12-29",
    "staerke": 3,
    "von": "Aktien-Scout"
   },
@@ -53,13 +52,13 @@
    "von": "Aktien-Scout"
   },
   "SPCX": {
-   "grund": "Auf Reddit 126 Erwähnungen in 24 Std. (+17 %); Erste Group stufte am 23.12. auf Kaufen hoch.",
+   "grund": "Auf Reddit 76 Erwähnungen in 24 Std. (+40 %); unter den meistgesuchten Aktien der Weihnachtswoche nach gelungenem Starship-Flug.",
    "quellen": [
-    "https://altindex.com/reddit-stocks",
-    "https://www.everhint.com/analyst-ratings-december-23-2026-evening-update-last-24-hours-pacific-time/"
+    "https://altindex.com/toplist/reddit-mentions",
+    "https://aktiencheck.de/artikel/meistgesuchte-aktien-der-woche-26-12-2026"
    ],
-   "datum": "2026-12-28",
-   "staerke": 2,
+   "datum": "2026-12-29",
+   "staerke": 1,
    "von": "Aktien-Scout"
   },
   "MSTR": {
@@ -72,12 +71,12 @@
    "von": "Aktien-Scout"
   },
   "MU": {
-   "grund": "+21 % in einem Monat; auf Reddit 72 Erwähnungen in 24 Std. (+64 %).",
+   "grund": "+24 % in einem Monat; auf Reddit 124 Erwähnungen in 24 Std. (+72 %).",
    "quellen": [
-    "https://altindex.com/reddit-stocks"
+    "https://altindex.com/toplist/reddit-mentions"
    ],
-   "datum": "2026-12-28",
-   "staerke": 1,
+   "datum": "2026-12-29",
+   "staerke": 2,
    "von": "Aktien-Scout"
   },
   "GOOGL": {
@@ -90,14 +89,14 @@
    "staerke": 1,
    "von": "Aktien-Scout"
   },
-  "0100.HK": {
-   "grund": "MiniMax: +196 % in einem Monat; +19 % am 03.12. nach Berichten über das neue KI-Modell M4.",
+  "SMMT": {
+   "grund": "+108 % in einem Monat, nachdem das Krebsmittel Ivonescimab in einer Phase-3-Studie besser abschnitt als Keytruda.",
    "quellen": [
-    "https://www.thestandard.com.hk/finance/article/350367/MiniMax-surges-19-on-new-model-buzz-Hong-Kong-stocks-slip",
-    "https://fourweekmba.com/ai-minimax-stock-jumps-up-to-48-after-m4-launch-z-ai-up-20/"
+    "https://247wallst.com/investing/2026/12/01/summit-therapeutics-stock-nearly-doubled-after-its-drug-beat-keytruda/",
+    "https://nai500.com/blog/2026/12/summit-soars-92-on-lung-cancer-win-over-keytruda/"
    ],
-   "datum": "2026-12-25",
-   "staerke": 2,
+   "datum": "2026-12-29",
+   "staerke": 3,
    "von": "Aktien-Scout"
   }
  }
