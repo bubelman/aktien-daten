@@ -64,3 +64,4 @@ RWC.AX 25.12.2026 Reliance Worldwide: Übernahme durch Brookfield (Scheme, 3,38 
 MKTX 28.12.2026 MarketAxess: Übernahme durch ICE abgeschlossen (167 $ je Aktie bar), Handel eingestellt, kein neuer Kurs seit 22.12. (pulse2.com/intercontinental-exchange-completes-marketaxess-acquisition-at-167-per-share-in-cash/)
 4722.T 28.12.2026 Future Corporation: TSE-Delisting 23.12.2026 nach Aktienzusammenlegung (Squeeze-out), kein Kurs seit 22.12. (jpx.co.jp/english/news/1023/20261130-11.html)
 BEPC 29.12.2026 Brookfield-Vereinfachung 22.12.2026: BEPC-Aktien in BEP Inc. getauscht (Kürzel BEP), kein Kurs mehr seit 23.12. (investingnews.com/brookfield-renewable-announces-closing-date-for-simplification/)
+BEPC.TO 29.12.2026 Brookfield-Vereinfachung 22.12.2026: wie BEPC (New York) in BEP Inc. getauscht, kein Kurs mehr seit 23.12. (investingnews.com/brookfield-renewable-announces-closing-date-for-simplification/)
