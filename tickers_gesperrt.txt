@@ -63,3 +63,4 @@ IRDM 23.12.2026 Iridium: Übernahme durch Rocket Lab am 17.12.2026 abgeschlossen
 RWC.AX 25.12.2026 Reliance Worldwide: Übernahme durch Brookfield (Scheme, 3,38 US$ je Aktie bar), Handel ausgesetzt ab 07.12., Abwicklung 18.12.; kein neuer Kurs seit 21.12. (announcements.asx.com.au/asxpdf/20261207/pdf/077k8cd41gcv5f.pdf)
 MKTX 28.12.2026 MarketAxess: Übernahme durch ICE abgeschlossen (167 $ je Aktie bar), Handel eingestellt, kein neuer Kurs seit 22.12. (pulse2.com/intercontinental-exchange-completes-marketaxess-acquisition-at-167-per-share-in-cash/)
 4722.T 28.12.2026 Future Corporation: TSE-Delisting 23.12.2026 nach Aktienzusammenlegung (Squeeze-out), kein Kurs seit 22.12. (jpx.co.jp/english/news/1023/20261130-11.html)
+BEPC 29.12.2026 Brookfield-Vereinfachung 22.12.2026: BEPC-Aktien in BEP Inc. getauscht (Kürzel BEP), kein Kurs mehr seit 23.12. (investingnews.com/brookfield-renewable-announces-closing-date-for-simplification/)
