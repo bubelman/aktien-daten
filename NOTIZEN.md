@@ -221,7 +221,21 @@ Teil 1–3 erledigt 27.12. (3ba5549). Jeder Lauf 21:41: updated.at von datasets/
 (aufgenommen kommt jetzt aus data/verlauf), neu/alle.json mit upload_asset hochladen, datasets/alle (ifVersion) source.url + updated setzen. Nichts leer hochladen.
 **Stand 28.12.:** „Meine Aktien aktualisieren“ schreibt datasets/alle wieder selbst (v93, 28.12. 21:35). Prüfung bleibt; nach einer Woche ohne Eingriff löschen.
 
+### A31 (30.12.2026, vom Chef): Gegenprüfung reihum nachholen – IFX.DE (Lauf 21:41, ohne Agent)
+Warum: Letzte Gegenprüfung 22.12. (SAP); seit dem Chef-Plan 27.12. steht IFX.DE als Nächstes an, ist aber liegen geblieben. Feiertagswoche, sonst wenig Arbeit.
+Schritte: Für IFX.DE Kurs, Kursziel-Mittel/Median und Gewinn je Aktie +1y aus neu/alle.json bzw. data/aktien.json mit einer zweiten Quelle vergleichen
+(FMP quote/price-target-consensus oder marketscreener, mit Link). Abweichung über 10 % beim Kursziel oder Gewinn: Grund suchen (Periode, Währung, „bereinigt“) und nennen.
+Ergebnis eine Zeile unter „Gegenprüfung mit dem Internet“ (IFX.DE-Zeile ersetzen), „Als Nächstes“ auf ENR.DE setzen. Keine Code-Änderung nötig; nur wenn ein Abruffehler auftaucht, als neuen Auftrag notieren.
+Erfolg: IFX.DE-Zeile mit Datum 30.12. und Quelle.
+Dazu Lauf 3:41 (A15): data/trefferquote.json hat "stand" 2026-12-29, datasets/trefferquote ist vom 29.12. 3:45 (Stand 28.12.) → hochladen (am 30.12. 3:41 nicht gemacht).
+
 ## Chef – Plan
+### 30.12.2026 (Mi) – heute Nacht
+Lage: alle Aufgaben SUCCEEDED, Kurse/Grunddaten/News/Schnappschuss aktuell, datasets alle/meine/liste vom 30.12. 13:33 (A30 greift nicht mehr ein). Seit So: BEPC, BEPC.TO gesperrt, 9 Screener-Neue 30.12.
+1. A31: Gegenprüfung IFX.DE nachholen (liegt seit 22.12.). Erfolg: Zeile vom 30.12. mit Quelle.
+2. A15 im Lauf 3:41: Trefferquote Stand 29.12. hochladen (fehlte). Erfolg: datasets/trefferquote v24.
+Trefferquote (Stand 29.12.): 1 Monat seit 27.11.: 7–10 Punkte +7,0 % (72), 5–6 +3,3 %, 3–4 +3,0 %, unter 3 +2,2 %, alle +2,8 %; Top ja +1,9 % / nein +3,1 %. Wenige Wochen sagen wenig.
+Stand Chef-Aufträge: A30 läuft (löschen ab 04.01., wenn bis dahin ohne Eingriff); A6, A21 Teil 2 und Zweig zykliker-und-mitte warten auf Levin.
 ### 27.12.2026 (So) – Plan für 1–2 Wochen
 Lage: 5230 Aktien im Programm, 4245 bewertet, 984 ausgefallen; neu in 7 Tagen 28 (Screener), gesperrt 2 (IRDM, RWC.AX). Alle Aufgaben SUCCEEDED,
 nur „Meine Aktien aktualisieren“ ohne last_run. Problem der Woche: datasets/alle seit 22.12. alt (Ursache: alte alle.json 8,36 MB nicht mehr lesbar).
