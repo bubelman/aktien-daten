@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T06:54:17+01:00",
+ "stand": "2026-12-30T20:52:59+01:00",
  "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
  "aktien": {
   "NVDA": {
@@ -52,12 +52,12 @@
   },
   "YOU": {
    "urteil": "neutral",
-   "kurz": "Kursrutsch ohne konkreten Auslöser",
-   "grund": "Am 23.12.2026 fiel die Aktie um 4,8 % auf rund 53,6 USD, laut MarketBeat ohne konkreten Grund.",
+   "kurz": "Keine wichtigen neuen Meldungen",
+   "grund": "Seit dem 23.12.2026 keine wichtige Meldung gefunden. Am 23.12.2026 fiel die Aktie um 4,8 %, laut MarketBeat ohne konkreten Grund.",
    "quellen": [
     "https://www.marketbeat.com/instant-alerts/price-clear-secure-nyse-you-shares-down-48-heres-why-2026-12-23/"
    ],
-   "datum": "2026-12-28",
+   "datum": "2026-12-30",
    "von": "News-Agenten"
   },
   "ANT": {
@@ -273,18 +273,17 @@
    "quellen": [
     "https://www.tipranks.com/news/company-announcements/china-reinsurance-completes-rmb3-billion-domestic-share-issuance-to-mof-on-dec-18-2026"
    ],
-   "datum": "2026-12-29",
+   "datum": "2026-12-30",
    "von": "News-Agenten"
   },
   "HBR.L": {
    "urteil": "neutral",
    "kurz": "Verkauf der Andaman-Lizenzen",
-   "grund": "Am 23.12.2026 meldete Harbour den Verkauf seiner Lizenzen in Indonesien an POSCO International für 120 Mio. Dollar. Das Geld soll 2027 Schulden senken; Abschluss im 2. Quartal 2027 geplant.",
+   "grund": "Am 23.12.2026 meldete Harbour den Verkauf seiner Lizenzen in Indonesien an POSCO International für 120 Mio. Dollar. Seitdem keine wichtige neue Meldung gefunden.",
    "quellen": [
-    "https://www.investegate.co.uk/announcement/rns/harbour-energy--hbr/sale-of-andaman-licences-in-indonesia/9940009",
-    "https://www.harbourenergy.com/news-and-media/announcements-and-latest-news/"
+    "https://www.investegate.co.uk/announcement/rns/harbour-energy--hbr/sale-of-andaman-licences-in-indonesia/9940009"
    ],
-   "datum": "2026-12-29",
+   "datum": "2026-12-30",
    "von": "News-Agenten"
   },
   "9449.T": {
@@ -293,6 +292,16 @@
    "grund": "Am 23.12.2026 meldete GMO Internet Group, dass Firmen von Chef Masatoshi Kumagai Aktien untereinander übertragen. Der Gesamtanteil bleibt bei 49,57 Prozent.",
    "quellen": [
     "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261223/20261223501581.pdf"
+   ],
+   "datum": "2026-12-30",
+   "von": "News-Agenten"
+  },
+  "0525.HK": {
+   "urteil": "neutral",
+   "kurz": "Keine wichtigen neuen Meldungen",
+   "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Zuletzt vor rund einem Monat Ergebnis des A-Aktien-Rückkaufs.",
+   "quellen": [
+    "https://www.tipranks.com/news/topic/hk:0525"
    ],
    "datum": "2026-12-30",
    "von": "News-Agenten"
