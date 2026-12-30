@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 30.12.2026 (Nachtschicht 21:41, Mi): Prüfung ok (Grunddaten 30.12. 4:26 UTC, Kurse stündlich bis 20:21 UTC, 5242/5242 mit Kurs; Fehlercode 0, "pruefung" leer, 988 ausgefallen, kuerzel_verdacht 0). Screener-Neue 30.12.: 7 bewertet, 8966.T (keine Gewinnschätzung), 5482.T (kein Kursziel) mit Daten. **A31 erledigt**: Gegenprüfung IFX.DE passt (Kursziel −1,2 % zu TipRanks). Keine Zahlen von Levins Aktien in 7 Tagen (nächste SAP 28.01.).
 - 30.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen der letzten 7 Tage kaum zu finden, Feiertagswoche; Barclays/UBS/Deutsche Bank-Liste von aktiencheck 28.12. betrifft 11.–18.12., ältere als 7 Tage). Gemeldet: 0631.HK, DIS.MI, 1910.HK (über 30 Tage seit letzter Meldung), 6856.T, MANTA.HE. Ausgelassen: 1508.HK, HBR.L, 0525.HK, 2883.HK, 1585.HK, DNO.OL, NLST, HRMY (Sondereffekt-Muster), CPA (Fluglinie). Hype-Liste: 10 Aktien (ANT/GOOGL/NVDA/MU/SPCX/USAR erneuert; Reddit-Zahlen von altindex 30.12.).
 - 30.12.2026 (Nachtschicht 3:41, Mi): Prüfung ok (Grunddaten 29.12. 2:34 UTC, Lauf 30.12. läuft seit 2:21 UTC; Kurse bis 21:22 UTC, nachts Pause bis Wecker 4:30 UTC; 5233/5233 mit Kurs; Fehlercode 0, "pruefung" leer, 989 ausgefallen, kuerzel_verdacht 0). Screener-Neue 30.12. (9, u. a. BONHR.OL, MRN.PA, REG.AX) erst nach Grunddaten-Lauf prüfbar. Keine Zahlen von Levins Aktien.
 - 29.12.2026 (Nachtschicht 21:41, Di): Prüfung ok (Grunddaten 29.12. 2:34 UTC, Kurse stündlich bis 20:27 UTC, 5234/5234 mit Kurs; Fehlercode 0, "pruefung" leer, 989 ausgefallen). Screener-Neue 29.12.: 5423.T, 4617.T, 0297.HK bewertet; ANGX, SVI.TO mit Daten (Gewinn nicht positiv). **BEPC.TO gesperrt** (Toronto-Zeile von BEPC, Screener nahm sie 4:05 neu auf, kein Kurs seit 23.12.). ACT.DE hat wieder Daten (nicht mehr verdächtig). A30: datasets/alle v96 von der Aufgabe selbst (29.12. 20:35 UTC). A6/A21 warten auf Levin. Keine Zahlen von Levins Aktien bis SAP 28.01.
@@ -167,12 +168,13 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
 - ENR.DE: 17.12.2026 – Kursziel-Mittel Yahoo 189,42 € (28) / marketscreener 190,89 € (28, Stand 08.12.) → −0,8 %. Gewinn GJ 2027 Yahoo 6,43 € / ms 6,25 € (+2,8 %), GJ 2028 8,95 € / 8,79 € (+1,8 %) (uk.marketscreener.com/quote/stock/SIEMENS-ENERGY-AG-113013151/consensus/ und …/finances/). Passt.
 - AVGO: 18.12.2026 – Kursziel-Mittel Yahoo 502,07 $ (47) / marketscreener 503,98 $ (50, Stand 11.12., marketscreener.com/quote/stock/BROADCOM-INC-42668543/consensus/) → −0,4 %. Passt. Gewinnschätzung: FMP-Schätzungen nicht im Abo, nicht geprüft.
 - SAP: 22.12.2026 – Kurs Yahoo 200,45 $ / Twelve Data 200,53 $ (NYSE, 22.12. im Handel) → passt. Kursziel-Mittel Yahoo 283,75 $ (12) = investing.com 283,75 $ (12, 263–333 $, Analysten-Meldungen bis 04.12.; ng.investing.com/equities/sap-ag-ads-exch-consensus-estimates) → passt (wohl gleiche Datenbasis). FMP und Twelve-Data-Kursziele nicht im Abo.
-- IFX.DE: 14.12.2026 – Kursziel-Mittel 79,48 € = marketscreener 79,48 € (25 Analysten, 50–124) → passt genau
-  (marketscreener.com/quote/stock/INFINEON-TECHNOLOGIES-AG-436299/consensus/). Gewinn +1y (GJ 2028) Yahoo 3,89 € / marketscreener 3,31 € (Kopie 02.10.), GJ 2027 2,86 / 2,42 €:
-  beide Jahre +18 %, also gleiche Periode, aber Yahoo „bereinigt“ höher (bekannte Grenze, siehe oben). Kein Abruffehler.
+- IFX.DE: 30.12.2026 – Kurs Yahoo 49,44 € (30.12.) / TipRanks 49,17 € (Schluss 29.12.) → passt. Kursziel-Mittel Yahoo 78,28 € (25 Analysten, 50–124) /
+  TipRanks 79,20 € (11, letzte 3 Monate; tipranks.com/stocks/de%3Aifx/forecast) → −1,2 %; marketscreener 80,16 € (25, 50–124, nur Kopie vom 27.11.;
+  uk.marketscreener.com/quote/stock/INFINEON-TECHNOLOGIES-AG-436299/consensus/) → −2,3 %. Passt. Gewinn +1y Yahoo 3,88 €: keine frische Zweitquelle
+  (FMP/Twelve Data nicht im Abo, Seiten ohne EPS); am 14.12. +18 % über marketscreener, Grund „bereinigt“ (bekannte Grenze). Kein Abruffehler.
 - NVDA: 19.12.2026 – Kurs 141,22 $ (Schluss 18.12.) = FMP 141,22 $. Kursziel-Median Yahoo 230 $ (58 Analysten) = FMP 230 $; Mittel Yahoo 232,07 $ / FMP 246,18 $ (+6 %, unter 10 %).
   Gewinn FY2028 (eps_+1y) Yahoo 16,62 $ / FMP 16,43 $ (−1 %). → passt. Quelle: Financial Modeling Prep (quote, price-target-consensus, financial-estimates).
-- Als Nächstes: IFX.DE (zuletzt 14.12.), dann ENR.DE (17.12.). Ältere Gegenprüfungen je Aktie sowie A18 (29.11.–01.12., HK-Währung) und A24 (14.12., neue Felder): im Archiv.
+- Als Nächstes: ENR.DE (zuletzt 17.12.), dann AVGO (18.12.). Ältere Gegenprüfungen je Aktie sowie A18 (29.11.–01.12., HK-Währung) und A24 (14.12., neue Felder): im Archiv.
 
 ## Offene Aufträge von Levin (die Nachtschicht erledigt sie zuerst, danach ins Protokoll verschieben)
 
@@ -221,13 +223,7 @@ Teil 1–3 erledigt 27.12. (3ba5549). Jeder Lauf 21:41: updated.at von datasets/
 (aufgenommen kommt jetzt aus data/verlauf), neu/alle.json mit upload_asset hochladen, datasets/alle (ifVersion) source.url + updated setzen. Nichts leer hochladen.
 **Stand 28.12.:** „Meine Aktien aktualisieren“ schreibt datasets/alle wieder selbst (v93, 28.12. 21:35). Prüfung bleibt; nach einer Woche ohne Eingriff löschen.
 
-### A31 (30.12.2026, vom Chef): Gegenprüfung reihum nachholen – IFX.DE (Lauf 21:41, ohne Agent)
-Warum: Letzte Gegenprüfung 22.12. (SAP); seit dem Chef-Plan 27.12. steht IFX.DE als Nächstes an, ist aber liegen geblieben. Feiertagswoche, sonst wenig Arbeit.
-Schritte: Für IFX.DE Kurs, Kursziel-Mittel/Median und Gewinn je Aktie +1y aus neu/alle.json bzw. data/aktien.json mit einer zweiten Quelle vergleichen
-(FMP quote/price-target-consensus oder marketscreener, mit Link). Abweichung über 10 % beim Kursziel oder Gewinn: Grund suchen (Periode, Währung, „bereinigt“) und nennen.
-Ergebnis eine Zeile unter „Gegenprüfung mit dem Internet“ (IFX.DE-Zeile ersetzen), „Als Nächstes“ auf ENR.DE setzen. Keine Code-Änderung nötig; nur wenn ein Abruffehler auftaucht, als neuen Auftrag notieren.
-Erfolg: IFX.DE-Zeile mit Datum 30.12. und Quelle.
-Dazu Lauf 3:41 (A15): data/trefferquote.json hat "stand" 2026-12-29, datasets/trefferquote ist vom 29.12. 3:45 (Stand 28.12.) → hochladen (am 30.12. 3:41 nicht gemacht).
+### A15-Hinweis (aus A31, 30.12.): Lauf 3:41: data/trefferquote.json hat "stand" 2026-12-29, datasets/trefferquote ist vom 29.12. 3:45 (Stand 28.12.) → hochladen.
 
 ## Chef – Plan
 ### 30.12.2026 (Mi) – heute Nacht
