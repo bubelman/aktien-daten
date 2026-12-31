@@ -1,25 +1,7 @@
 {
- "stand": "2026-12-30T12:10:00+01:00",
+ "stand": "2026-12-31T11:50:00+01:00",
  "hinweis": "Aktien mit viel Aufmerksamkeit (Aktien-Scout). Gibt KEINE Punkte, nur eine Markierung im Dashboard. Gilt 3 Tage ab datum und nur mit Quelle. Felder je Aktie: grund (1 Satz), quellen (URLs), datum, staerke (1-3), von.",
  "aktien": {
-  "ANT": {
-   "grund": "Auf Reddit am meisten erwähnt (698 in 24 Std., +12 %).",
-   "quellen": [
-    "https://altindex.com/toplist/reddit-mentions"
-   ],
-   "datum": "2026-12-30",
-   "staerke": 3,
-   "von": "Aktien-Scout"
-  },
-  "NVDA": {
-   "grund": "Auf Reddit 356 Erwähnungen in 24 Std. (+21 %), obwohl der Kurs im Monat rund 7 % verlor.",
-   "quellen": [
-    "https://altindex.com/toplist/reddit-mentions"
-   ],
-   "datum": "2026-12-30",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
   "AGLT": {
    "grund": "+144 % in einem Monat; heute vorbörslich +6,5 % nach −11 % am Montag.",
    "quellen": [
@@ -27,16 +9,6 @@
    ],
    "datum": "2026-12-29",
    "staerke": 3,
-   "von": "Aktien-Scout"
-  },
-  "MP": {
-   "grund": "+18 % in der Weihnachtswoche, weil China laut Reuters neue Exportgrenzen für Seltene Erden prüft.",
-   "quellen": [
-    "https://swingfolio.com/daily/us/2026-12-26/weekend",
-    "https://gvwire.com/2026/12/23/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/"
-   ],
-   "datum": "2026-12-28",
-   "staerke": 2,
    "von": "Aktien-Scout"
   },
   "USAR": {
@@ -48,44 +20,6 @@
    "staerke": 1,
    "von": "Aktien-Scout"
   },
-  "SPCX": {
-   "grund": "Auf Reddit 130 Erwähnungen in 24 Std. (+71 %).",
-   "quellen": [
-    "https://altindex.com/toplist/reddit-mentions"
-   ],
-   "datum": "2026-12-30",
-   "staerke": 1,
-   "von": "Aktien-Scout"
-  },
-  "MSTR": {
-   "grund": "+7,3 % am 24.12. mit dem Bitcoin-Anstieg; am 25.12. 14 Erwähnungen auf r/wallstreetbets.",
-   "quellen": [
-    "https://www.marketgrep.com/archive/2026-12-26"
-   ],
-   "datum": "2026-12-28",
-   "staerke": 1,
-   "von": "Aktien-Scout"
-  },
-  "MU": {
-   "grund": "Auf Reddit 291 Erwähnungen in 24 Std. (+135 %); seit Jahresbeginn rund +170 %.",
-   "quellen": [
-    "https://altindex.com/toplist/reddit-mentions",
-    "https://247wallst.com/investing/2026/12/24/micron-has-soared-171-this-year-but-memory-fears-linger-what-will-it-take-to-get-mu-stock-back-to-800/"
-   ],
-   "datum": "2026-12-30",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
-  "GOOGL": {
-   "grund": "Auf Reddit 499 Erwähnungen in 24 Std. für GOOG (+151 %) und 91 für GOOGL (+140 %).",
-   "quellen": [
-    "https://altindex.com/toplist/reddit-mentions",
-    "https://journalarta.com/en/2026/12/28/alphabet-stock-rises-1-2-as-sp-500-falls-still-27-below-its-peak/"
-   ],
-   "datum": "2026-12-30",
-   "staerke": 2,
-   "von": "Aktien-Scout"
-  },
   "SMMT": {
    "grund": "+108 % in einem Monat, nachdem das Krebsmittel Ivonescimab in einer Phase-3-Studie besser abschnitt als Keytruda.",
    "quellen": [
@@ -94,6 +28,72 @@
    ],
    "datum": "2026-12-29",
    "staerke": 3,
+   "von": "Aktien-Scout"
+  },
+  "ANT": {
+   "grund": "Auf Reddit am meisten erwähnt (972 in 24 Std., +39 %).",
+   "quellen": [
+    "https://altindex.com/toplist/reddit-mentions"
+   ],
+   "datum": "2026-12-31",
+   "staerke": 3,
+   "von": "Aktien-Scout"
+  },
+  "NVDA": {
+   "grund": "Auf Reddit 536 Erwähnungen in 24 Std. (+51 %), obwohl der Kurs im Monat rund 10 % verlor.",
+   "quellen": [
+    "https://altindex.com/toplist/reddit-mentions"
+   ],
+   "datum": "2026-12-31",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "GOOGL": {
+   "grund": "Auf Reddit 372 Erwähnungen in 24 Std. für GOOG (+24 %).",
+   "quellen": [
+    "https://altindex.com/toplist/reddit-mentions"
+   ],
+   "datum": "2026-12-31",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "MU": {
+   "grund": "Auf Reddit 216 Erwähnungen in 24 Std. (+26 %).",
+   "quellen": [
+    "https://altindex.com/toplist/reddit-mentions"
+   ],
+   "datum": "2026-12-31",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "SPCX": {
+   "grund": "Auf Reddit 206 Erwähnungen in 24 Std. (+59 %); Erste Group stufte am 24.12. auf Kaufen hoch.",
+   "quellen": [
+    "https://altindex.com/toplist/reddit-mentions",
+    "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc"
+   ],
+   "datum": "2026-12-31",
+   "staerke": 2,
+   "von": "Aktien-Scout"
+  },
+  "NKE": {
+   "grund": "Auf Reddit 340 Erwähnungen in 24 Std. (+342 %), nachdem Williams Trading auf Verkaufen abstufte (Ziel 21 $).",
+   "quellen": [
+    "https://altindex.com/toplist/reddit-mentions",
+    "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc"
+   ],
+   "datum": "2026-12-31",
+   "staerke": 1,
+   "von": "Aktien-Scout"
+  },
+  "FTNT": {
+   "grund": "+49 % in einem Monat; Cybersecurity-Rally, am 18.12. +8,8 % nach Wells-Fargo-Ausblick für 2027.",
+   "quellen": [
+    "https://journalarta.com/en/2026/12/19/fortinet-shares-jump-8-76-as-wells-fargos-outlook-lifts-cybersecurity-stocks/",
+    "https://www.ibtimes.com.au/fortinet-shares-extend-cybersecurity-rally-1880079"
+   ],
+   "datum": "2026-12-31",
+   "staerke": 2,
    "von": "Aktien-Scout"
   }
  }
