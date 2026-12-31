@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 31.12.2026 (Nachtschicht 3:41, Do): Prüfung ok (Grunddaten 30.12. 4:26 UTC, Lauf 31.12. läuft seit 2:03 UTC; Kurse bis 21:20 UTC; 5242/5242 mit Kurs; Fehlercode 0, "pruefung" leer, 988 ausgefallen, kuerzel_verdacht 0). Screener-Neue 0579.HK, OSPN warten auf den laufenden Grunddaten-Lauf. A15: Trefferquote Stand 30.12. hochgeladen (datasets/trefferquote v24).
 - 30.12.2026 (Nachtschicht 21:41, Mi): Prüfung ok (Grunddaten 30.12. 4:26 UTC, Kurse stündlich bis 20:21 UTC, 5242/5242 mit Kurs; Fehlercode 0, "pruefung" leer, 988 ausgefallen, kuerzel_verdacht 0). Screener-Neue 30.12.: 7 bewertet, 8966.T (keine Gewinnschätzung), 5482.T (kein Kursziel) mit Daten. **A31 erledigt**: Gegenprüfung IFX.DE passt (Kursziel −1,2 % zu TipRanks). Keine Zahlen von Levins Aktien in 7 Tagen (nächste SAP 28.01.).
 - 30.12.2026 (Scout 11:48): keine neue Aktie (Hochstufungen der letzten 7 Tage kaum zu finden, Feiertagswoche; Barclays/UBS/Deutsche Bank-Liste von aktiencheck 28.12. betrifft 11.–18.12., ältere als 7 Tage). Gemeldet: 0631.HK, DIS.MI, 1910.HK (über 30 Tage seit letzter Meldung), 6856.T, MANTA.HE. Ausgelassen: 1508.HK, HBR.L, 0525.HK, 2883.HK, 1585.HK, DNO.OL, NLST, HRMY (Sondereffekt-Muster), CPA (Fluglinie). Hype-Liste: 10 Aktien (ANT/GOOGL/NVDA/MU/SPCX/USAR erneuert; Reddit-Zahlen von altindex 30.12.).
 - 30.12.2026 (Nachtschicht 3:41, Mi): Prüfung ok (Grunddaten 29.12. 2:34 UTC, Lauf 30.12. läuft seit 2:21 UTC; Kurse bis 21:22 UTC, nachts Pause bis Wecker 4:30 UTC; 5233/5233 mit Kurs; Fehlercode 0, "pruefung" leer, 989 ausgefallen, kuerzel_verdacht 0). Screener-Neue 30.12. (9, u. a. BONHR.OL, MRN.PA, REG.AX) erst nach Grunddaten-Lauf prüfbar. Keine Zahlen von Levins Aktien.
@@ -222,8 +223,6 @@ trefferquote). Ein neuer Datensatz alle_texte würde nie frisch. Erst Levins Ja 
 Teil 1–3 erledigt 27.12. (3ba5549). Jeder Lauf 21:41: updated.at von datasets/alle älter als 24 h an einem Börsentag → bewertung.py mit leerem --alt
 (aufgenommen kommt jetzt aus data/verlauf), neu/alle.json mit upload_asset hochladen, datasets/alle (ifVersion) source.url + updated setzen. Nichts leer hochladen.
 **Stand 28.12.:** „Meine Aktien aktualisieren“ schreibt datasets/alle wieder selbst (v93, 28.12. 21:35). Prüfung bleibt; nach einer Woche ohne Eingriff löschen.
-
-### A15-Hinweis (aus A31, 30.12.): Lauf 3:41: data/trefferquote.json hat "stand" 2026-12-29, datasets/trefferquote ist vom 29.12. 3:45 (Stand 28.12.) → hochladen.
 
 ## Chef – Plan
 ### 30.12.2026 (Mi) – heute Nacht
