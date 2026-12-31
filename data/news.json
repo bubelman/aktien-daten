@@ -1,53 +1,56 @@
 {
- "stand": "2026-12-30T20:52:59+01:00",
+ "stand": "2026-12-31T20:58:00+01:00",
  "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
  "aktien": {
   "NVDA": {
    "urteil": "neutral",
-   "kurz": "Aktionäre drängen auf Aufsichtsratsumbau",
-   "grund": "Laut Reuters (23.12.2026) wollen Aktionäre den Aufsichtsrat leichter abwählen können. Die Krise um Chef Jensen Huang begann schon im November, Huang bleibt Chef.",
+   "kurz": "Nur unbestätigte Gerüchte",
+   "grund": "Am 24.12.2026 stieg die Aktie leicht wegen unbestätigter Gerüchte über große SpaceX-Chipkäufe. Die Führungskrise begann schon im November und liegt vor dem Fenster.",
    "quellen": [
-    "https://jamaica-gleaner.com/article/business/20261223/nvidias-troubles-spur-shareholder-push-boardroom-changes"
+    "https://journalarta.com/en/2026/12/26/nvidia-rises-unconfirmed-spacex-demand-chip-stocks/",
+    "https://cryptobriefing.com/nvidia-shares-fall-leadership-concerns-fed/"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "SAP": {
    "urteil": "neutral",
-   "kurz": "Übernahmegespräche mit Pigment",
-   "grund": "Am 22.12.2026 meldete SAP exklusive Gespräche zur Übernahme der KI-Planungsplattform Pigment. Ein Kaufpreis wurde nicht genannt, Abschluss geplant im ersten Halbjahr 2027.",
+   "kurz": "Übernahmegespräche mit KI-Firma Pigment",
+   "grund": "Am 22.12.2026 meldete SAP exklusive Gespräche über die Übernahme des KI-Planungsanbieters Pigment, Abschluss erwartet im 1. Halbjahr 2027. Vom 24. bis 31.12. gab es nichts Wichtiges.",
    "quellen": [
-    "https://www.finanznachrichten.de/nachrichten-2026-12/70446580-sap-will-plattform-fuer-unternehmensplanung-pigment-uebernehmen-015.htm"
+    "https://www.boersen-zeitung.de/unternehmen-branchen/sap-plant-uebernahme-von-ki-plattform-pigment"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "AVGO": {
    "urteil": "neutral",
-   "kurz": "Keine neuen wichtigen Meldungen",
-   "grund": "Die starken Q4-Zahlen kamen um den 11.12.2026 und liegen außerhalb der 7 Tage. Vom 23. bis 30.12.2026 gab es nichts Neues und Wichtiges.",
+   "kurz": "Eine Hochstufung und Dividende",
+   "grund": "Die Erste Group stufte Broadcom am 23.12.2026 auf Kaufen hoch, am 31.12. wird die erhöhte Dividende von 0,72 Dollar gezahlt. Die starken Zahlen kamen schon um den 10.12.",
    "quellen": [
-    "https://uk.marketscreener.com/quote/stock/BROADCOM-INC-42668543/news-insiders/"
+    "https://financefeeds.com/de/avgo-aktie-ueber-400-erste-upgrade-dividende/"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "IFX.DE": {
    "urteil": "neutral",
-   "kurz": "Nur kleinere Meldungen",
-   "grund": "Ende Dezember 2026 gab es nur kleinere Meldungen, etwa zum Patentstreit mit Innoscience. In seriösen Quellen fand sich nichts Wichtiges.",
-   "quellen": [],
-   "datum": "2026-12-30",
+   "kurz": "Patentsieg gegen Innoscience bestätigt",
+   "grund": "Am 18.12.2026 bestätigte das Landgericht München I das Verkaufsverbot für patentverletzende GaN-Produkte von Innoscience. Vom 24. bis 31.12. gab es keine wichtigen Meldungen.",
+   "quellen": [
+    "https://www.boerse-express.com/news/articles/infineon-aktie-verbot-gegen-innoscience-bleibt-stehen-973465"
+   ],
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "ENR.DE": {
    "urteil": "neutral",
    "kurz": "Margenziel früher aber älter",
-   "grund": "Am 21.12.2026 hieß es, das Margenziel von 14–16 % solle schon im Geschäftsjahr 2027 erreicht werden, dazu kam am 18.12. ein Auftrag in Ägypten über 2,7 Mrd. €. Beides liegt vor dem 7-Tage-Fenster, darum neutral.",
+   "grund": "Am 21.12.2026 hieß es, die Marge von 14–16 % solle schon 2027 erreicht werden, am 18.12. kam ein Servicevertrag in Ägypten über 2,7 Mrd. Euro. Das liegt knapp vor dem 7-Tage-Fenster, daher neutral.",
    "quellen": [
     "https://www.boerse-express.com/news/articles/siemens-energy-aktie-margenziel-ist-ein-jahr-vorgerueckt-974576"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "YOU": {
@@ -62,12 +65,13 @@
   },
   "ANT": {
    "urteil": "neutral",
-   "kurz": "Keine wichtigen Firmenmeldungen",
-   "grund": "Für die letzten 7 Tage bis zum 30.12.2026 fanden sich keine wichtigen Meldungen zu Anthropic, nur die allgemeine Tech-Erholung zum Jahresende.",
+   "kurz": "Neue Modelle Opus und Sonnet 5.6",
+   "grund": "Am 21./22.12.2026 stellte Anthropic Claude Opus 5.6 und Sonnet 5.6 vor, begleitet von Kritik an den Nutzungslimits. Vom 24. bis 31.12. gab es keine Zahlen- oder Analystenmeldungen.",
    "quellen": [
-    "https://www.investing.com/equities/anthropic"
+    "https://www.rttnews.com/3724843/anthropic-unveils-claude-opus-5-6-and-claude-sonnet-5-6.aspx?type=bn",
+    "https://news.bgov.com/legal-ops-and-tech/anthropic-unveils-ai-models-after-claude-limits-spark-criticism"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "PDD": {
@@ -82,31 +86,32 @@
   },
   "WGX.AX": {
    "urteil": "neutral",
-   "kurz": "Nur Personalien und Routinemeldungen",
-   "grund": "Westgold meldete im Dezember 2026 einen neuen Direktor (David Gollan) und am 22.12.2026 verfallene Performance Rights. Kursrelevante Nachrichten gab es nicht.",
+   "kurz": "Neuer unabhängiger Direktor ernannt",
+   "grund": "Westgold berief am 17.12.2026 David Gollan in den Aufsichtsrat. Ab dem 24.12. gab es keine kursrelevanten Meldungen.",
    "quellen": [
-    "https://www.miningstockeducation.com/2026/12/westgold-appoints-david-gollan-as-independent-non-executive-director/",
-    "https://kalkine.com.au/news/announcements/westgold-resources-discloses-lapse-of-104898-performance-rights-on-22-december-2026"
+    "https://www.miningstockeducation.com/2026/12/westgold-appoints-david-gollan-as-independent-non-executive-director/"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "BDT.TO": {
    "urteil": "neutral",
-   "kurz": "Keine wichtigen neuen Nachrichten",
-   "grund": "Am 11.12.2026 schloss Bird den Kauf von Kel-Gor ab und hob die Dividende um 50 % an. Danach kam nichts Wichtiges.",
+   "kurz": "Kel-Gor-Kauf abgeschlossen",
+   "grund": "Bird schloss am 11.12.2026 die Übernahme von Kel-Gor ab. Neue Großaufträge in den letzten 7 Tagen gab es nicht.",
    "quellen": [
     "https://globenewswire.com/news-release/2026/12/11/3420200/0/en/bird-completes-acquisition-of-kel-gor.html"
    ],
-   "datum": "2026-12-28",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "OBM.AX": {
    "urteil": "neutral",
-   "kurz": "Keine neuen wesentlichen Meldungen",
-   "grund": "Vom 23. bis 30.12.2026 fand sich keine sicher datierte wesentliche Meldung zu Ora Banda.",
-   "quellen": [],
-   "datum": "2026-12-30",
+   "kurz": "Erste Ressource Little Gem 1 Moz",
+   "grund": "Ora Banda meldete für Little Gem eine erste Ressource von 1,01 Mio. Unzen Gold, die Aktie stieg am 22.12.2026. Gute Explorationsnachricht, aber keine Prognoseanhebung.",
+   "quellen": [
+    "https://www.ibtimes.com.au/ora-banda-shares-little-gem-gold-resource-1881419"
+   ],
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "BTO.TO": {
@@ -131,60 +136,62 @@
   },
   "WAWI.OL": {
    "urteil": "neutral",
-   "kurz": "Keine neuen wesentlichen Meldungen",
-   "grund": "Die letzte große Meldung (Flottengeschäfte für rund 300 Mio. USD) kam am 15.12.2026 und liegt außerhalb der 7 Tage. Danach kam nichts Wesentliches.",
+   "kurz": "Flottentausch mit Buchgewinn",
+   "grund": "Am 15.12.2026 kaufte Wallenius Wilhelmsen 3 Neubauten und verkauft 2 alte Schiffe mit rund 90 Mio. USD Gewinn. Ab dem 24.12. gab es nichts Neues.",
    "quellen": [
     "https://www.inderes.fi/en/releases/wawi-wallenius-wilhelmsen-secures-future-capacity-through-strategic-fleet-transactions"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "CMM.AX": {
    "urteil": "neutral",
-   "kurz": "Routine-Aktienausgaben",
-   "grund": "Am 23.12.2026 gab Capricorn Performance Rights an Mitarbeiter aus. Am 30.12.2026 folgen Aktien für 150.000 AUD für einen Grundstückskauf, beides ohne große Wirkung.",
+   "kurz": "Kauf des Shine-Projekts",
+   "grund": "Capricorn vereinbarte am 24.12.2026 den Kauf des Shine-Projekts von Fenix Resources für 15 Mio. AUD. Das ist ein kleiner Zukauf.",
    "quellen": [
-    "https://kalkine.com.au/news/announcements/capricorn-metals-issues-898879-performance-rights-to-staff-and-kmp-on-23-december-2026",
-    "https://kalkine.com.au/news/announcements/capricorn-metals-to-issue-9896-shares-worth-150000-for-tenement-acquisition-on-30-december"
+    "https://kalkine.com.au/news/mining/what-does-capricorn-metals-asxcmm-get-from-its-15-million-purchase-of-the-shine-project"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "RMS.AX": {
    "urteil": "neutral",
-   "kurz": "Laufender Aktienrückkauf",
-   "grund": "Ramelius kauft weiter eigene Aktien zurück, etwa am 15.12.2026. Neue wesentliche Meldungen vom 23. bis 30.12.2026 gab es nicht.",
+   "kurz": "Genehmigungen für Rebecca-Roe erteilt",
+   "grund": "Am 21.12.2026 meldete Ramelius alle Genehmigungen für das Projekt Rebecca-Roe. Der Ausblick blieb unverändert.",
    "quellen": [
-    "https://kalkine.com.au/news/announcements/ramelius-resources-buys-back-1047156-shares-on-15-december-2026"
+    "https://announcements.asx.com.au/asxpdf/20261221/pdf/0782cj8qjs81s2.pdf"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "TRE.MC": {
    "urteil": "neutral",
    "kurz": "Rückkehr in den Ibex 35",
-   "grund": "Seit dem 21.12.2026 ist Técnicas Reunidas wieder im Ibex 35, zum ersten Mal seit 2019. Am ersten Tag stieg die Aktie um 3,56 Prozent.",
+   "grund": "Técnicas Reunidas ist seit dem 21.12.2026 wieder im Ibex 35. Die Prognose für 2026 wurde schon früher angehoben.",
    "quellen": [
-    "https://www.merca2.es/2026/12/26/tecnicas-reunidas-ibex-35-acciona-energia-2591089/",
-    "https://www.democrata.es/en/economy/tecnicas-reunidas-rises-3-56-on-its-return-to-the-ibex-35-and-hits-six-month-highs/"
+    "https://www.merca2.es/2026/12/26/tecnicas-reunidas-ibex-35-acciona-energia-2591089/"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "4443.T": {
    "urteil": "neutral",
    "kurz": "Keine wichtigen Nachrichten gefunden",
-   "grund": "Für die Zeit vom 23. bis 30.12.2026 fand sich keine wesentliche Meldung zu Sansan.",
-   "quellen": [],
-   "datum": "2026-12-30",
+   "grund": "Vom 24. bis 31.12.2026 fand sich keine wichtige Firmen- oder Analystenmeldung zu Sansan.",
+   "quellen": [
+    "https://www.marketscreener.com/quote/stock/SANSAN-INC-64309732/news/"
+   ],
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "SAGA.L": {
    "urteil": "neutral",
-   "kurz": "Keine wichtigen Nachrichten gefunden",
-   "grund": "In den letzten 7 Tagen bis zum 30.12.2026 fanden sich zu Saga keine neuen wesentlichen Meldungen.",
-   "quellen": [],
-   "datum": "2026-12-30",
+   "kurz": "Keine bestätigten Firmennachrichten",
+   "grund": "Bis zum 31.12.2026 gab es keine wichtige neue Saga-Meldung. Der nächste Anstoß dürfte das Trading Update sein.",
+   "quellen": [
+    "https://kalkine.co.uk/news/consumer/what-comes-next-for-saga-plc-the-catalysts-uk-investors-should-track-lsesaga"
+   ],
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "0340.HK": {
@@ -197,23 +204,12 @@
   },
   "HAUTO.OL": {
    "urteil": "neutral",
-   "kurz": "Nur monatliches Handelsupdate",
-   "grund": "Mitte Dezember 2026 kam das Handelsupdate für November. Vom 23. bis 30.12.2026 fand sich keine wesentliche Meldung.",
+   "kurz": "Nur Routinemeldungen",
+   "grund": "Das Trading Update vom 11.12.2026 zeigte stabile Volumen und Frachtraten. In den letzten 7 Tagen gab es nur Routinemeldungen.",
    "quellen": [
     "https://www.inderes.dk/en/releases/hoegh-autoliners-asa-hauto-november-2026-trading-update"
    ],
-   "datum": "2026-12-30",
-   "von": "News-Agenten"
-  },
-  "UCG.MI": {
-   "urteil": "neutral",
-   "kurz": "S&P hebt Kreditrating auf A",
-   "grund": "Nach dem Commerzbank-Angebot stufte S&P UniCredit am 14.12.2026 auf A hoch. Um den 17.12.2026 strebte UniCredit einen Umbau der Commerzbank-Führung an.",
-   "quellen": [
-    "https://www.biznesradar.pl/a/178002,unicredit-spa-89-2026-s-p-upgrades-unicredit-s-issuer-rating-to-a-two-notches-above-the-italian-sovereign-and-raises-ratings-on-german-and-austrian-subsidiaries",
-    "https://internationalfinance.com/banking/unicredit-seeks-commerzbank-board-shake-up-proposes-andrea-orcel-as-chairman/"
-   ],
-   "datum": "2026-12-23",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "2276.HK": {
@@ -248,12 +244,12 @@
   },
   "HTWS.L": {
    "urteil": "neutral",
-   "kurz": "Keine neuen wesentlichen Meldungen",
-   "grund": "Zuletzt hob Helios Towers im November 2026 mit den Q3-Zahlen den Ausblick an. Vom 23. bis 30.12.2026 fand sich nichts Neues.",
+   "kurz": "Aktienrückkauf läuft weiter",
+   "grund": "Helios Towers kaufte auch über Weihnachten 2026 eigene Aktien zurück. Eine neue Meldung mit Wirkung kam nicht.",
    "quellen": [
-    "https://www.londonstockexchange.com/en/news/article/HTWS/q3-2026-results/191a-4e-0e-bd-12-417098"
+    "https://kalkine.co.uk/news/announcements/helios-towers-buys-back-480000-shares-at-up-to-2564p-in-pre-christmas-window"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "MRX": {
@@ -288,12 +284,13 @@
   },
   "9449.T": {
    "urteil": "neutral",
-   "kurz": "Aktienumschichtung bei Gründerholdings",
-   "grund": "Am 23.12.2026 meldete GMO Internet Group, dass Firmen von Chef Masatoshi Kumagai Aktien untereinander übertragen. Der Gesamtanteil bleibt bei 49,57 Prozent.",
+   "kurz": "Tochter-Börsengang genehmigt",
+   "grund": "Am 24.12.2026 genehmigte die Börse Tokio den Börsengang der Tochter GMO Ierae für den 3.2.2027, danach wird sie nicht mehr voll konsolidiert. Am selben Tag wurde ein gehackter Cloud-Dienst eingestellt.",
    "quellen": [
-    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261223/20261223501581.pdf"
+    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261224/20261224502605.pdf",
+    "https://scan.netsecurity.ne.jp/article/2026/12/28/57180.html"
    ],
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "von": "News-Agenten"
   },
   "0525.HK": {
