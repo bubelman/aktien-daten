@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T20:58:00+01:00",
+ "stand": "2027-01-01T06:58:00+01:00",
  "hinweis": "Einschätzung der News-Agenten je Aktie. Gilt 7 Tage ab datum und nur mit Quelle. urteil: positiv (+1), neutral (0), negativ (-1), sehr negativ (-2).",
  "aktien": {
   "NVDA": {
@@ -56,11 +56,11 @@
   "YOU": {
    "urteil": "neutral",
    "kurz": "Keine wichtigen neuen Meldungen",
-   "grund": "Seit dem 23.12.2026 keine wichtige Meldung gefunden. Am 23.12.2026 fiel die Aktie um 4,8 %, laut MarketBeat ohne konkreten Grund.",
+   "grund": "Vom 25.12.2026 bis 01.01.2027 keine wichtige Meldung gefunden. Am 23.12.2026 fiel die Aktie um 4,8 %, laut MarketBeat ohne konkreten Grund.",
    "quellen": [
     "https://www.marketbeat.com/instant-alerts/price-clear-secure-nyse-you-shares-down-48-heres-why-2026-12-23/"
    ],
-   "datum": "2026-12-30",
+   "datum": "2027-01-01",
    "von": "News-Agenten"
   },
   "ANT": {
@@ -265,21 +265,21 @@
   "1508.HK": {
    "urteil": "neutral",
    "kurz": "Keine wichtigen neuen Meldungen",
-   "grund": "In den letzten 7 Tagen keine wichtige Meldung gefunden. Zuletzt am 18.12.2026 Ausgabe neuer Aktien für 3 Mrd. Yuan an das Finanzministerium.",
+   "grund": "Vom 25.12.2026 bis 01.01.2027 keine wichtige Meldung gefunden. Zuletzt am 18.12.2026 Ausgabe neuer Aktien für 3 Mrd. Yuan an das Finanzministerium.",
    "quellen": [
     "https://www.tipranks.com/news/company-announcements/china-reinsurance-completes-rmb3-billion-domestic-share-issuance-to-mof-on-dec-18-2026"
    ],
-   "datum": "2026-12-30",
+   "datum": "2027-01-01",
    "von": "News-Agenten"
   },
   "HBR.L": {
    "urteil": "neutral",
    "kurz": "Verkauf der Andaman-Lizenzen",
-   "grund": "Am 23.12.2026 meldete Harbour den Verkauf seiner Lizenzen in Indonesien an POSCO International für 120 Mio. Dollar. Seitdem keine wichtige neue Meldung gefunden.",
+   "grund": "Am 23.12.2026 meldete Harbour den Verkauf seiner Lizenzen in Indonesien an POSCO International für 120 Mio. Dollar. Abschluss geplant im 2. Quartal 2027. Seitdem keine wichtige neue Meldung gefunden.",
    "quellen": [
     "https://www.investegate.co.uk/announcement/rns/harbour-energy--hbr/sale-of-andaman-licences-in-indonesia/9940009"
    ],
-   "datum": "2026-12-30",
+   "datum": "2027-01-01",
    "von": "News-Agenten"
   },
   "9449.T": {
