@@ -115,6 +115,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   z. B. Zahlen, Nachrichten und unabhängige Gegenprüfung getrennt. Ihre Funde immer selbst nachprüfen.
 
 ## Entscheidungen (Protokoll)
+- 01.01.2027 (Nachtschicht 21:41, Fr, Feiertag, ohne Agenten): Prüfung ok (Grunddaten 01.01. 6:35 UTC, Kurse stündlich bis 20:22 UTC, 5245/5245 mit Kurs; Fehlercode 0, "pruefung" leer, 989 ausgefallen, kuerzel_verdacht 0). Scout-Neue HBM fällt als „doppelt (gleiche Firma wie HBM.TO)“ raus – richtig so. datasets/alle frisch (01.01. 21:33, A30 ohne Eingriff). Gegenprüfung AVGO passt (Kurs und Kursziel gleich wie marketscreener). Keine Zahlen von Levins Aktien bis 08.01. (nächste SAP 28.01.).
 - 01.01.2027 (Scout 11:48, Feiertag): neue Aktie HBM (Hudbay Minerals, NYSE, Börsenwert 9,1 Mrd. $, KGV 13; aus der Hype-Liste nach +13 % am 31.12. wegen US-Kupferzoll; Quelle finance.yahoo.com/quote/hbm). Hochstufungen großer Banken 25.–31.12. kaum (Citi/Nippon Paint 4612.T schon da). Gemeldet: 4443.T, 0325.HK, ETON, 1980.T (je über 30 Tage seit letzter Meldung), IPO.L. Ausgelassen: HBR.L, 2883.HK, 1585.HK, DNO.OL, ALK.AX, NLST, 0525.HK, HRMY, CPA (Sondereffekt-Muster). Hype-Liste: 10 Aktien (neu FCX, HBM, NTSK; NKE/ANT/NVDA/MU/SPCX erneuert; SMMT, USAR, GOOGL entfernt). Reddit-Zahlen von altindex 01.01., Kurse 31.12. von stocktitan; CNBC nicht abrufbar.
 - 01.01.2027 (Nachtschicht 3:41, Fr, Feiertag): Prüfung ok (Grunddaten 31.12. 3:52 UTC, Morgenlauf 01.01. steht noch aus; Kurse bis 21:20 UTC; 5244/5244 mit Kurs; Fehlercode 0, "pruefung" leer, 989 ausgefallen, kuerzel_verdacht 0). Screener 01.01.: 0 neue. A15: Trefferquote Stand 31.12. hochgeladen (datasets/trefferquote v25).
 - 31.12.2026 (Nachtschicht 21:41, Do, ohne Agenten): Prüfung ok (Grunddaten 31.12. 3:52 UTC, Kurse stündlich bis 20:21 UTC, 5244/5244 mit Kurs; Fehlercode 0, "pruefung" leer, 989 ausgefallen, kuerzel_verdacht 0). Screener-Neue 0579.HK, OSPN bewertet. datasets/alle frisch (31.12. 21:33, A30 ohne Eingriff). Gegenprüfung ENR.DE passt (Kursziel +0,7 % zu aktien.guide). Keine Zahlen von Levins Aktien bis 07.01. (nächste SAP 28.01.).
@@ -171,7 +172,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
 
 ## Gegenprüfung mit dem Internet (Nachtschicht, reihum)
 - ENR.DE: 31.12.2026 – Kurs Yahoo 139,96 € (30.12.) = aktien.guide 139,96 € (Kursziel-Tabelle, Stand 30.12.) → passt. Kursziel-Mittel Yahoo 190,07 € (28, 100–260) / aktien.guide 188,70 € (32, 101–273; aktien.guide/kursziel/Siemens-Energy-DE000ENER6Y0) → +0,7 %. Passt. Gewinn +1y Yahoo 9,03 €: keine Zweitquelle (FMP für .DE nicht im Abo, Seite marketscreener nicht abrufbar). Vorher 17.12.: Kursziel −0,8 % zu marketscreener.
-- AVGO: 18.12.2026 – Kursziel-Mittel Yahoo 502,07 $ (47) / marketscreener 503,98 $ (50, Stand 11.12., marketscreener.com/quote/stock/BROADCOM-INC-42668543/consensus/) → −0,4 %. Passt. Gewinnschätzung: FMP-Schätzungen nicht im Abo, nicht geprüft.
+- AVGO: 01.01.2027 – Kurs Yahoo 386,85 $ (Schluss 31.12.) = Twelve Data 386,85 $ (NASDAQ). Kursziel-Mittel Yahoo 504,28 $ (46, 350–690) = marketscreener 504,28 $ (50, 350–690, Stand 31.12.; marketscreener.com/quote/stock/BROADCOM-INC-42668543/consensus/) → passt (wohl gleiche Datenbasis). Gewinn +1y Yahoo 30,78 $: FMP nicht im Abo, nicht geprüft. Vorher 18.12.: −0,4 %.
 - SAP: 22.12.2026 – Kurs Yahoo 200,45 $ / Twelve Data 200,53 $ (NYSE, 22.12. im Handel) → passt. Kursziel-Mittel Yahoo 283,75 $ (12) = investing.com 283,75 $ (12, 263–333 $, Analysten-Meldungen bis 04.12.; ng.investing.com/equities/sap-ag-ads-exch-consensus-estimates) → passt (wohl gleiche Datenbasis). FMP und Twelve-Data-Kursziele nicht im Abo.
 - IFX.DE: 30.12.2026 – Kurs Yahoo 49,44 € (30.12.) / TipRanks 49,17 € (Schluss 29.12.) → passt. Kursziel-Mittel Yahoo 78,28 € (25 Analysten, 50–124) /
   TipRanks 79,20 € (11, letzte 3 Monate; tipranks.com/stocks/de%3Aifx/forecast) → −1,2 %; marketscreener 80,16 € (25, 50–124, nur Kopie vom 27.11.;
@@ -179,7 +180,7 @@ nötigen Stellen der Datei lesen. Interaktive Karte: graphify-out/graph.html.
   (FMP/Twelve Data nicht im Abo, Seiten ohne EPS); am 14.12. +18 % über marketscreener, Grund „bereinigt“ (bekannte Grenze). Kein Abruffehler.
 - NVDA: 19.12.2026 – Kurs 141,22 $ (Schluss 18.12.) = FMP 141,22 $. Kursziel-Median Yahoo 230 $ (58 Analysten) = FMP 230 $; Mittel Yahoo 232,07 $ / FMP 246,18 $ (+6 %, unter 10 %).
   Gewinn FY2028 (eps_+1y) Yahoo 16,62 $ / FMP 16,43 $ (−1 %). → passt. Quelle: Financial Modeling Prep (quote, price-target-consensus, financial-estimates).
-- Als Nächstes: AVGO (zuletzt 18.12.), dann NVDA (19.12.). Ältere Gegenprüfungen je Aktie sowie A18 (29.11.–01.12., HK-Währung) und A24 (14.12., neue Felder): im Archiv.
+- Als Nächstes: NVDA (zuletzt 19.12.), dann SAP (22.12.). Ältere Gegenprüfungen je Aktie sowie A18 (29.11.–01.12., HK-Währung) und A24 (14.12., neue Felder): im Archiv.
 
 ## Offene Aufträge von Levin (die Nachtschicht erledigt sie zuerst, danach ins Protokoll verschieben)
 
