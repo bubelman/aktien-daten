@@ -1,60 +1,60 @@
 {
- "stand": "2027-01-01T02:12:58+00:00",
+ "stand": "2027-01-02T02:15:40+00:00",
  "grenze_eur": 1000000000.0,
  "boersen": {
   "us": {
    "gefunden": 3000,
-   "ueber_grenze": 2434,
+   "ueber_grenze": 2416,
    "ohne_wechselkurs": 0
   },
   "de": {
-   "gefunden": 2354,
-   "ueber_grenze": 800,
+   "gefunden": 2357,
+   "ueber_grenze": 792,
    "ohne_wechselkurs": 0
   },
   "gb": {
    "gefunden": 3000,
-   "ueber_grenze": 32,
+   "ueber_grenze": 31,
    "ohne_wechselkurs": 0
   },
   "fr": {
-   "gefunden": 869,
-   "ueber_grenze": 142,
+   "gefunden": 864,
+   "ueber_grenze": 139,
    "ohne_wechselkurs": 0
   },
   "nl": {
-   "gefunden": 324,
+   "gefunden": 322,
    "ueber_grenze": 56,
    "ohne_wechselkurs": 0
   },
   "es": {
-   "gefunden": 194,
-   "ueber_grenze": 75,
+   "gefunden": 193,
+   "ueber_grenze": 74,
    "ohne_wechselkurs": 0
   },
   "it": {
    "gefunden": 3000,
-   "ueber_grenze": 86,
+   "ueber_grenze": 84,
    "ohne_wechselkurs": 0
   },
   "ch": {
-   "gefunden": 454,
+   "gefunden": 459,
    "ueber_grenze": 149,
    "ohne_wechselkurs": 0
   },
   "se": {
    "gefunden": 1083,
-   "ueber_grenze": 174,
+   "ueber_grenze": 171,
    "ohne_wechselkurs": 0
   },
   "dk": {
    "gefunden": 557,
-   "ueber_grenze": 46,
+   "ueber_grenze": 44,
    "ohne_wechselkurs": 0
   },
   "no": {
    "gefunden": 406,
-   "ueber_grenze": 70,
+   "ueber_grenze": 67,
    "ohne_wechselkurs": 0
   },
   "fi": {
@@ -63,13 +63,13 @@
    "ohne_wechselkurs": 0
   },
   "be": {
-   "gefunden": 185,
-   "ueber_grenze": 43,
+   "gefunden": 184,
+   "ueber_grenze": 42,
    "ohne_wechselkurs": 0
   },
   "at": {
    "gefunden": 3000,
-   "ueber_grenze": 889,
+   "ueber_grenze": 887,
    "ohne_wechselkurs": 0
   },
   "jp": {
@@ -78,26 +78,26 @@
    "ohne_wechselkurs": 0
   },
   "ca": {
-   "gefunden": 1046,
-   "ueber_grenze": 266,
+   "gefunden": 1039,
+   "ueber_grenze": 259,
    "ohne_wechselkurs": 0
   },
   "au": {
-   "gefunden": 1803,
-   "ueber_grenze": 204,
+   "gefunden": 1799,
+   "ueber_grenze": 196,
    "ohne_wechselkurs": 0
   },
   "hk": {
    "gefunden": 3000,
-   "ueber_grenze": 560,
+   "ueber_grenze": 563,
    "ohne_wechselkurs": 1
   }
  },
  "neu": [],
- "financedatabase": 93498,
+ "financedatabase": 93499,
  "zweitlistings_aussortiert": 1,
  "kandidaten_gesamt": 0,
  "beispiele": [],
- "vorher": 5244,
- "nachher": 5244
+ "vorher": 5245,
+ "nachher": 5245
 }
